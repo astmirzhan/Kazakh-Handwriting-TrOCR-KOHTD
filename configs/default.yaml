@@ -1,0 +1,56 @@
+# Settings for all experiments. Copy this file and edit the copy if you need other values.
+
+data:
+  # Folder with the KOHTD word images (searched recursively).
+  data_dir: /workspace/KOHTD
+  # Optional CSV/TSV with an image path column and a label column; overrides the folder scan.
+  manifest: null
+  path_column: path
+  label_column: label
+  # Document (writer) id from the file name. If the file name matches paper_id_pattern, group 1
+  # is the examination paper id. Otherwise the id is the file name without scan_suffix_pattern.
+  # CHECK THESE against your file names with scripts/inspect_data.py.
+  paper_id_pattern: '^(\d+)'
+  scan_suffix_pattern: '(_\d+){2}$'
+  # Removed from scan ids as well, so that pages of one scanned work share one id
+  # ("..._5 (17)" and "..._5 (18)" -> "..._5"). Coarser groups are safe for the split.
+  # Set to null if inspect_data.py shows that the number in brackets is a different writer
+  # and the groups become very large.
+  scan_group_pattern: '\s*\(\d+\)$'
+
+# Where splits, checkpoints, predictions and metrics are written (not part of the repository).
+output_dir: /workspace/kohtd_runs
+
+split:
+  subset_size: 30000   # images, taken as whole documents; null = the full dataset
+  val_frac: 0.1
+  test_frac: 0.1
+  seed: 42
+
+seeds: [42, 43, 44]
+
+trocr:
+  checkpoint: microsoft/trocr-base-handwritten
+  variants: [A, B, C]
+  learning_rate: 5.0e-5
+  weight_decay: 0.01
+  warmup_frac: 0.05
+  batch_size: 16
+  max_epochs: 15
+  patience: 2            # stop after this many epochs without a lower validation CER
+  grad_clip: 1.0
+  precision: bf16        # bf16 on A100/H100/L40S/RTX 4090; fp16 on T4/V100
+  beam_widths: [1, 2, 4, 8]
+  num_workers: 8
+
+crnn:
+  height: 64
+  width: 256
+  epochs: 40
+  learning_rate: 1.0e-3
+  batch_size: 64
+  num_workers: 8
+
+analysis:
+  min_letter_count: 20   # letters with fewer test occurrences are left out of group averages
+  bootstrap: 2000        # document-level bootstrap resamples

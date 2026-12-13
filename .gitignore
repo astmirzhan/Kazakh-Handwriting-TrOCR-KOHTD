@@ -1,0 +1,13 @@
+# Dataset and experiment outputs are not part of the repository.
+/data/
+/KOHTD/
+/kohtd_runs/
+/runs/
+*.pt
+*.safetensors
+*.bin
+
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
