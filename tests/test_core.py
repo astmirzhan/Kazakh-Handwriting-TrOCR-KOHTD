@@ -1,0 +1,108 @@
+"""Fast checks of the parts that do not need a GPU: python -m pytest tests"""
+
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+from kohtd.analysis import (added_token_coverage, align, icc_anova, matched_seen_unseen,
+                            punctuation_breakdown)
+from kohtd.data import build_split, extract_doc_id, normalize_label
+from kohtd.metrics import edit_distance
+from kohtd.utils import load_config
+
+# Test the same patterns that the experiments use, not a copy of them.
+_DATA_CFG = load_config(Path(__file__).resolve().parents[1] / "configs" / "default.yaml")["data"]
+PAPER, SCAN = _DATA_CFG["paper_id_pattern"], _DATA_CFG["scan_suffix_pattern"]
+GROUP = _DATA_CFG["scan_group_pattern"]
+
+
+def test_normalize_label_only_inside_cyrillic_words():
+    assert normalize_label("бiлiм") == "білім"
+    assert normalize_label("əдебиет") == "әдебиет"
+    assert normalize_label("Əрi") == "Әрі"
+    assert normalize_label("IT саласы мен Web") == "IT саласы мен Web"
+
+
+def test_extract_doc_id():
+    # Real KOHTD file names: paper id first, or a scan name with two number suffixes.
+    assert extract_doc_id("img/1023_013_003.jpg", PAPER, SCAN) == "paper:1023"
+    assert extract_doc_id("img/0042_001_007.jpg", PAPER, SCAN) == "paper:42"
+    assert (extract_doc_id("img/word_croped_Скан_20200929_5 (17)_20_3.jpg", PAPER, SCAN)
+            == "scan:word_croped_Скан_20200929_5 (17)")
+    # Two words from the same scan page get the same id.
+    assert (extract_doc_id("img/word_croped_Скан_20200929_5 (17)_1_1.jpg", PAPER, SCAN)
+            == extract_doc_id("img/word_croped_Скан_20200929_5 (17)_20_3.jpg", PAPER, SCAN))
+
+
+def test_scan_pages_of_one_work_are_grouped():
+    page_17 = "img/word_croped_Скан_20200929_5 (17)_20_3.jpg"
+    page_18 = "img/word_croped_Скан_20200929_5 (18)_2_1.jpg"
+    other_batch = "img/word_croped_Скан_20200929_6 (17)_20_3.jpg"
+    assert extract_doc_id(page_17, PAPER, SCAN, GROUP) == "scan:word_croped_Скан_20200929_5"
+    assert extract_doc_id(page_17, PAPER, SCAN, GROUP) == extract_doc_id(page_18, PAPER, SCAN, GROUP)
+    assert extract_doc_id(page_17, PAPER, SCAN, GROUP) != extract_doc_id(other_batch, PAPER, SCAN, GROUP)
+    # Numeric paper ids are not affected by the grouping.
+    assert extract_doc_id("img/1023_013_003.jpg", PAPER, SCAN, GROUP) == "paper:1023"
+
+
+def test_split_keeps_documents_together():
+    rows = [{"path": f"{d}_{k}.png", "label": "сөз", "label_raw": "сөз", "doc_id": f"paper:{d}"}
+            for d in range(100) for k in range(1 + d % 7)]
+    splits = build_split(pd.DataFrame(rows), {"seed": 42, "subset_size": None, "val_frac": 0.1, "test_frac": 0.1})
+    doc_sets = [set(part["doc_id"]) for part in splits.values()]
+    assert not (doc_sets[0] & doc_sets[1] or doc_sets[0] & doc_sets[2] or doc_sets[1] & doc_sets[2])
+    assert sum(len(part) for part in splits.values()) == len(rows)
+
+
+def test_edit_distance_and_alignment():
+    assert edit_distance("қазақ", "казак") == 2
+    assert edit_distance("a b c".split(), "a c".split()) == 1
+    ops, inserted = align("қазақ", "казак")
+    assert ops == ["S", "M", "M", "M", "S"] and not inserted
+    ops, inserted = align("қала", "қалау")
+    assert ops == ["M"] * 4 and inserted == ["у"]
+    ops, inserted = align("білім", "блім")
+    assert ops.count("D") == 1 and not inserted
+
+
+def _predictions(rows):
+    """rows: (doc_id, label, pred, seen)"""
+    df = pd.DataFrame(rows, columns=["doc_id", "label", "pred", "seen_in_train"])
+    df["char_err"] = [edit_distance(p, t) for p, t in zip(df["pred"], df["label"])]
+    df["char_n"] = df["label"].str.len()
+    return df
+
+
+def test_punctuation_breakdown():
+    df = _predictions([("d1", "сөз,", "сөз.", True), ("d1", "қала.", "қала", True), ("d2", "иә,", "иә,", False),
+                       ("d2", "үй", "үй.", False)])
+    table = punctuation_breakdown(df).set_index("mark")
+    assert table.loc[",", "occurrences"] == 2 and table.loc[",", "substitutions"] == 1
+    assert table.loc[",", "most_common_substitute"] == "'.' (1)"
+    assert table.loc[".", "deletions"] == 1 and table.loc[".", "insertions"] == 1
+    assert table.loc[",", "labels_wrong_only_in_punctuation"] == 1
+
+
+def test_added_token_coverage():
+    table, summary = added_token_coverage(["қала", "әке", "үй", "ғ"], ["қала", "өз"])
+    assert summary["tokens_added"] == 9  # every distinct Cyrillic character of the training labels
+    assert summary["non_ascii_chars_in_test_but_not_train"] == ["з", "ө"]
+    assert set(table.loc[table["test_count"] > 0, "char"]) == {"қ", "а", "л"}
+
+
+def test_icc_and_design_effect():
+    clustered = pd.DataFrame({"doc": np.repeat(range(20), 10), "y": np.repeat([0, 1] * 10, 10)})
+    result = icc_anova(clustered, "y", "doc")
+    assert result["documents"] == 20 and result["icc"] > 0.95 and result["design_effect"] > 9
+    rng = np.random.default_rng(0)
+    independent = pd.DataFrame({"doc": np.repeat(range(200), 10), "y": rng.integers(0, 2, 2000)})
+    assert abs(icc_anova(independent, "y", "doc")["icc"]) < 0.05
+
+
+def test_matched_seen_unseen_uses_only_shared_cells():
+    rows = [(f"d{i}", "абв", "абв", True) for i in range(5)] + [(f"d{i}", "абв", "абг", False) for i in range(5)]
+    rows += [("d9", "абвгдеж", "", False)]  # a length with no seen label is left out
+    result = matched_seen_unseen(_predictions(rows), n_boot=50)
+    assert result["matched_cells"] == 1 and result["matched_images_unseen"] == 5
+    assert result["cer_seen_matched"] == 0 and round(result["cer_unseen_matched"], 2) == 33.33
