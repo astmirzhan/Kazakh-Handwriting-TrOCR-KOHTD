@@ -1,0 +1,12 @@
+# RunPod (for example RTX A6000). Same settings as default.yaml; only the paths are spelled out.
+#   python scripts/train_trocr.py --config configs/runpod.yaml --seeds 44
+base: default.yaml
+
+data:
+  data_dir: /workspace/KOHTD
+
+output_dir: /workspace/kohtd_runs
+
+trocr:
+  precision: fp16
+  num_workers: 8

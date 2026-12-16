@@ -408,16 +408,56 @@ def results_table(runs_dir: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
                            "lower_nopunct_wer", "cer_seen", "cer_unseen", "best_epoch", "epochs_run",
                            "minutes_per_epoch", "train_minutes", "parameters_m"]
                if c in runs.columns]
+    if "gpu" in runs.columns and runs["gpu"].nunique() > 1:
+        # Time is not comparable across GPU types; it is reported per GPU in timing_by_gpu.csv.
+        columns = [c for c in columns if c not in ("minutes_per_epoch", "train_minutes")]
     summary = runs.groupby("model")[columns].agg(["mean", "std"]).round(2)
     summary[("seeds", "n")] = runs.groupby("model").size()
     return runs, summary
 
 
 def hardware_check(runs: pd.DataFrame) -> dict:
-    """GPU types and total GPU hours. All runs should use one GPU type (reviewer E, minor 1)."""
-    gpus = sorted(runs["gpu"].dropna().unique()) if "gpu" in runs.columns else []
-    return {"gpu_types": gpus, "same_gpu_for_all_runs": len(gpus) == 1,
-            "gpu_hours_total": round(float(runs.get("train_minutes", pd.Series(dtype=float)).sum()) / 60, 2)}
+    """GPU, precision and split of every run (reviewer E, minor 1).
+
+    Runs may come from two GPU types (for example Kaggle T4 and RunPod A6000). Accuracy is then still
+    comparable if every run used the same precision and the same split, and if the three tokenizer
+    variants of each seed ran on the same GPU, so that A, B and C are compared on one machine.
+    Training time is compared only within one GPU type (see timing_by_gpu).
+    """
+    def distinct(column: str) -> list:
+        return sorted(runs[column].dropna().astype(str).unique()) if column in runs.columns else []
+
+    gpus = distinct("gpu")
+    trocr_runs = runs[runs["model"].str.startswith("trocr")] if "model" in runs.columns else runs.iloc[:0]
+    seeds_split_over_gpus = sorted(
+        int(seed) for seed, group in trocr_runs.groupby("seed") if group["gpu"].nunique() > 1
+    ) if "gpu" in trocr_runs.columns else []
+    runs_per_gpu = {
+        gpu: sorted(f"{model}/seed{seed}" for model, seed in zip(group["model"], group["seed"]))
+        for gpu, group in runs.groupby("gpu")
+    } if "gpu" in runs.columns else {}
+    return {
+        "gpu_types": gpus,
+        "same_gpu_for_all_runs": len(gpus) == 1,
+        "runs_per_gpu": runs_per_gpu,
+        "precisions": distinct("precision"),
+        "same_precision_for_all_trocr_runs": len(distinct("precision")) <= 1,
+        "split_fingerprints": distinct("split_fingerprint"),
+        "same_split_for_all_runs": len(distinct("split_fingerprint")) <= 1,
+        "trocr_seeds_with_variants_on_different_gpus": seeds_split_over_gpus,
+        "gpu_hours_total": round(float(runs.get("train_minutes", pd.Series(dtype=float)).sum()) / 60, 2),
+    }
+
+
+def timing_by_gpu(runs: pd.DataFrame) -> pd.DataFrame:
+    """Training time per model, separately for each GPU type: minutes per epoch are only
+    comparable between runs on the same GPU."""
+    columns = [c for c in ["minutes_per_epoch", "train_minutes", "eval_minutes", "epochs_run"] if c in runs.columns]
+    if "gpu" not in runs.columns or not columns:
+        return pd.DataFrame()
+    table = runs.groupby(["gpu", "model"])[columns].agg(["mean", "std"]).round(2)
+    table[("runs", "n")] = runs.groupby(["gpu", "model"]).size()
+    return table
 
 
 def pooled_doc_errors(runs_dir: Path, model: str) -> pd.DataFrame:

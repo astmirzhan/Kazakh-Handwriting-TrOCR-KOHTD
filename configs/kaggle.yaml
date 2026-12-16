@@ -1,0 +1,17 @@
+# Kaggle notebook with 2x T4. The notebook kaggle/kohtd_kaggle.ipynb finds the dataset under
+# /kaggle/input and writes configs/kaggle_session.yaml (base: kaggle.yaml) with the real path.
+base: default.yaml
+
+data:
+  data_dir: /kaggle/input/kohtd-subset
+
+# Everything in /kaggle/working is kept as the notebook's output when you "Save Version".
+output_dir: /kaggle/working/kohtd_runs
+
+trocr:
+  precision: fp16              # the T4 has no bf16
+  num_workers: 2               # Kaggle has 4 CPU cores, shared by two runs
+  keep_best_checkpoint: false  # /kaggle/working holds at most 20 GB
+
+crnn:
+  num_workers: 2

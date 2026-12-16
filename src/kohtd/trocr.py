@@ -4,6 +4,9 @@ from __future__ import annotations
 
 import inspect
 import math
+import os
+import random
+import shutil
 import time
 from pathlib import Path
 
@@ -15,6 +18,7 @@ from torch import nn
 from torch.utils.data import DataLoader, Dataset
 from transformers import TrOCRProcessor, VisionEncoderDecoderModel, get_linear_schedule_with_warmup
 
+from .data import split_fingerprint
 from .evaluate import save_test_results
 from .metrics import add_error_counts, summarize
 from .utils import autocast, get_device, gpu_name, set_seed
@@ -170,11 +174,17 @@ def cer(df: pd.DataFrame, predictions: list[str]) -> float:
 # Training
 # --------------------------------------------------------------------------------------
 
-def train(config: dict, splits: dict[str, pd.DataFrame], variant: str, seed: int, run_dir: Path) -> dict | None:
+def train(config: dict, splits: dict[str, pd.DataFrame], variant: str, seed: int, run_dir: Path,
+          deadline: float | None = None) -> dict | None:
     """Train one TrOCR model, pick the beam width on validation and evaluate on test.
 
     The checkpoint with the lowest greedy validation CER is kept. Training stops early after
     `patience` epochs without improvement. A run whose metrics.json exists is skipped.
+
+    With `trocr.resume` the training state is saved after every epoch, and a run that was cut
+    off continues from its last finished epoch. `deadline` (a time.time() value) stops the run
+    cleanly after the epoch during which it passes; the run then returns None and is resumed
+    the next time it is started.
     """
     cfg = config["trocr"]
     if (run_dir / "metrics.json").exists():
@@ -196,9 +206,19 @@ def train(config: dict, splits: dict[str, pd.DataFrame], variant: str, seed: int
     scheduler = get_linear_schedule_with_warmup(optimizer, int(cfg["warmup_frac"] * total_steps), total_steps)
     scaler = torch.amp.GradScaler(enabled=cfg["precision"] == "fp16" and device.type == "cuda")
 
-    history, best_cer, epochs_without_gain = [], math.inf, 0
-    start = time.time()
-    for epoch in range(1, cfg["max_epochs"] + 1):
+    resume_file = run_dir / "resume.pt"
+    use_resume = cfg.get("resume", True)
+    state = {"epoch": 0, "history": [], "best_cer": math.inf, "epochs_without_gain": 0,
+             "minutes": 0.0, "training_done": False}
+    if use_resume and resume_file.exists():
+        state = _load_resume(resume_file, model, optimizer, scheduler, scaler, train_loader.generator, device)
+        print(f"[TrOCR {variant} seed {seed}] resuming after epoch {state['epoch']} "
+              f"({state['minutes']:.1f} min of training so far)", flush=True)
+    history = state["history"]
+    start = time.time() - 60 * state["minutes"]  # training time adds up over interrupted sessions
+
+    while not state["training_done"]:
+        epoch = state["epoch"] + 1
         model.train()
         train_loss = 0.0
         for pixels, labels in train_loader:
@@ -226,20 +246,34 @@ def train(config: dict, splits: dict[str, pd.DataFrame], variant: str, seed: int
                         "minutes": round((time.time() - start) / 60, 2)})
         pd.DataFrame(history).to_csv(run_dir / "history.csv", index=False)
         print(f"[TrOCR {variant} seed {seed}] epoch {epoch}: train loss {history[-1]['train_loss']:.4f}, "
-              f"val loss {history[-1]['val_loss']:.4f}, val CER {val_cer:.2f}%", flush=True)
+              f"val loss {history[-1]['val_loss']:.4f}, val CER {val_cer:.2f}%, "
+              f"{history[-1]['minutes']:.1f} min", flush=True)
 
-        if val_cer < best_cer:
-            best_cer, epochs_without_gain = val_cer, 0
+        state["epoch"] = epoch
+        if val_cer < state["best_cer"]:
+            state["best_cer"], state["epochs_without_gain"] = val_cer, 0
             model.save_pretrained(run_dir / "best")
             processor.save_pretrained(run_dir / "best")
         else:
-            epochs_without_gain += 1
-            if epochs_without_gain >= cfg["patience"]:
+            state["epochs_without_gain"] += 1
+            if state["epochs_without_gain"] >= cfg["patience"]:
                 print(f"Early stopping after epoch {epoch}")
-                break
-    train_minutes = round((time.time() - start) / 60, 1)
+                state["training_done"] = True
+        if epoch >= cfg["max_epochs"]:
+            state["training_done"] = True
+        state["minutes"] = (time.time() - start) / 60
+        if use_resume:
+            _save_resume(resume_file, state, model, optimizer, scheduler, scaler, train_loader.generator)
+        if deadline is not None and time.time() > deadline:
+            print(f"[TrOCR {variant} seed {seed}] time limit reached after epoch {epoch}; "
+                  "start the run again to continue", flush=True)
+            return None
+    train_minutes = round(state["minutes"], 1)
 
     # Reload the best checkpoint, choose the beam width on validation, then decode the test set.
+    eval_start = time.time()
+    del model, optimizer, scheduler
+    torch.cuda.empty_cache()
     model = VisionEncoderDecoderModel.from_pretrained(run_dir / "best").to(device)
     processor = TrOCRProcessor.from_pretrained(run_dir / "best")
     val_cer_by_beam = {beam: round(cer(splits["val"], predict(model, processor, splits["val"], cfg, beam, max_len)), 3)
@@ -249,9 +283,49 @@ def train(config: dict, splits: dict[str, pd.DataFrame], variant: str, seed: int
 
     best_epoch = min(history, key=lambda h: h["val_cer_greedy"])["epoch"]
     extra = {**tok_stats, "best_epoch": best_epoch, "epochs_run": len(history), "beam": beam,
-             "val_cer_by_beam": val_cer_by_beam, "train_minutes": train_minutes, "gpu": gpu_name(),
-             "precision": cfg["precision"]}
+             "val_cer_by_beam": val_cer_by_beam, "train_minutes": train_minutes,
+             "eval_minutes": round((time.time() - eval_start) / 60, 1), "gpu": gpu_name(),
+             "precision": cfg["precision"], "split_fingerprint": split_fingerprint(splits)}
     metrics = save_test_results(run_dir, f"trocr_{variant}", seed, splits, test_preds, extra,
                                 n_boot=config["analysis"]["bootstrap"])
-    print(f"[TrOCR {variant} seed {seed}] test CER {metrics['cer']:.2f}%, WER {metrics['wer']:.2f}%")
+    resume_file.unlink(missing_ok=True)
+    if not cfg.get("keep_best_checkpoint", True):
+        shutil.rmtree(run_dir / "best", ignore_errors=True)
+    print(f"[TrOCR {variant} seed {seed}] test CER {metrics['cer']:.2f}%, WER {metrics['wer']:.2f}% "
+          f"(training {train_minutes} min, evaluation {extra['eval_minutes']} min)")
     return metrics
+
+
+def _save_resume(path: Path, state: dict, model, optimizer, scheduler, scaler, generator) -> None:
+    """Save everything needed to continue training; written to a temporary file first, so a
+    session that is killed while saving leaves the previous checkpoint intact."""
+    payload = {
+        "state": state,
+        "model": model.state_dict(),
+        "optimizer": optimizer.state_dict(),
+        "scheduler": scheduler.state_dict(),
+        "scaler": scaler.state_dict(),
+        "generator": generator.get_state() if generator is not None else None,
+        "rng": {"python": random.getstate(), "numpy": np.random.get_state(), "torch": torch.get_rng_state(),
+                "cuda": torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None},
+    }
+    tmp = path.with_suffix(".tmp")
+    torch.save(payload, tmp)
+    os.replace(tmp, path)
+
+
+def _load_resume(path: Path, model, optimizer, scheduler, scaler, generator, device) -> dict:
+    payload = torch.load(path, map_location=device, weights_only=False)
+    model.load_state_dict(payload["model"])
+    optimizer.load_state_dict(payload["optimizer"])
+    scheduler.load_state_dict(payload["scheduler"])
+    scaler.load_state_dict(payload["scaler"])
+    if generator is not None and payload["generator"] is not None:
+        generator.set_state(payload["generator"])
+    rng = payload["rng"]
+    random.setstate(rng["python"])
+    np.random.set_state(rng["numpy"])
+    torch.set_rng_state(rng["torch"])
+    if rng["cuda"] is not None and torch.cuda.is_available() and len(rng["cuda"]) == torch.cuda.device_count():
+        torch.cuda.set_rng_state_all(rng["cuda"])
+    return payload["state"]

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import random
 import re
@@ -221,7 +222,7 @@ def write_split(splits: dict[str, pd.DataFrame], run_dir: Path, public_dir: Path
         pd.DataFrame({"path": relative, "doc_id": part["doc_id"]}).to_csv(
             public_dir / f"{name}.txt", sep="\t", index=False
         )
-    stats = split_stats(splits)
+    stats = {"fingerprint": split_fingerprint(splits), **split_stats(splits)}
     if full_df is not None:
         # The subset (all three splits together) compared with every labelled image.
         stats["subset_vs_full"] = {
@@ -233,13 +234,31 @@ def write_split(splits: dict[str, pd.DataFrame], run_dir: Path, public_dir: Path
     return stats
 
 
-def load_split(run_dir: Path) -> dict[str, pd.DataFrame]:
+def load_split(run_dir: Path, data_dir: str | Path | None = None) -> dict[str, pd.DataFrame]:
+    """Read the split. If the images are not at the saved paths (a split made on another machine,
+    for example Kaggle and RunPod), each image is looked up by file name under `data_dir`."""
     folder = run_dir / "split"
     if not (folder / "train.csv").exists():
         raise FileNotFoundError(f"No split in {folder}. Run scripts/make_split.py first.")
-    return {
+    splits = {
         name: pd.read_csv(folder / f"{name}.csv", dtype=str, keep_default_na=False) for name in SPLIT_NAMES
     }
+    if data_dir is not None and not all(Path(p).exists() for p in splits["train"]["path"].head(20)):
+        images = {p.name: str(p) for p in Path(data_dir).rglob("*") if p.suffix.lower() in IMAGE_EXTENSIONS}
+        for name, part in splits.items():
+            names = part["path"].map(lambda p: Path(p).name)
+            missing = int((~names.isin(images)).sum())
+            if missing:
+                raise FileNotFoundError(f"{missing} images of the {name} split are not under {data_dir}")
+            part["path"] = names.map(images)
+    return splits
+
+
+def split_fingerprint(splits: dict[str, pd.DataFrame]) -> str:
+    """A short hash of which image (by file name) is in which subset. Two machines that built or
+    loaded the same split print the same fingerprint, whatever folder the data is in."""
+    lines = sorted(f"{name}\t{Path(p).name}" for name, part in splits.items() for p in part["path"])
+    return hashlib.sha256("\n".join(lines).encode("utf-8")).hexdigest()[:12]
 
 
 def _relative(path: str, root: Path) -> str:

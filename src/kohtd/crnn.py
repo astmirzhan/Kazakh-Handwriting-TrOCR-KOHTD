@@ -13,6 +13,7 @@ from PIL import Image
 from torch import nn
 from torch.utils.data import DataLoader, Dataset
 
+from .data import split_fingerprint
 from .evaluate import save_test_results
 from .metrics import add_error_counts, summarize
 from .utils import get_device, gpu_name, set_seed
@@ -164,7 +165,8 @@ def train(config: dict, splits: dict[str, pd.DataFrame], seed: int, run_dir: Pat
     test_preds = predict(model, charset, splits["test"], cfg)
     extra = {"parameters_m": round(n_params / 1e6, 2), "charset_size": len(charset.chars),
              "best_epoch": min(history, key=lambda h: h["val_cer"])["epoch"], "epochs_run": len(history),
-             "train_minutes": round((time.time() - start) / 60, 1), "gpu": gpu_name()}
+             "train_minutes": round((time.time() - start) / 60, 1), "gpu": gpu_name(),
+             "split_fingerprint": split_fingerprint(splits)}
     metrics = save_test_results(run_dir, "crnn", seed, splits, test_preds, extra,
                                 n_boot=config["analysis"]["bootstrap"])
     print(f"[CRNN seed {seed}] test CER {metrics['cer']:.2f}%, WER {metrics['wer']:.2f}%")

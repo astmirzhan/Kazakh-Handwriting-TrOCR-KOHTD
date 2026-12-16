@@ -29,6 +29,7 @@ def main() -> None:
     splits = build_split(df, config["split"])
     stats = write_split(splits, run_dir, REPO_ROOT / "splits", Path(config["data"]["data_dir"]), full_df=df)
     print(json.dumps(stats, indent=2))
+    print(f"\nSplit fingerprint: {stats['fingerprint']} (must be the same on every machine that trains)")
     print(f"\nSplit saved to {run_dir / 'split'}; file lists for publication in {REPO_ROOT / 'splits'}")
 
 

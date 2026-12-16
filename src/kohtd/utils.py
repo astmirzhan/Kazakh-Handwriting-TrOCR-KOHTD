@@ -12,8 +12,26 @@ import yaml
 
 
 def load_config(path: str | Path) -> dict:
+    """Read a YAML config. A config may start from another one with `base: other.yaml`
+    (a path relative to its own folder); its own values then replace those of the base."""
+    path = Path(path)
     with open(path, encoding="utf-8") as f:
-        return yaml.safe_load(f)
+        config = yaml.safe_load(f) or {}
+    base = config.pop("base", None)
+    if base:
+        config = _merge(load_config(path.parent / base), config)
+    return config
+
+
+def _merge(base: dict, override: dict) -> dict:
+    """Nested dict merge: values in `override` win, sub-dicts are merged key by key."""
+    merged = dict(base)
+    for key, value in override.items():
+        if isinstance(value, dict) and isinstance(merged.get(key), dict):
+            merged[key] = _merge(merged[key], value)
+        else:
+            merged[key] = value
+    return merged
 
 
 def set_seed(seed: int) -> None:

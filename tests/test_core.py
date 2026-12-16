@@ -5,14 +5,15 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from kohtd.analysis import (added_token_coverage, align, icc_anova, matched_seen_unseen,
+from kohtd.analysis import (added_token_coverage, align, hardware_check, icc_anova, matched_seen_unseen,
                             punctuation_breakdown)
-from kohtd.data import build_split, extract_doc_id, normalize_label
+from kohtd.data import build_split, extract_doc_id, load_split, normalize_label, split_fingerprint
 from kohtd.metrics import edit_distance
 from kohtd.utils import load_config
 
+CONFIGS = Path(__file__).resolve().parents[1] / "configs"
 # Test the same patterns that the experiments use, not a copy of them.
-_DATA_CFG = load_config(Path(__file__).resolve().parents[1] / "configs" / "default.yaml")["data"]
+_DATA_CFG = load_config(CONFIGS / "default.yaml")["data"]
 PAPER, SCAN = _DATA_CFG["paper_id_pattern"], _DATA_CFG["scan_suffix_pattern"]
 GROUP = _DATA_CFG["scan_group_pattern"]
 
@@ -106,3 +107,49 @@ def test_matched_seen_unseen_uses_only_shared_cells():
     result = matched_seen_unseen(_predictions(rows), n_boot=50)
     assert result["matched_cells"] == 1 and result["matched_images_unseen"] == 5
     assert result["cer_seen_matched"] == 0 and round(result["cer_unseen_matched"], 2) == 33.33
+
+
+def test_platform_configs_share_the_experiment_settings():
+    default, kaggle, runpod = (load_config(CONFIGS / f"{name}.yaml") for name in ("default", "kaggle", "runpod"))
+    for config in (kaggle, runpod):
+        assert config["trocr"]["precision"] == "fp16"  # the same precision on T4 and A6000
+        for section in ("split", "analysis"):
+            assert config[section] == default[section]
+        for key in ("learning_rate", "batch_size", "max_epochs", "patience", "beam_widths", "variants"):
+            assert config["trocr"][key] == default["trocr"][key]
+        assert config["data"]["paper_id_pattern"] == default["data"]["paper_id_pattern"]
+    assert kaggle["output_dir"].startswith("/kaggle/working")
+
+
+def test_split_moves_between_machines(tmp_path):
+    # The split was made on one machine; on another the same images sit in another folder.
+    data = tmp_path / "elsewhere" / "nested"
+    data.mkdir(parents=True)
+    rows = {"train": ["1_0.png", "1_1.png"], "val": ["2_0.png"], "test": ["3_0.png"]}
+    (tmp_path / "split").mkdir()
+    for name, files in rows.items():
+        for f in files:
+            (data / f).touch()
+        pd.DataFrame({"path": [f"/kaggle/input/kohtd/img/{f}" for f in files], "label": "сөз",
+                      "label_raw": "сөз", "doc_id": "paper:1"}).to_csv(tmp_path / "split" / f"{name}.csv", index=False)
+    original = load_split(tmp_path)
+    moved = load_split(tmp_path, tmp_path / "elsewhere")
+    assert moved["train"]["path"].tolist() == [str(data / "1_0.png"), str(data / "1_1.png")]
+    assert split_fingerprint(moved) == split_fingerprint(original)
+
+
+def test_hardware_check_with_two_gpu_types():
+    runs = pd.DataFrame({
+        "model": ["trocr_A", "trocr_B", "trocr_C", "trocr_A", "trocr_B", "trocr_C", "crnn"],
+        "seed": [42, 42, 42, 44, 44, 44, 44],
+        "gpu": ["Tesla T4"] * 3 + ["NVIDIA RTX A6000"] * 4,
+        "precision": ["fp16"] * 6 + [None],
+        "split_fingerprint": ["abc"] * 7,
+        "train_minutes": [60.0] * 7,
+    })
+    check = hardware_check(runs)
+    assert not check["same_gpu_for_all_runs"]
+    assert check["same_precision_for_all_trocr_runs"] and check["same_split_for_all_runs"]
+    assert check["trocr_seeds_with_variants_on_different_gpus"] == []
+    runs.loc[2, "gpu"] = "NVIDIA RTX A6000"  # variant C of seed 42 moved to the other GPU
+    assert hardware_check(runs)["trocr_seeds_with_variants_on_different_gpus"] == [42]

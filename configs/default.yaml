@@ -39,9 +39,17 @@ trocr:
   max_epochs: 15
   patience: 2            # stop after this many epochs without a lower validation CER
   grad_clip: 1.0
-  precision: bf16        # bf16 on A100/H100/L40S/RTX 4090; fp16 on T4/V100
+  # fp16 for every run of the paper: the Kaggle T4 has no bf16, and one precision on every GPU
+  # keeps the numbers comparable. bf16 is fine for runs that are all on A100/H100/L40S/RTX 4090.
+  precision: fp16
   beam_widths: [1, 2, 4, 8]
   num_workers: 8
+  # After each epoch the full training state is saved to <run>/resume.pt, so an interrupted run
+  # (for example at the Kaggle 12-hour limit) continues from its last finished epoch.
+  resume: true
+  # Keep the best model weights (<run>/best/, about 1.3 GB) after the test set is decoded.
+  # Only predictions and metrics are needed for the paper.
+  keep_best_checkpoint: true
 
 crnn:
   height: 64

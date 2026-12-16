@@ -7,7 +7,8 @@ Writes to <output_dir>/results/:
   results_mean_std.csv     mean and standard deviation over seeds per model
   aggregate_ci.json        CER and WER per model pooled over seeds, with document-level bootstrap 95% CIs
   model_comparison.json    paired document-level bootstrap against the reference model
-  hardware.json            GPU types used and total GPU hours (all runs should use one GPU type)
+  hardware.json            GPU, precision and split fingerprint of the runs, total GPU hours
+  timing_by_gpu.csv        minutes per epoch and per run for each model, separately per GPU type
   added_tokens.csv/.json   characters added as tokens in variants B and C, and their train/test counts
   letter_analysis.csv      per run: Kazakh-specific vs shared letters, excluded letters, ICC and
                            design effect, seen vs unseen CER matched on length and punctuation
@@ -22,7 +23,7 @@ from pathlib import Path
 import pandas as pd
 
 from kohtd.analysis import (added_token_coverage, aggregate_ci, analyze_run, compare_models,
-                            hardware_check, results_table)
+                            hardware_check, results_table, timing_by_gpu)
 from kohtd.data import load_split
 from kohtd.utils import load_config
 
@@ -60,9 +61,21 @@ def main() -> None:
 
     hardware = hardware_check(runs)
     save_json("hardware.json", hardware)
+    timing = timing_by_gpu(runs)
+    timing.to_csv(results_dir / "timing_by_gpu.csv")
+    print("Training time per GPU type (compare time only within one GPU):\n", timing.to_string(), "\n")
     if not hardware["same_gpu_for_all_runs"]:
-        print(f"WARNING: runs used different GPU types {hardware['gpu_types']}; "
-              "seed-to-seed differences then include hardware effects.\n")
+        print(f"Note: runs used {len(hardware['gpu_types'])} GPU types: {hardware['runs_per_gpu']}. "
+              "Report the GPU of each run in the paper; time per epoch is in timing_by_gpu.csv.")
+    if not hardware["same_precision_for_all_trocr_runs"]:
+        print(f"WARNING: runs used different precisions {hardware['precisions']}; CER may not be comparable.")
+    if not hardware["same_split_for_all_runs"]:
+        print(f"WARNING: runs used different splits {hardware['split_fingerprints']}; results are not comparable.")
+    if hardware["trocr_seeds_with_variants_on_different_gpus"]:
+        print("WARNING: the tokenizer variants of seeds "
+              f"{hardware['trocr_seeds_with_variants_on_different_gpus']} ran on different GPUs; "
+              "compare A, B and C within one seed with care.")
+    print()
 
     pooled = aggregate_ci(runs_dir, n_boot)
     save_json("aggregate_ci.json", pooled)

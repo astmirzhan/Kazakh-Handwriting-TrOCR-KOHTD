@@ -60,7 +60,7 @@ bash scripts/setup_runpod.sh        # pip install -e .
 ```
 
 Put KOHTD under `/workspace/KOHTD` (a RunPod network volume keeps it between pods), or change
-`data.data_dir` in `configs/default.yaml`.
+`data.data_dir` in `configs/runpod.yaml`.
 
 ## Running
 
@@ -69,7 +69,7 @@ Put KOHTD under `/workspace/KOHTD` (a RunPod network volume keeps it between pod
    matches the examination paper of each image before going on.
 
    ```bash
-   python scripts/inspect_data.py
+   python scripts/inspect_data.py --config configs/runpod.yaml
    ```
 
    Scan images (names like `word_croped_Скан_20200929_5 (17)_20_3.jpg`) get one id per scanned
@@ -79,30 +79,53 @@ Put KOHTD under `/workspace/KOHTD` (a RunPod network volume keeps it between pod
 2. **Build the split** (once; every run reuses it):
 
    ```bash
-   python scripts/make_split.py
+   python scripts/make_split.py --config configs/runpod.yaml
    ```
 
-3. **One TrOCR run first**, to check the epoch budget. If the best epoch in
-   `<output_dir>/runs/trocr_C_seed42/history.csv` is close to `max_epochs`, raise `max_epochs`.
+3. **A pilot run** to time one epoch on your GPU (one variant, one seed, one epoch; written to
+   `<output_dir>/pilot/`, not used in the paper):
 
    ```bash
-   python scripts/train_trocr.py --variants C --seeds 42
+   python scripts/train_trocr.py --config configs/runpod.yaml --pilot
    ```
 
-4. **Everything else.** Finished runs are skipped, so the command can be restarted after an interruption.
-   On RunPod, run it in the background so it survives a closed browser tab:
+4. **Everything else.** Finished runs are skipped and an interrupted run continues from its last epoch
+   (`<run>/resume.pt`), so a command can simply be started again. On RunPod, run it in the background
+   so it survives a closed browser tab:
 
    ```bash
-   nohup bash scripts/run_all.sh > run_all.log 2>&1 &
+   nohup bash scripts/run_all.sh configs/runpod.yaml > run_all.log 2>&1 &
    tail -f run_all.log
    ```
 
    Or step by step: `scripts/train_trocr.py`, `scripts/train_crnn.py`, `scripts/analyze.py`.
 
-Run all experiments on the same GPU type, so that differences between seeds and models are not mixed
-with hardware effects and training times are comparable. `run_all.sh` prints the GPU, every run saves
-it in `metrics.json`, and `analyze.py` warns if the runs used different GPU types. Use
-`precision: fp16` on T4 or V100 GPUs and `bf16` on A100, H100, L40S or RTX 4090.
+All runs of the paper use `precision: fp16`, so that results from a T4 and from an A6000 are comparable.
+Every run saves its GPU, precision and split fingerprint in `metrics.json`; `analyze.py` reports the GPU
+of each run, compares training time only within one GPU type, and warns if precision or split differ.
+
+### Splitting the runs between Kaggle and RunPod
+
+The paper's TrOCR runs can be shared between a free Kaggle notebook (2x T4) and a RunPod pod:
+
+| Where | Runs | Command |
+|---|---|---|
+| Kaggle, `kaggle/kohtd_kaggle.ipynb` | TrOCR A, B, C for seeds 42 and 43, one seed per GPU | the notebook |
+| RunPod, `configs/runpod.yaml` | TrOCR A, B, C for seed 44, and the CRNN for all seeds | `bash scripts/run_runpod.sh 44` |
+
+All three variants of a seed run on the same GPU, so that A, B and C are compared on one machine. Both
+machines must use the same split: `make_split.py` prints a split fingerprint, and the Kaggle notebook
+prints the fingerprint it uses; the two must match. A split folder copied from the other machine also
+works, because images are looked up by file name. Afterwards copy Kaggle's finished runs next to the
+RunPod ones and analyze everything together:
+
+```bash
+python scripts/merge_runs.py /workspace/kaggle_output/kohtd_runs --config configs/runpod.yaml
+python scripts/analyze.py --config configs/runpod.yaml
+```
+
+`merge_runs.py` copies only finished runs, without model weights, and refuses runs made on another split.
+See [`kaggle/README.md`](kaggle/README.md) for the Kaggle steps.
 
 Quick checks without a GPU: `python -m pytest tests`.
 
@@ -115,23 +138,28 @@ Everything is written to `output_dir` (default `/workspace/kohtd_runs`):
 | `split/` | train/val/test CSVs with labels, and split statistics (including the subset compared with the full dataset) |
 | `runs/<model>_seed<seed>/history.csv` | loss and validation CER per epoch |
 | `runs/<model>_seed<seed>/test_predictions.csv` | prediction and edit counts for every test image |
-| `runs/<model>_seed<seed>/metrics.json` | test metrics, bootstrap CIs, best epoch, beam width, parameters, training time, GPU |
+| `runs/<model>_seed<seed>/metrics.json` | test metrics, bootstrap CIs, best epoch, beam width, parameters, training and evaluation time, GPU, precision, split fingerprint |
 | `runs/<model>_seed<seed>/analysis/` | per-letter table, group averages, regressions, ICC, punctuation breakdown, seen/unseen by length and matched |
 | `results/results_mean_std.csv` | mean and standard deviation over seeds per model |
 | `results/aggregate_ci.json` | CER and WER per model pooled over seeds, with document-level bootstrap CIs |
 | `results/model_comparison.json` | paired document-level bootstrap of each model against TrOCR variant C |
 | `results/added_tokens.csv` | characters added as tokens in variants B and C, with train and test counts |
-| `results/hardware.json` | GPU types used and total GPU hours |
+| `results/hardware.json` | GPU, precision and split fingerprint of the runs, total GPU hours |
+| `results/timing_by_gpu.csv` | minutes per epoch and per run for each model, per GPU type |
 | `results/letter_analysis.csv` | Kazakh-specific vs shared letters for every run |
 
-Model checkpoints (`best/`, `best.pt`) are large and are not meant to be committed.
+Model checkpoints (`best/`, `best.pt`) and resume checkpoints (`resume.pt`) are large and are not meant to be
+committed. With `trocr.keep_best_checkpoint: false` (the Kaggle config) `best/` is deleted once the test set is decoded.
 
 ## Repository layout
 
 ```
 configs/default.yaml   all settings: paths, split, seeds, training, analysis
+configs/runpod.yaml    RunPod paths (inherits default.yaml)
+configs/kaggle.yaml    Kaggle paths, fewer data loader workers, no kept weights (inherits default.yaml)
+kaggle/                Kaggle notebook for two runs in parallel on 2x T4
 src/kohtd/             data and split, TrOCR, CRNN, metrics, letter-level analysis
-scripts/               command-line entry points and RunPod helpers
+scripts/               command-line entry points, RunPod helpers, merging runs from two machines
 splits/                published split file lists
 tests/                 checks that run without a GPU
 ```

@@ -1,6 +1,6 @@
 """Train the CRNN baseline on the same split for the given seeds (default: all from the config).
 
-    python scripts/train_crnn.py --config configs/default.yaml
+    python scripts/train_crnn.py --config configs/runpod.yaml
 """
 
 import argparse
@@ -18,7 +18,7 @@ def main() -> None:
     args = parser.parse_args()
     config = load_config(args.config)
     output_dir = Path(config["output_dir"])
-    splits = load_split(output_dir)
+    splits = load_split(output_dir, config["data"]["data_dir"])
 
     for seed in args.seeds or config["seeds"]:
         crnn.train(config, splits, seed, output_dir / "runs" / f"crnn_seed{seed}")
