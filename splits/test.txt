@@ -1,0 +1,3004 @@
+path	doc_id
+img/word_croped_Скан_20200925_3 (10)_-1_3.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (10)_17_4.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (10)_19_2.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (10)_23_2.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (10)_26_1.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (11)_4_0.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (11)_5_2.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (11)_5_5.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (12)_12_0.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (12)_16_1.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (12)_17_1.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (12)_18_3.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (12)_1_3.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (12)_22_4.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (12)_5_0.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (2)_-1_0.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (2)_11_1.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (2)_13_0.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (3)_0_1.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (3)_10_0.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (3)_11_0.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (3)_12_1.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (3)_14_2.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (3)_16_5.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (3)_20_2.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (3)_20_4.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (3)_6_0.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (5)_12_3.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (5)_13_4.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (5)_2_1.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (6)_10_4.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (6)_7_1.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (6)_8_4.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (7)_13_4.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (7)_8_0.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (7)_9_3.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (8)_22_1.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (8)_3_1.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (8)_4_3.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (9)_0_3.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (9)_2_2.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (9)_4_3.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3 (9)_7_6.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3_0_2.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3_11_2.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3_15_0.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3_21_4.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3_2_2.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3_2_3.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3_3_4.jpg	scan:word_croped_Скан_20200925_3
+img/word_croped_Скан_20200925_3_4_0.jpg	scan:word_croped_Скан_20200925_3
+img/1313_003_006.jpg	paper:1313
+img/word_croped_Скан_20200930_7 (2)_-1_2.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7 (2)_5_4.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7 (2)_6_0.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7 (2)_7_0.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7 (2)_8_2.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7 (3)_0_1.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7 (3)_16_0.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7 (3)_19_4.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7 (3)_22_3.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7 (3)_3_5.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7_13_5.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7_14_6.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7_15_3.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7_16_2.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7_18_1.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7_19_1.jpg	scan:word_croped_Скан_20200930_7
+img/word_croped_Скан_20200930_7_19_4.jpg	scan:word_croped_Скан_20200930_7
+img/1780_003_003.jpg	paper:1780
+img/1780_003_004.jpg	paper:1780
+img/1780_004_004.jpg	paper:1780
+img/1780_005_002.jpg	paper:1780
+img/1780_005_004.jpg	paper:1780
+img/1780_006_003.jpg	paper:1780
+img/1780_008_003.jpg	paper:1780
+img/1780_009_004.jpg	paper:1780
+img/1780_011_001.jpg	paper:1780
+img/1683_001_004.jpg	paper:1683
+img/1683_001_005.jpg	paper:1683
+img/1683_003_006.jpg	paper:1683
+img/1683_004_001.jpg	paper:1683
+img/1683_004_004.jpg	paper:1683
+img/1683_005_003.jpg	paper:1683
+img/1683_006_001.jpg	paper:1683
+img/1683_006_003.jpg	paper:1683
+img/1683_007_001.jpg	paper:1683
+img/1683_010_001.jpg	paper:1683
+img/1683_010_002.jpg	paper:1683
+img/1683_010_004.jpg	paper:1683
+img/1683_011_001.jpg	paper:1683
+img/1683_011_005.jpg	paper:1683
+img/1683_012_005.jpg	paper:1683
+img/83_001_007.jpg	paper:83
+img/83_002_003.jpg	paper:83
+img/83_008_001.jpg	paper:83
+img/83_008_003.jpg	paper:83
+img/83_010_001.jpg	paper:83
+img/83_011_002.jpg	paper:83
+img/83_011_004.jpg	paper:83
+img/83_012_001.jpg	paper:83
+img/83_013_004.jpg	paper:83
+img/83_013_005.jpg	paper:83
+img/83_014_001.jpg	paper:83
+img/83_015_002.jpg	paper:83
+img/83_015_003.jpg	paper:83
+img/83_018_004.jpg	paper:83
+img/83_019_002.jpg	paper:83
+img/83_019_003.jpg	paper:83
+img/83_019_004.jpg	paper:83
+img/83_020_001.jpg	paper:83
+img/83_021_004.jpg	paper:83
+img/1367_004_001.jpg	paper:1367
+img/1367_004_003.jpg	paper:1367
+img/1367_007_001.jpg	paper:1367
+img/1367_007_002.jpg	paper:1367
+img/1367_007_003.jpg	paper:1367
+img/1367_008_007.jpg	paper:1367
+img/1367_010_007.jpg	paper:1367
+img/1367_011_005.jpg	paper:1367
+img/1367_013_006.jpg	paper:1367
+img/244_003_001.jpg	paper:244
+img/244_004_003.jpg	paper:244
+img/244_006_001.jpg	paper:244
+img/1441_002_002.jpg	paper:1441
+img/1441_002_003.jpg	paper:1441
+img/1441_003_001.jpg	paper:1441
+img/1441_010_006.jpg	paper:1441
+img/1441_011_003.jpg	paper:1441
+img/1441_011_005.jpg	paper:1441
+img/1441_013_002.jpg	paper:1441
+img/1441_014_003.jpg	paper:1441
+img/1441_014_005.jpg	paper:1441
+img/1441_015_001.jpg	paper:1441
+img/1441_016_001.jpg	paper:1441
+img/1441_016_003.jpg	paper:1441
+img/1441_017_002.jpg	paper:1441
+img/1441_018_001.jpg	paper:1441
+img/1441_018_005.jpg	paper:1441
+img/1441_019_001.jpg	paper:1441
+img/94_002_001.jpg	paper:94
+img/94_004_005.jpg	paper:94
+img/94_008_002.jpg	paper:94
+img/94_010_005.jpg	paper:94
+img/94_010_007.jpg	paper:94
+img/94_011_001.jpg	paper:94
+img/94_011_004.jpg	paper:94
+img/94_011_005.jpg	paper:94
+img/94_013_001.jpg	paper:94
+img/94_015_003.jpg	paper:94
+img/94_015_005.jpg	paper:94
+img/94_015_006.jpg	paper:94
+img/94_016_002.jpg	paper:94
+img/94_016_006.jpg	paper:94
+img/94_017_002.jpg	paper:94
+img/94_017_004.jpg	paper:94
+img/94_017_006.jpg	paper:94
+img/94_019_003.jpg	paper:94
+img/94_019_008.jpg	paper:94
+img/94_020_001.jpg	paper:94
+img/94_021_002.jpg	paper:94
+img/94_023_002.jpg	paper:94
+img/94_023_004.jpg	paper:94
+img/94_023_005.jpg	paper:94
+img/94_023_006.jpg	paper:94
+img/94_024_004.jpg	paper:94
+img/94_025_002.jpg	paper:94
+img/94_025_005.jpg	paper:94
+img/94_026_005.jpg	paper:94
+img/94_026_006.jpg	paper:94
+img/94_027_004.jpg	paper:94
+img/94_027_005.jpg	paper:94
+img/900_002_001.jpg	paper:900
+img/900_002_002.jpg	paper:900
+img/900_003_006.jpg	paper:900
+img/900_005_008.jpg	paper:900
+img/900_007_004.jpg	paper:900
+img/900_007_005.jpg	paper:900
+img/900_008_002.jpg	paper:900
+img/900_010_007.jpg	paper:900
+img/900_011_003.jpg	paper:900
+img/900_014_002.jpg	paper:900
+img/900_015_005.jpg	paper:900
+img/900_016_003.jpg	paper:900
+img/900_016_005.jpg	paper:900
+img/900_017_004.jpg	paper:900
+img/900_018_004.jpg	paper:900
+img/900_018_005.jpg	paper:900
+img/900_019_003.jpg	paper:900
+img/900_020_002.jpg	paper:900
+img/1086_003_004.jpg	paper:1086
+img/1086_004_009.jpg	paper:1086
+img/1086_006_002.jpg	paper:1086
+img/1086_006_003.jpg	paper:1086
+img/1086_007_003.jpg	paper:1086
+img/1086_007_004.jpg	paper:1086
+img/1086_008_006.jpg	paper:1086
+img/1086_009_004.jpg	paper:1086
+img/1086_010_002.jpg	paper:1086
+img/1086_012_006.jpg	paper:1086
+img/1086_013_002.jpg	paper:1086
+img/1086_015_003.jpg	paper:1086
+img/1086_019_001.jpg	paper:1086
+img/1086_020_006.jpg	paper:1086
+img/1086_021_003.jpg	paper:1086
+img/1086_022_004.jpg	paper:1086
+img/1086_023_001.jpg	paper:1086
+img/1086_025_002.jpg	paper:1086
+img/1086_025_003.jpg	paper:1086
+img/1086_027_002.jpg	paper:1086
+img/1086_027_004.jpg	paper:1086
+img/935_002_001.jpg	paper:935
+img/935_003_006.jpg	paper:935
+img/935_003_007.jpg	paper:935
+img/935_004_003.jpg	paper:935
+img/935_006_005.jpg	paper:935
+img/935_007_005.jpg	paper:935
+img/935_008_008.jpg	paper:935
+img/935_009_006.jpg	paper:935
+img/935_011_001.jpg	paper:935
+img/935_011_007.jpg	paper:935
+img/935_012_001.jpg	paper:935
+img/935_012_009.jpg	paper:935
+img/935_013_001.jpg	paper:935
+img/935_014_001.jpg	paper:935
+img/word_croped_Скан_20200925_30 (2)_4_2.jpg	scan:word_croped_Скан_20200925_30
+img/word_croped_Скан_20200925_30_11_2.jpg	scan:word_croped_Скан_20200925_30
+img/word_croped_Скан_20200925_30_20_2.jpg	scan:word_croped_Скан_20200925_30
+img/word_croped_Скан_20200925_30_2_0.jpg	scan:word_croped_Скан_20200925_30
+img/word_croped_Скан_20200925_30_4_1.jpg	scan:word_croped_Скан_20200925_30
+img/386_002_001.jpg	paper:386
+img/386_002_002.jpg	paper:386
+img/386_002_004.jpg	paper:386
+img/386_002_006.jpg	paper:386
+img/386_003_001.jpg	paper:386
+img/386_004_002.jpg	paper:386
+img/386_005_002.jpg	paper:386
+img/386_006_002.jpg	paper:386
+img/386_008_005.jpg	paper:386
+img/386_011_002.jpg	paper:386
+img/386_012_005.jpg	paper:386
+img/386_012_007.jpg	paper:386
+img/386_013_002.jpg	paper:386
+img/386_014_003.jpg	paper:386
+img/386_014_005.jpg	paper:386
+img/386_015_001.jpg	paper:386
+img/386_015_004.jpg	paper:386
+img/386_017_003.jpg	paper:386
+img/386_021_001.jpg	paper:386
+img/386_021_003.jpg	paper:386
+img/386_022_001.jpg	paper:386
+img/386_022_004.jpg	paper:386
+img/386_024_006.jpg	paper:386
+img/181_004_002.jpg	paper:181
+img/181_005_006.jpg	paper:181
+img/181_008_001.jpg	paper:181
+img/181_008_003.jpg	paper:181
+img/181_008_004.jpg	paper:181
+img/181_009_002.jpg	paper:181
+img/181_009_003.jpg	paper:181
+img/181_015_002.jpg	paper:181
+img/word_croped_Скан_20200923_9 (2)_15_5.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (2)_7_2.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (2)_8_0.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (2)_9_0.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (3)_10_6.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (3)_12_0.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (3)_12_1.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (3)_13_5.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (3)_15_4.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (3)_1_0.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (3)_1_4.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (3)_3_2.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (5)_11_2.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (5)_13_5.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (5)_2_1.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (5)_5_0.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (5)_6_3.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (5)_9_2.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9 (5)_9_3.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9_10_4.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9_20_2.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9_23_4.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9_24_3.jpg	scan:word_croped_Скан_20200923_9
+img/word_croped_Скан_20200923_9_25_5.jpg	scan:word_croped_Скан_20200923_9
+img/997_001_004.jpg	paper:997
+img/997_002_001.jpg	paper:997
+img/997_002_002.jpg	paper:997
+img/997_002_004.jpg	paper:997
+img/997_003_003.jpg	paper:997
+img/997_003_004.jpg	paper:997
+img/997_003_005.jpg	paper:997
+img/997_003_007.jpg	paper:997
+img/997_004_001.jpg	paper:997
+img/997_005_001.jpg	paper:997
+img/997_005_004.jpg	paper:997
+img/997_006_002.jpg	paper:997
+img/997_007_001.jpg	paper:997
+img/997_007_004.jpg	paper:997
+img/997_008_003.jpg	paper:997
+img/997_008_005.jpg	paper:997
+img/1253_003_002.jpg	paper:1253
+img/1253_004_001.jpg	paper:1253
+img/1253_004_002.jpg	paper:1253
+img/1253_006_006.jpg	paper:1253
+img/1253_006_007.jpg	paper:1253
+img/1253_009_005.jpg	paper:1253
+img/1253_014_001.jpg	paper:1253
+img/1253_018_001.jpg	paper:1253
+img/1253_019_002.jpg	paper:1253
+img/1253_019_004.jpg	paper:1253
+img/1253_019_005.jpg	paper:1253
+img/1253_020_003.jpg	paper:1253
+img/1397_002_002.jpg	paper:1397
+img/1397_004_004.jpg	paper:1397
+img/1397_006_004.jpg	paper:1397
+img/1397_009_001.jpg	paper:1397
+img/1397_009_003.jpg	paper:1397
+img/1397_010_004.jpg	paper:1397
+img/1397_011_003.jpg	paper:1397
+img/1397_016_002.jpg	paper:1397
+img/1397_016_003.jpg	paper:1397
+img/1397_017_001.jpg	paper:1397
+img/1397_017_002.jpg	paper:1397
+img/1397_017_003.jpg	paper:1397
+img/1397_017_006.jpg	paper:1397
+img/1397_018_002.jpg	paper:1397
+img/1397_019_001.jpg	paper:1397
+img/1397_019_002.jpg	paper:1397
+img/114_001_004.jpg	paper:114
+img/114_002_003.jpg	paper:114
+img/114_005_001.jpg	paper:114
+img/114_005_004.jpg	paper:114
+img/114_005_005.jpg	paper:114
+img/114_008_004.jpg	paper:114
+img/114_009_001.jpg	paper:114
+img/114_010_004.jpg	paper:114
+img/114_012_004.jpg	paper:114
+img/114_013_003.jpg	paper:114
+img/114_014_002.jpg	paper:114
+img/114_019_004.jpg	paper:114
+img/114_020_001.jpg	paper:114
+img/114_021_001.jpg	paper:114
+img/114_022_003.jpg	paper:114
+img/895_001_001.jpg	paper:895
+img/895_001_002.jpg	paper:895
+img/895_002_001.jpg	paper:895
+img/895_002_002.jpg	paper:895
+img/895_008_002.jpg	paper:895
+img/895_009_002.jpg	paper:895
+img/895_010_007.jpg	paper:895
+img/895_010_009.jpg	paper:895
+img/895_021_001.jpg	paper:895
+img/895_021_003.jpg	paper:895
+img/895_027_002.jpg	paper:895
+img/689_009_002.jpg	paper:689
+img/689_012_002.jpg	paper:689
+img/689_012_004.jpg	paper:689
+img/1093_002_005.jpg	paper:1093
+img/1093_004_007.jpg	paper:1093
+img/1093_006_003.jpg	paper:1093
+img/1093_007_001.jpg	paper:1093
+img/1093_010_003.jpg	paper:1093
+img/1093_013_002.jpg	paper:1093
+img/1093_014_001.jpg	paper:1093
+img/207_001_003.jpg	paper:207
+img/word_croped_Скан_20201013_3 (2)_11_2.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3 (2)_13_2.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3 (2)_15_0.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3 (2)_15_6.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3 (2)_1_0.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3 (2)_1_1.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3 (2)_1_2.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3_14_2.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3_26_1.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3_28_1.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3_31_1.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3_33_5.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3_5_2.jpg	scan:word_croped_Скан_20201013_3
+img/word_croped_Скан_20201013_3_9_2.jpg	scan:word_croped_Скан_20201013_3
+img/589_002_001.jpg	paper:589
+img/589_003_003.jpg	paper:589
+img/589_003_004.jpg	paper:589
+img/589_005_004.jpg	paper:589
+img/589_005_007.jpg	paper:589
+img/589_006_003.jpg	paper:589
+img/589_007_001.jpg	paper:589
+img/589_008_002.jpg	paper:589
+img/589_009_006.jpg	paper:589
+img/589_010_003.jpg	paper:589
+img/589_010_005.jpg	paper:589
+img/589_011_002.jpg	paper:589
+img/589_011_004.jpg	paper:589
+img/589_011_009.jpg	paper:589
+img/589_014_005.jpg	paper:589
+img/589_014_007.jpg	paper:589
+img/589_015_001.jpg	paper:589
+img/589_015_007.jpg	paper:589
+img/589_016_006.jpg	paper:589
+img/589_017_002.jpg	paper:589
+img/589_017_006.jpg	paper:589
+img/589_018_007.jpg	paper:589
+img/589_019_001.jpg	paper:589
+img/589_021_005.jpg	paper:589
+img/589_023_003.jpg	paper:589
+img/589_024_003.jpg	paper:589
+img/589_025_001.jpg	paper:589
+img/276_001_006.jpg	paper:276
+img/276_003_003.jpg	paper:276
+img/276_003_005.jpg	paper:276
+img/276_003_006.jpg	paper:276
+img/276_004_001.jpg	paper:276
+img/276_005_005.jpg	paper:276
+img/276_005_008.jpg	paper:276
+img/276_006_002.jpg	paper:276
+img/276_006_003.jpg	paper:276
+img/276_006_005.jpg	paper:276
+img/276_008_003.jpg	paper:276
+img/276_008_004.jpg	paper:276
+img/276_008_005.jpg	paper:276
+img/276_009_001.jpg	paper:276
+img/276_009_005.jpg	paper:276
+img/276_011_001.jpg	paper:276
+img/276_011_002.jpg	paper:276
+img/276_011_007.jpg	paper:276
+img/276_014_002.jpg	paper:276
+img/276_014_004.jpg	paper:276
+img/276_014_007.jpg	paper:276
+img/276_015_003.jpg	paper:276
+img/276_016_002.jpg	paper:276
+img/276_019_002.jpg	paper:276
+img/276_019_003.jpg	paper:276
+img/word_croped_Скан_20200930_11 (2)_15_0.jpg	scan:word_croped_Скан_20200930_11
+img/word_croped_Скан_20200930_11 (2)_17_2.jpg	scan:word_croped_Скан_20200930_11
+img/word_croped_Скан_20200930_11_11_2.jpg	scan:word_croped_Скан_20200930_11
+img/word_croped_Скан_20200930_11_12_2.jpg	scan:word_croped_Скан_20200930_11
+img/word_croped_Скан_20200930_11_14_5.jpg	scan:word_croped_Скан_20200930_11
+img/word_croped_Скан_20200930_11_15_3.jpg	scan:word_croped_Скан_20200930_11
+img/word_croped_Скан_20200930_11_17_3.jpg	scan:word_croped_Скан_20200930_11
+img/word_croped_Скан_20200930_11_19_1.jpg	scan:word_croped_Скан_20200930_11
+img/word_croped_Скан_20200930_11_1_1.jpg	scan:word_croped_Скан_20200930_11
+img/word_croped_Скан_20200930_11_3_3.jpg	scan:word_croped_Скан_20200930_11
+img/word_croped_Скан_20200930_11_9_2.jpg	scan:word_croped_Скан_20200930_11
+img/1474_005_001.jpg	paper:1474
+img/1222_008_004.jpg	paper:1222
+img/1222_010_002.jpg	paper:1222
+img/1222_011_004.jpg	paper:1222
+img/1222_011_005.jpg	paper:1222
+img/1222_014_004.jpg	paper:1222
+img/1222_014_005.jpg	paper:1222
+img/1222_016_001.jpg	paper:1222
+img/1222_016_003.jpg	paper:1222
+img/1222_017_001.jpg	paper:1222
+img/1081_002_005.jpg	paper:1081
+img/1081_004_002.jpg	paper:1081
+img/1081_004_003.jpg	paper:1081
+img/1081_007_002.jpg	paper:1081
+img/1081_007_003.jpg	paper:1081
+img/1081_008_005.jpg	paper:1081
+img/1081_009_004.jpg	paper:1081
+img/1081_010_002.jpg	paper:1081
+img/1081_012_006.jpg	paper:1081
+img/1081_015_001.jpg	paper:1081
+img/946_002_005.jpg	paper:946
+img/946_005_003.jpg	paper:946
+img/946_006_003.jpg	paper:946
+img/946_011_001.jpg	paper:946
+img/946_014_001.jpg	paper:946
+img/946_014_002.jpg	paper:946
+img/946_016_004.jpg	paper:946
+img/946_021_001.jpg	paper:946
+img/946_022_001.jpg	paper:946
+img/946_022_002.jpg	paper:946
+img/946_022_004.jpg	paper:946
+img/647_005_005.jpg	paper:647
+img/647_005_007.jpg	paper:647
+img/647_006_001.jpg	paper:647
+img/647_007_001.jpg	paper:647
+img/647_007_006.jpg	paper:647
+img/647_008_001.jpg	paper:647
+img/647_009_003.jpg	paper:647
+img/647_009_006.jpg	paper:647
+img/647_010_003.jpg	paper:647
+img/647_011_001.jpg	paper:647
+img/word_croped_Скан_20200923_24 (2)_10_0.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_12_1.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_15_0.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_16_1.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_20_5.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_21_6.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_23_0.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_24_3.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_25_3.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_25_4.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_2_0.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (2)_9_0.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (3)_20_3.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (3)_20_4.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (3)_20_6.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (3)_3_5.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (3)_3_6.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (3)_5_0.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (3)_7_1.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (3)_8_0.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (4)_15_4.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (4)_17_1.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24 (4)_3_1.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20200923_24_10_1.jpg	scan:word_croped_Скан_20200923_24
+img/word_croped_Скан_20201006_9 (2)_10_5.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (2)_1_3.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (2)_1_4.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (2)_4_1.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (2)_4_2.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (2)_5_4.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (2)_6_1.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (3)_2_0.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (3)_2_2.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (4)_0_0.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (4)_1_2.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (4)_3_2.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (4)_5_3.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (4)_8_2.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (5)_-1_4.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (5)_14_3.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (5)_15_1.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (5)_19_3.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (5)_26_1.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (5)_29_2.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (5)_8_2.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9 (5)_9_0.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9_12_0.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9_20_4.jpg	scan:word_croped_Скан_20201006_9
+img/word_croped_Скан_20201006_9_23_2.jpg	scan:word_croped_Скан_20201006_9
+img/547_005_002.jpg	paper:547
+img/547_005_003.jpg	paper:547
+img/547_007_002.jpg	paper:547
+img/547_007_004.jpg	paper:547
+img/547_012_005.jpg	paper:547
+img/547_013_007.jpg	paper:547
+img/392_001_002.jpg	paper:392
+img/392_008_005.jpg	paper:392
+img/392_011_001.jpg	paper:392
+img/392_011_005.jpg	paper:392
+img/392_017_003.jpg	paper:392
+img/392_017_004.jpg	paper:392
+img/125_001_005.jpg	paper:125
+img/125_002_002.jpg	paper:125
+img/125_003_002.jpg	paper:125
+img/125_003_005.jpg	paper:125
+img/125_004_001.jpg	paper:125
+img/125_005_002.jpg	paper:125
+img/125_005_004.jpg	paper:125
+img/125_006_006.jpg	paper:125
+img/125_006_007.jpg	paper:125
+img/125_008_004.jpg	paper:125
+img/125_008_005.jpg	paper:125
+img/125_009_005.jpg	paper:125
+img/125_010_001.jpg	paper:125
+img/125_010_005.jpg	paper:125
+img/125_010_006.jpg	paper:125
+img/125_012_001.jpg	paper:125
+img/125_012_004.jpg	paper:125
+img/125_012_006.jpg	paper:125
+img/125_013_003.jpg	paper:125
+img/125_013_005.jpg	paper:125
+img/125_013_006.jpg	paper:125
+img/125_013_008.jpg	paper:125
+img/927_002_001.jpg	paper:927
+img/927_007_007.jpg	paper:927
+img/927_008_005.jpg	paper:927
+img/927_009_002.jpg	paper:927
+img/927_011_004.jpg	paper:927
+img/927_013_005.jpg	paper:927
+img/927_014_004.jpg	paper:927
+img/927_014_005.jpg	paper:927
+img/927_015_001.jpg	paper:927
+img/927_015_006.jpg	paper:927
+img/927_016_004.jpg	paper:927
+img/927_016_005.jpg	paper:927
+img/927_017_002.jpg	paper:927
+img/927_018_002.jpg	paper:927
+img/927_019_003.jpg	paper:927
+img/927_019_004.jpg	paper:927
+img/927_019_005.jpg	paper:927
+img/927_019_008.jpg	paper:927
+img/927_020_005.jpg	paper:927
+img/927_021_003.jpg	paper:927
+img/783_002_002.jpg	paper:783
+img/783_002_005.jpg	paper:783
+img/783_002_006.jpg	paper:783
+img/783_003_003.jpg	paper:783
+img/783_003_006.jpg	paper:783
+img/783_004_003.jpg	paper:783
+img/411_002_001.jpg	paper:411
+img/411_002_002.jpg	paper:411
+img/411_004_003.jpg	paper:411
+img/411_005_002.jpg	paper:411
+img/411_006_003.jpg	paper:411
+img/411_006_004.jpg	paper:411
+img/411_007_003.jpg	paper:411
+img/411_008_002.jpg	paper:411
+img/411_008_006.jpg	paper:411
+img/411_008_007.jpg	paper:411
+img/411_010_001.jpg	paper:411
+img/411_010_005.jpg	paper:411
+img/411_011_004.jpg	paper:411
+img/411_011_006.jpg	paper:411
+img/411_012_006.jpg	paper:411
+img/1874_004_003.jpg	paper:1874
+img/1874_004_004.jpg	paper:1874
+img/1874_005_002.jpg	paper:1874
+img/1874_006_006.jpg	paper:1874
+img/1874_008_006.jpg	paper:1874
+img/1874_009_001.jpg	paper:1874
+img/1874_009_005.jpg	paper:1874
+img/1874_010_007.jpg	paper:1874
+img/1874_012_005.jpg	paper:1874
+img/638_003_003.jpg	paper:638
+img/638_003_005.jpg	paper:638
+img/638_006_004.jpg	paper:638
+img/638_007_006.jpg	paper:638
+img/638_009_003.jpg	paper:638
+img/638_010_003.jpg	paper:638
+img/638_010_005.jpg	paper:638
+img/word_croped_Скан_20200930_4 (2)_9_4.jpg	scan:word_croped_Скан_20200930_4
+img/word_croped_Скан_20200930_4 (3)_10_3.jpg	scan:word_croped_Скан_20200930_4
+img/word_croped_Скан_20200930_4 (3)_2_2.jpg	scan:word_croped_Скан_20200930_4
+img/word_croped_Скан_20200930_4 (3)_2_4.jpg	scan:word_croped_Скан_20200930_4
+img/word_croped_Скан_20200930_4 (3)_6_2.jpg	scan:word_croped_Скан_20200930_4
+img/word_croped_Скан_20200930_4 (4)_11_3.jpg	scan:word_croped_Скан_20200930_4
+img/word_croped_Скан_20200930_4 (4)_1_3.jpg	scan:word_croped_Скан_20200930_4
+img/word_croped_Скан_20200930_4 (4)_4_4.jpg	scan:word_croped_Скан_20200930_4
+img/word_croped_Скан_20200930_4 (4)_5_4.jpg	scan:word_croped_Скан_20200930_4
+img/word_croped_Скан_20200930_4_15_0.jpg	scan:word_croped_Скан_20200930_4
+img/1479_003_003.jpg	paper:1479
+img/1479_007_003.jpg	paper:1479
+img/1479_007_005.jpg	paper:1479
+img/1479_009_003.jpg	paper:1479
+img/1479_010_002.jpg	paper:1479
+img/1479_012_003.jpg	paper:1479
+img/1479_012_005.jpg	paper:1479
+img/1479_017_006.jpg	paper:1479
+img/1479_021_002.jpg	paper:1479
+img/1479_021_003.jpg	paper:1479
+img/1479_022_003.jpg	paper:1479
+img/1479_024_003.jpg	paper:1479
+img/1479_024_004.jpg	paper:1479
+img/1039_005_003.jpg	paper:1039
+img/1039_006_002.jpg	paper:1039
+img/1039_006_005.jpg	paper:1039
+img/1039_010_003.jpg	paper:1039
+img/487_002_002.jpg	paper:487
+img/487_003_004.jpg	paper:487
+img/487_004_002.jpg	paper:487
+img/487_007_005.jpg	paper:487
+img/487_007_006.jpg	paper:487
+img/487_009_002.jpg	paper:487
+img/487_010_003.jpg	paper:487
+img/487_012_003.jpg	paper:487
+img/487_015_003.jpg	paper:487
+img/487_020_002.jpg	paper:487
+img/917_003_003.jpg	paper:917
+img/917_005_001.jpg	paper:917
+img/917_006_004.jpg	paper:917
+img/917_007_001.jpg	paper:917
+img/917_008_002.jpg	paper:917
+img/917_009_002.jpg	paper:917
+img/917_011_002.jpg	paper:917
+img/917_013_001.jpg	paper:917
+img/917_015_001.jpg	paper:917
+img/917_016_004.jpg	paper:917
+img/917_018_002.jpg	paper:917
+img/917_018_003.jpg	paper:917
+img/917_020_004.jpg	paper:917
+img/917_020_005.jpg	paper:917
+img/917_022_004.jpg	paper:917
+img/917_023_006.jpg	paper:917
+img/917_024_004.jpg	paper:917
+img/917_026_003.jpg	paper:917
+img/917_027_001.jpg	paper:917
+img/953_001_004.jpg	paper:953
+img/953_003_002.jpg	paper:953
+img/953_003_003.jpg	paper:953
+img/953_005_003.jpg	paper:953
+img/953_005_007.jpg	paper:953
+img/953_006_001.jpg	paper:953
+img/953_006_003.jpg	paper:953
+img/953_006_007.jpg	paper:953
+img/953_008_001.jpg	paper:953
+img/953_010_004.jpg	paper:953
+img/953_010_005.jpg	paper:953
+img/953_012_002.jpg	paper:953
+img/953_013_005.jpg	paper:953
+img/953_014_007.jpg	paper:953
+img/953_015_004.jpg	paper:953
+img/953_016_003.jpg	paper:953
+img/953_017_001.jpg	paper:953
+img/953_019_004.jpg	paper:953
+img/953_020_003.jpg	paper:953
+img/1580_003_007.jpg	paper:1580
+img/1580_004_008.jpg	paper:1580
+img/1580_005_005.jpg	paper:1580
+img/1580_005_006.jpg	paper:1580
+img/1580_006_002.jpg	paper:1580
+img/1580_006_006.jpg	paper:1580
+img/1580_008_002.jpg	paper:1580
+img/1580_009_005.jpg	paper:1580
+img/1580_012_002.jpg	paper:1580
+img/1580_012_005.jpg	paper:1580
+img/1580_013_002.jpg	paper:1580
+img/1580_014_002.jpg	paper:1580
+img/1580_016_005.jpg	paper:1580
+img/1580_018_005.jpg	paper:1580
+img/1580_019_002.jpg	paper:1580
+img/1580_021_004.jpg	paper:1580
+img/622_004_001.jpg	paper:622
+img/622_005_003.jpg	paper:622
+img/622_005_004.jpg	paper:622
+img/622_009_002.jpg	paper:622
+img/622_011_003.jpg	paper:622
+img/622_014_003.jpg	paper:622
+img/622_021_002.jpg	paper:622
+img/256_001_002.jpg	paper:256
+img/256_001_004.jpg	paper:256
+img/256_001_006.jpg	paper:256
+img/256_003_006.jpg	paper:256
+img/256_006_001.jpg	paper:256
+img/256_007_002.jpg	paper:256
+img/256_008_004.jpg	paper:256
+img/256_008_007.jpg	paper:256
+img/256_010_005.jpg	paper:256
+img/256_011_009.jpg	paper:256
+img/256_014_003.jpg	paper:256
+img/256_015_005.jpg	paper:256
+img/256_017_003.jpg	paper:256
+img/256_018_006.jpg	paper:256
+img/256_020_001.jpg	paper:256
+img/256_020_006.jpg	paper:256
+img/254_001_005.jpg	paper:254
+img/254_003_001.jpg	paper:254
+img/254_003_002.jpg	paper:254
+img/254_004_007.jpg	paper:254
+img/254_005_005.jpg	paper:254
+img/254_007_002.jpg	paper:254
+img/254_008_003.jpg	paper:254
+img/254_008_006.jpg	paper:254
+img/254_010_001.jpg	paper:254
+img/254_012_007.jpg	paper:254
+img/254_015_005.jpg	paper:254
+img/word_croped_Скан_20200925_14 (10)_0_4.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (10)_14_0.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (10)_1_1.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (10)_2_3.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (10)_5_3.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (10)_5_5.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (10)_6_1.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (10)_9_0.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (10)_9_4.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (2)_14_4.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (2)_16_3.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (3)_-1_0.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (3)_11_2.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (5)_16_3.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (5)_18_2.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (6)_10_1.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (7)_17_1.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (7)_18_5.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (7)_6_2.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (7)_7_1.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (8)_18_0.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (8)_20_0.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (8)_21_2.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (8)_22_1.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (9)_11_0.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (9)_11_3.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (9)_13_1.jpg	scan:word_croped_Скан_20200925_14
+img/word_croped_Скан_20200925_14 (9)_15_1.jpg	scan:word_croped_Скан_20200925_14
+img/1248_001_003.jpg	paper:1248
+img/1248_001_004.jpg	paper:1248
+img/1248_001_006.jpg	paper:1248
+img/1248_002_005.jpg	paper:1248
+img/1248_002_007.jpg	paper:1248
+img/1248_006_004.jpg	paper:1248
+img/1248_007_007.jpg	paper:1248
+img/1248_008_003.jpg	paper:1248
+img/1248_008_006.jpg	paper:1248
+img/1248_008_009.jpg	paper:1248
+img/1248_009_002.jpg	paper:1248
+img/1248_009_004.jpg	paper:1248
+img/1248_010_004.jpg	paper:1248
+img/1248_011_001.jpg	paper:1248
+img/1248_011_006.jpg	paper:1248
+img/1248_012_005.jpg	paper:1248
+img/1248_013_002.jpg	paper:1248
+img/1248_013_008.jpg	paper:1248
+img/1248_016_003.jpg	paper:1248
+img/1248_019_002.jpg	paper:1248
+img/1248_019_003.jpg	paper:1248
+img/1248_019_004.jpg	paper:1248
+img/1248_019_006.jpg	paper:1248
+img/1248_020_007.jpg	paper:1248
+img/1248_021_004.jpg	paper:1248
+img/1248_022_001.jpg	paper:1248
+img/1248_022_003.jpg	paper:1248
+img/1248_025_001.jpg	paper:1248
+img/1248_026_001.jpg	paper:1248
+img/1248_026_003.jpg	paper:1248
+img/1248_026_004.jpg	paper:1248
+img/784_002_005.jpg	paper:784
+img/784_004_002.jpg	paper:784
+img/784_004_005.jpg	paper:784
+img/784_007_001.jpg	paper:784
+img/784_007_002.jpg	paper:784
+img/784_007_007.jpg	paper:784
+img/784_008_004.jpg	paper:784
+img/784_012_003.jpg	paper:784
+img/784_013_003.jpg	paper:784
+img/784_013_006.jpg	paper:784
+img/784_014_001.jpg	paper:784
+img/784_014_003.jpg	paper:784
+img/784_014_005.jpg	paper:784
+img/784_015_004.jpg	paper:784
+img/784_015_006.jpg	paper:784
+img/784_015_007.jpg	paper:784
+img/1104_002_002.jpg	paper:1104
+img/1104_002_005.jpg	paper:1104
+img/1104_002_007.jpg	paper:1104
+img/1104_003_008.jpg	paper:1104
+img/1104_005_001.jpg	paper:1104
+img/1104_009_003.jpg	paper:1104
+img/1104_011_006.jpg	paper:1104
+img/1104_012_003.jpg	paper:1104
+img/1104_012_004.jpg	paper:1104
+img/1104_013_005.jpg	paper:1104
+img/1104_013_006.jpg	paper:1104
+img/859_001_005.jpg	paper:859
+img/859_003_001.jpg	paper:859
+img/859_003_005.jpg	paper:859
+img/859_003_006.jpg	paper:859
+img/859_005_007.jpg	paper:859
+img/859_006_003.jpg	paper:859
+img/859_007_005.jpg	paper:859
+img/859_008_005.jpg	paper:859
+img/859_010_004.jpg	paper:859
+img/859_010_006.jpg	paper:859
+img/859_014_003.jpg	paper:859
+img/859_017_006.jpg	paper:859
+img/859_018_002.jpg	paper:859
+img/859_018_007.jpg	paper:859
+img/859_019_004.jpg	paper:859
+img/859_021_001.jpg	paper:859
+img/859_021_008.jpg	paper:859
+img/859_022_007.jpg	paper:859
+img/859_023_001.jpg	paper:859
+img/859_023_003.jpg	paper:859
+img/859_027_006.jpg	paper:859
+img/1432_003_001.jpg	paper:1432
+img/1432_005_004.jpg	paper:1432
+img/1432_007_004.jpg	paper:1432
+img/1432_009_001.jpg	paper:1432
+img/1182_001_004.jpg	paper:1182
+img/1182_006_001.jpg	paper:1182
+img/1182_007_001.jpg	paper:1182
+img/1182_007_004.jpg	paper:1182
+img/1182_008_003.jpg	paper:1182
+img/1182_009_005.jpg	paper:1182
+img/1182_009_008.jpg	paper:1182
+img/1182_010_001.jpg	paper:1182
+img/1182_010_005.jpg	paper:1182
+img/1182_011_003.jpg	paper:1182
+img/1182_012_003.jpg	paper:1182
+img/1182_013_005.jpg	paper:1182
+img/1182_014_001.jpg	paper:1182
+img/1182_015_002.jpg	paper:1182
+img/1182_016_003.jpg	paper:1182
+img/1182_017_002.jpg	paper:1182
+img/1182_018_001.jpg	paper:1182
+img/1182_018_002.jpg	paper:1182
+img/1182_020_002.jpg	paper:1182
+img/1182_020_009.jpg	paper:1182
+img/1182_022_003.jpg	paper:1182
+img/1182_023_001.jpg	paper:1182
+img/1182_023_006.jpg	paper:1182
+img/1182_024_002.jpg	paper:1182
+img/1182_024_006.jpg	paper:1182
+img/1182_024_007.jpg	paper:1182
+img/1182_025_005.jpg	paper:1182
+img/1182_027_003.jpg	paper:1182
+img/1182_027_004.jpg	paper:1182
+img/1182_029_002.jpg	paper:1182
+img/1182_029_005.jpg	paper:1182
+img/1182_030_002.jpg	paper:1182
+img/1182_033_004.jpg	paper:1182
+img/1182_034_002.jpg	paper:1182
+img/1182_034_004.jpg	paper:1182
+img/1182_035_004.jpg	paper:1182
+img/1182_036_006.jpg	paper:1182
+img/1182_036_009.jpg	paper:1182
+img/1702_001_002.jpg	paper:1702
+img/1702_001_005.jpg	paper:1702
+img/1702_004_004.jpg	paper:1702
+img/1702_007_003.jpg	paper:1702
+img/1702_008_003.jpg	paper:1702
+img/1702_010_005.jpg	paper:1702
+img/1702_014_002.jpg	paper:1702
+img/1702_016_001.jpg	paper:1702
+img/1702_018_005.jpg	paper:1702
+img/1702_020_001.jpg	paper:1702
+img/1702_020_005.jpg	paper:1702
+img/1060_003_005.jpg	paper:1060
+img/560_001_005.jpg	paper:560
+img/560_003_005.jpg	paper:560
+img/560_006_006.jpg	paper:560
+img/560_007_001.jpg	paper:560
+img/560_008_005.jpg	paper:560
+img/1186_001_001.jpg	paper:1186
+img/1186_003_001.jpg	paper:1186
+img/1186_006_002.jpg	paper:1186
+img/1186_006_003.jpg	paper:1186
+img/1186_006_004.jpg	paper:1186
+img/1186_007_004.jpg	paper:1186
+img/1186_007_006.jpg	paper:1186
+img/1186_012_002.jpg	paper:1186
+img/1186_014_003.jpg	paper:1186
+img/1186_017_001.jpg	paper:1186
+img/1186_018_003.jpg	paper:1186
+img/1186_019_002.jpg	paper:1186
+img/987_004_001.jpg	paper:987
+img/987_004_002.jpg	paper:987
+img/987_005_004.jpg	paper:987
+img/987_006_003.jpg	paper:987
+img/987_007_005.jpg	paper:987
+img/987_009_001.jpg	paper:987
+img/987_013_006.jpg	paper:987
+img/987_016_003.jpg	paper:987
+img/987_016_005.jpg	paper:987
+img/987_016_007.jpg	paper:987
+img/12_003_001.jpg	paper:12
+img/12_006_002.jpg	paper:12
+img/12_007_001.jpg	paper:12
+img/12_007_003.jpg	paper:12
+img/12_008_004.jpg	paper:12
+img/12_008_008.jpg	paper:12
+img/12_009_003.jpg	paper:12
+img/12_010_001.jpg	paper:12
+img/12_010_004.jpg	paper:12
+img/12_015_002.jpg	paper:12
+img/12_018_003.jpg	paper:12
+img/12_018_004.jpg	paper:12
+img/12_020_003.jpg	paper:12
+img/1905_002_003.jpg	paper:1905
+img/1905_003_001.jpg	paper:1905
+img/1905_004_003.jpg	paper:1905
+img/1905_006_006.jpg	paper:1905
+img/1905_011_001.jpg	paper:1905
+img/1905_012_001.jpg	paper:1905
+img/1905_012_004.jpg	paper:1905
+img/1905_013_002.jpg	paper:1905
+img/1905_016_003.jpg	paper:1905
+img/64_002_006.jpg	paper:64
+img/64_005_001.jpg	paper:64
+img/64_005_002.jpg	paper:64
+img/64_005_004.jpg	paper:64
+img/64_006_004.jpg	paper:64
+img/64_007_001.jpg	paper:64
+img/64_007_003.jpg	paper:64
+img/64_010_002.jpg	paper:64
+img/64_012_005.jpg	paper:64
+img/64_013_001.jpg	paper:64
+img/64_015_003.jpg	paper:64
+img/1578_002_001.jpg	paper:1578
+img/1578_004_001.jpg	paper:1578
+img/1578_005_001.jpg	paper:1578
+img/1578_008_005.jpg	paper:1578
+img/1578_010_002.jpg	paper:1578
+img/1578_010_003.jpg	paper:1578
+img/1578_013_002.jpg	paper:1578
+img/1578_014_003.jpg	paper:1578
+img/1578_016_004.jpg	paper:1578
+img/1578_017_001.jpg	paper:1578
+img/1578_017_003.jpg	paper:1578
+img/1578_019_005.jpg	paper:1578
+img/1578_021_004.jpg	paper:1578
+img/1803_002_002.jpg	paper:1803
+img/1803_003_005.jpg	paper:1803
+img/1803_004_001.jpg	paper:1803
+img/1803_004_005.jpg	paper:1803
+img/1803_006_006.jpg	paper:1803
+img/1803_006_008.jpg	paper:1803
+img/1803_007_003.jpg	paper:1803
+img/1803_008_004.jpg	paper:1803
+img/1803_008_005.jpg	paper:1803
+img/1803_009_002.jpg	paper:1803
+img/1803_009_004.jpg	paper:1803
+img/1803_014_003.jpg	paper:1803
+img/1803_014_004.jpg	paper:1803
+img/1803_016_001.jpg	paper:1803
+img/1803_017_007.jpg	paper:1803
+img/1803_017_008.jpg	paper:1803
+img/778_003_003.jpg	paper:778
+img/778_003_004.jpg	paper:778
+img/778_004_003.jpg	paper:778
+img/778_004_004.jpg	paper:778
+img/778_005_004.jpg	paper:778
+img/778_006_002.jpg	paper:778
+img/778_006_005.jpg	paper:778
+img/778_007_001.jpg	paper:778
+img/778_008_008.jpg	paper:778
+img/778_008_009.jpg	paper:778
+img/778_014_006.jpg	paper:778
+img/1191_014_003.jpg	paper:1191
+img/1191_014_006.jpg	paper:1191
+img/1191_015_005.jpg	paper:1191
+img/1191_016_003.jpg	paper:1191
+img/1191_017_001.jpg	paper:1191
+img/1191_018_003.jpg	paper:1191
+img/1191_019_002.jpg	paper:1191
+img/1191_020_002.jpg	paper:1191
+img/1191_020_004.jpg	paper:1191
+img/1191_023_002.jpg	paper:1191
+img/163_002_001.jpg	paper:163
+img/163_003_001.jpg	paper:163
+img/163_006_006.jpg	paper:163
+img/163_007_002.jpg	paper:163
+img/163_007_003.jpg	paper:163
+img/163_007_004.jpg	paper:163
+img/163_007_005.jpg	paper:163
+img/163_009_006.jpg	paper:163
+img/163_010_001.jpg	paper:163
+img/163_012_001.jpg	paper:163
+img/163_012_003.jpg	paper:163
+img/163_013_001.jpg	paper:163
+img/163_014_001.jpg	paper:163
+img/163_014_005.jpg	paper:163
+img/4_005_004.jpg	paper:4
+img/545_005_001.jpg	paper:545
+img/1536_002_001.jpg	paper:1536
+img/1536_006_001.jpg	paper:1536
+img/1536_006_003.jpg	paper:1536
+img/1536_012_001.jpg	paper:1536
+img/1536_012_003.jpg	paper:1536
+img/1536_012_005.jpg	paper:1536
+img/1536_013_003.jpg	paper:1536
+img/1536_017_004.jpg	paper:1536
+img/1536_018_006.jpg	paper:1536
+img/1536_019_002.jpg	paper:1536
+img/1833_003_004.jpg	paper:1833
+img/1833_004_006.jpg	paper:1833
+img/1833_006_004.jpg	paper:1833
+img/1833_008_004.jpg	paper:1833
+img/1833_008_007.jpg	paper:1833
+img/1833_010_007.jpg	paper:1833
+img/537_004_003.jpg	paper:537
+img/537_005_005.jpg	paper:537
+img/537_008_002.jpg	paper:537
+img/537_008_006.jpg	paper:537
+img/537_009_002.jpg	paper:537
+img/537_009_003.jpg	paper:537
+img/537_010_003.jpg	paper:537
+img/537_011_002.jpg	paper:537
+img/537_012_001.jpg	paper:537
+img/537_012_004.jpg	paper:537
+img/537_015_003.jpg	paper:537
+img/537_016_002.jpg	paper:537
+img/537_017_001.jpg	paper:537
+img/1790_003_003.jpg	paper:1790
+img/1790_003_004.jpg	paper:1790
+img/1790_004_004.jpg	paper:1790
+img/1790_006_003.jpg	paper:1790
+img/1790_006_008.jpg	paper:1790
+img/1790_009_002.jpg	paper:1790
+img/1790_009_003.jpg	paper:1790
+img/1790_009_005.jpg	paper:1790
+img/1790_009_007.jpg	paper:1790
+img/1790_010_001.jpg	paper:1790
+img/1790_010_007.jpg	paper:1790
+img/1790_011_003.jpg	paper:1790
+img/1790_015_005.jpg	paper:1790
+img/1790_019_001.jpg	paper:1790
+img/488_001_003.jpg	paper:488
+img/488_001_005.jpg	paper:488
+img/488_003_001.jpg	paper:488
+img/488_003_004.jpg	paper:488
+img/488_004_003.jpg	paper:488
+img/488_006_005.jpg	paper:488
+img/488_007_002.jpg	paper:488
+img/488_011_001.jpg	paper:488
+img/488_011_005.jpg	paper:488
+img/488_012_002.jpg	paper:488
+img/488_012_003.jpg	paper:488
+img/488_013_003.jpg	paper:488
+img/488_013_004.jpg	paper:488
+img/488_015_006.jpg	paper:488
+img/1205_001_003.jpg	paper:1205
+img/1205_001_006.jpg	paper:1205
+img/1205_003_003.jpg	paper:1205
+img/1205_003_005.jpg	paper:1205
+img/1205_004_001.jpg	paper:1205
+img/1205_004_004.jpg	paper:1205
+img/1205_004_005.jpg	paper:1205
+img/1205_004_006.jpg	paper:1205
+img/1205_005_001.jpg	paper:1205
+img/1205_006_002.jpg	paper:1205
+img/1205_007_002.jpg	paper:1205
+img/1205_007_004.jpg	paper:1205
+img/1205_008_002.jpg	paper:1205
+img/1205_009_003.jpg	paper:1205
+img/1205_009_006.jpg	paper:1205
+img/1205_010_002.jpg	paper:1205
+img/1205_010_003.jpg	paper:1205
+img/1205_011_001.jpg	paper:1205
+img/1205_011_004.jpg	paper:1205
+img/1205_013_001.jpg	paper:1205
+img/1205_013_008.jpg	paper:1205
+img/1205_014_004.jpg	paper:1205
+img/1205_014_005.jpg	paper:1205
+img/1205_015_002.jpg	paper:1205
+img/1205_015_005.jpg	paper:1205
+img/1205_016_001.jpg	paper:1205
+img/1205_017_001.jpg	paper:1205
+img/1205_017_003.jpg	paper:1205
+img/1205_018_005.jpg	paper:1205
+img/1205_019_001.jpg	paper:1205
+img/1300_002_003.jpg	paper:1300
+img/1300_003_004.jpg	paper:1300
+img/1300_004_003.jpg	paper:1300
+img/1300_005_006.jpg	paper:1300
+img/1300_007_002.jpg	paper:1300
+img/1300_008_004.jpg	paper:1300
+img/1300_010_006.jpg	paper:1300
+img/1680_007_004.jpg	paper:1680
+img/1680_008_002.jpg	paper:1680
+img/314_001_002.jpg	paper:314
+img/314_002_004.jpg	paper:314
+img/314_003_004.jpg	paper:314
+img/314_003_005.jpg	paper:314
+img/314_004_001.jpg	paper:314
+img/314_005_002.jpg	paper:314
+img/314_006_002.jpg	paper:314
+img/314_006_004.jpg	paper:314
+img/314_007_001.jpg	paper:314
+img/314_007_006.jpg	paper:314
+img/314_009_003.jpg	paper:314
+img/314_010_003.jpg	paper:314
+img/314_010_006.jpg	paper:314
+img/314_012_003.jpg	paper:314
+img/314_013_003.jpg	paper:314
+img/314_014_004.jpg	paper:314
+img/314_019_003.jpg	paper:314
+img/482_001_004.jpg	paper:482
+img/482_003_005.jpg	paper:482
+img/482_003_006.jpg	paper:482
+img/482_005_005.jpg	paper:482
+img/482_006_003.jpg	paper:482
+img/482_006_005.jpg	paper:482
+img/482_008_001.jpg	paper:482
+img/482_008_005.jpg	paper:482
+img/482_009_003.jpg	paper:482
+img/482_014_005.jpg	paper:482
+img/482_015_004.jpg	paper:482
+img/482_025_003.jpg	paper:482
+img/482_026_003.jpg	paper:482
+img/1051_002_005.jpg	paper:1051
+img/1051_006_005.jpg	paper:1051
+img/1051_008_001.jpg	paper:1051
+img/1051_009_002.jpg	paper:1051
+img/1051_009_004.jpg	paper:1051
+img/1_002_003.jpg	paper:1
+img/1_002_005.jpg	paper:1
+img/1_003_003.jpg	paper:1
+img/1_004_002.jpg	paper:1
+img/1_005_003.jpg	paper:1
+img/1_006_003.jpg	paper:1
+img/1_007_003.jpg	paper:1
+img/1_009_003.jpg	paper:1
+img/1_010_006.jpg	paper:1
+img/1_010_009.jpg	paper:1
+img/1_011_004.jpg	paper:1
+img/1_011_009.jpg	paper:1
+img/1_013_003.jpg	paper:1
+img/1_013_004.jpg	paper:1
+img/1_018_004.jpg	paper:1
+img/1_018_006.jpg	paper:1
+img/1_019_011.jpg	paper:1
+img/1_021_003.jpg	paper:1
+img/1_022_004.jpg	paper:1
+img/1_023_003.jpg	paper:1
+img/1_023_004.jpg	paper:1
+img/1_024_006.jpg	paper:1
+img/1818_001_004.jpg	paper:1818
+img/1818_002_003.jpg	paper:1818
+img/1818_006_002.jpg	paper:1818
+img/1818_009_006.jpg	paper:1818
+img/1818_009_007.jpg	paper:1818
+img/1818_010_001.jpg	paper:1818
+img/1818_015_004.jpg	paper:1818
+img/1818_017_007.jpg	paper:1818
+img/1818_018_001.jpg	paper:1818
+img/1818_018_003.jpg	paper:1818
+img/1818_018_005.jpg	paper:1818
+img/1818_021_002.jpg	paper:1818
+img/1818_023_001.jpg	paper:1818
+img/1818_024_005.jpg	paper:1818
+img/1083_001_005.jpg	paper:1083
+img/1083_004_002.jpg	paper:1083
+img/1083_004_004.jpg	paper:1083
+img/1083_005_003.jpg	paper:1083
+img/1083_006_004.jpg	paper:1083
+img/1083_006_005.jpg	paper:1083
+img/1083_009_003.jpg	paper:1083
+img/1083_011_002.jpg	paper:1083
+img/1083_013_003.jpg	paper:1083
+img/1083_014_004.jpg	paper:1083
+img/1083_015_001.jpg	paper:1083
+img/1083_015_004.jpg	paper:1083
+img/127_006_005.jpg	paper:127
+img/127_008_001.jpg	paper:127
+img/127_012_002.jpg	paper:127
+img/1848_002_006.jpg	paper:1848
+img/1848_004_006.jpg	paper:1848
+img/1848_004_008.jpg	paper:1848
+img/1848_005_001.jpg	paper:1848
+img/1848_006_001.jpg	paper:1848
+img/1848_006_005.jpg	paper:1848
+img/1848_007_004.jpg	paper:1848
+img/1848_008_004.jpg	paper:1848
+img/1848_012_005.jpg	paper:1848
+img/1848_019_003.jpg	paper:1848
+img/1848_020_008.jpg	paper:1848
+img/1848_021_005.jpg	paper:1848
+img/1848_021_008.jpg	paper:1848
+img/1848_021_009.jpg	paper:1848
+img/1848_022_008.jpg	paper:1848
+img/818_002_006.jpg	paper:818
+img/818_003_003.jpg	paper:818
+img/818_004_001.jpg	paper:818
+img/818_005_003.jpg	paper:818
+img/818_006_002.jpg	paper:818
+img/818_008_002.jpg	paper:818
+img/818_009_005.jpg	paper:818
+img/818_011_004.jpg	paper:818
+img/818_011_005.jpg	paper:818
+img/818_012_001.jpg	paper:818
+img/818_012_005.jpg	paper:818
+img/818_013_001.jpg	paper:818
+img/818_013_002.jpg	paper:818
+img/818_013_004.jpg	paper:818
+img/852_004_002.jpg	paper:852
+img/852_007_001.jpg	paper:852
+img/852_007_003.jpg	paper:852
+img/852_010_005.jpg	paper:852
+img/852_012_001.jpg	paper:852
+img/852_013_002.jpg	paper:852
+img/852_013_005.jpg	paper:852
+img/852_013_006.jpg	paper:852
+img/852_019_004.jpg	paper:852
+img/852_022_003.jpg	paper:852
+img/852_022_006.jpg	paper:852
+img/1100_001_002.jpg	paper:1100
+img/1100_003_001.jpg	paper:1100
+img/1100_003_005.jpg	paper:1100
+img/1100_004_003.jpg	paper:1100
+img/1100_004_006.jpg	paper:1100
+img/1100_005_003.jpg	paper:1100
+img/1100_005_006.jpg	paper:1100
+img/1100_006_003.jpg	paper:1100
+img/1100_007_003.jpg	paper:1100
+img/1100_007_006.jpg	paper:1100
+img/1100_011_004.jpg	paper:1100
+img/1100_012_003.jpg	paper:1100
+img/1100_013_005.jpg	paper:1100
+img/1100_014_001.jpg	paper:1100
+img/1100_021_004.jpg	paper:1100
+img/1100_022_004.jpg	paper:1100
+img/1100_023_003.jpg	paper:1100
+img/1072_001_003.jpg	paper:1072
+img/1072_001_006.jpg	paper:1072
+img/1072_002_005.jpg	paper:1072
+img/1072_003_001.jpg	paper:1072
+img/1072_003_003.jpg	paper:1072
+img/1072_004_003.jpg	paper:1072
+img/1072_004_005.jpg	paper:1072
+img/1072_005_001.jpg	paper:1072
+img/1072_007_003.jpg	paper:1072
+img/1072_008_004.jpg	paper:1072
+img/1072_011_003.jpg	paper:1072
+img/1072_012_001.jpg	paper:1072
+img/1072_012_003.jpg	paper:1072
+img/1072_013_003.jpg	paper:1072
+img/1072_013_004.jpg	paper:1072
+img/1072_013_006.jpg	paper:1072
+img/1072_013_008.jpg	paper:1072
+img/1072_014_003.jpg	paper:1072
+img/1072_014_004.jpg	paper:1072
+img/1072_014_006.jpg	paper:1072
+img/1072_015_003.jpg	paper:1072
+img/1072_015_004.jpg	paper:1072
+img/1072_016_005.jpg	paper:1072
+img/1072_018_003.jpg	paper:1072
+img/1072_018_004.jpg	paper:1072
+img/1072_019_002.jpg	paper:1072
+img/word_croped_Скан_20200929_8 (10)_-1_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (10)_2_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (10)_3_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (11)_19_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (11)_20_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (11)_2_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (11)_4_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (11)_6_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (11)_9_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_-1_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_0_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_11_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_12_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_15_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_16_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_19_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_20_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_25_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_26_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_2_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_6_6.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_8_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (13)_8_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_-1_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_10_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_10_6.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_15_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_1_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_27_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_2_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_6_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_7_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_8_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (14)_9_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (15)_19_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (15)_19_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (15)_24_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (15)_26_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (15)_27_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (15)_28_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (15)_28_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (16)_0_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (16)_13_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (16)_2_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (16)_3_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (16)_4_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (16)_6_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (16)_7_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (17)_16_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (17)_9_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (18)_1_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (18)_5_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (18)_8_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (19)_0_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (19)_12_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (19)_20_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (19)_21_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (19)_4_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (19)_6_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (19)_8_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (2)_-1_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (2)_17_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (2)_17_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (2)_18_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (2)_1_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (2)_21_6.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (2)_24_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (2)_25_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (2)_5_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (20)_0_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (20)_10_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (20)_10_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (20)_13_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (20)_15_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (20)_15_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (20)_19_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (20)_19_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (21)_12_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (21)_12_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (21)_14_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (21)_14_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (21)_15_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (21)_19_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (22)_10_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (22)_17_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (22)_2_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (22)_3_6.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (22)_7_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (23)_13_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (23)_6_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (23)_7_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (3)_10_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (3)_11_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (3)_13_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (3)_14_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (3)_2_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (3)_2_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (3)_4_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (3)_5_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (3)_7_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (4)_15_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (4)_3_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (4)_4_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (4)_9_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_0_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_11_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_13_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_14_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_14_6.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_15_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_15_7.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_16_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_17_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_17_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_4_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_5_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_5_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (5)_7_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (6)_0_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (6)_15_6.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (6)_17_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (6)_4_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (6)_5_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (6)_6_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (6)_7_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (7)_14_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (7)_15_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (7)_15_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (7)_7_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (7)_9_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (8)_0_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (8)_12_3.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (8)_14_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (8)_14_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (8)_16_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (8)_18_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (8)_18_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (8)_20_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (8)_8_4.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (9)_12_1.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (9)_12_6.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (9)_17_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (9)_18_6.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (9)_1_0.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (9)_2_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (9)_8_5.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (9)_8_6.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8 (9)_9_2.jpg	scan:word_croped_Скан_20200929_8
+img/word_croped_Скан_20200929_8_1_1.jpg	scan:word_croped_Скан_20200929_8
+img/947_001_002.jpg	paper:947
+img/947_003_003.jpg	paper:947
+img/947_004_001.jpg	paper:947
+img/947_006_001.jpg	paper:947
+img/947_007_003.jpg	paper:947
+img/947_008_001.jpg	paper:947
+img/947_008_003.jpg	paper:947
+img/947_010_003.jpg	paper:947
+img/947_011_001.jpg	paper:947
+img/947_012_002.jpg	paper:947
+img/62_003_005.jpg	paper:62
+img/62_004_003.jpg	paper:62
+img/62_004_005.jpg	paper:62
+img/62_006_005.jpg	paper:62
+img/62_008_001.jpg	paper:62
+img/62_008_003.jpg	paper:62
+img/62_009_001.jpg	paper:62
+img/62_009_003.jpg	paper:62
+img/62_009_006.jpg	paper:62
+img/62_010_003.jpg	paper:62
+img/62_010_006.jpg	paper:62
+img/62_012_006.jpg	paper:62
+img/62_014_001.jpg	paper:62
+img/62_014_002.jpg	paper:62
+img/62_014_007.jpg	paper:62
+img/62_016_001.jpg	paper:62
+img/62_019_003.jpg	paper:62
+img/62_020_005.jpg	paper:62
+img/62_021_003.jpg	paper:62
+img/176_003_006.jpg	paper:176
+img/176_006_002.jpg	paper:176
+img/176_007_003.jpg	paper:176
+img/176_007_004.jpg	paper:176
+img/176_009_002.jpg	paper:176
+img/176_010_003.jpg	paper:176
+img/176_010_006.jpg	paper:176
+img/176_014_001.jpg	paper:176
+img/176_014_006.jpg	paper:176
+img/176_014_007.jpg	paper:176
+img/176_015_001.jpg	paper:176
+img/176_017_005.jpg	paper:176
+img/176_017_007.jpg	paper:176
+img/176_019_004.jpg	paper:176
+img/176_019_005.jpg	paper:176
+img/176_020_002.jpg	paper:176
+img/176_021_005.jpg	paper:176
+img/176_026_008.jpg	paper:176
+img/1090_001_004.jpg	paper:1090
+img/1090_005_005.jpg	paper:1090
+img/1090_005_006.jpg	paper:1090
+img/1090_006_003.jpg	paper:1090
+img/1090_006_004.jpg	paper:1090
+img/1090_008_001.jpg	paper:1090
+img/1090_009_003.jpg	paper:1090
+img/1090_011_002.jpg	paper:1090
+img/1090_012_001.jpg	paper:1090
+img/1090_012_003.jpg	paper:1090
+img/1090_012_006.jpg	paper:1090
+img/707_001_003.jpg	paper:707
+img/707_001_004.jpg	paper:707
+img/707_001_007.jpg	paper:707
+img/707_002_007.jpg	paper:707
+img/707_003_002.jpg	paper:707
+img/707_003_003.jpg	paper:707
+img/707_004_006.jpg	paper:707
+img/707_005_008.jpg	paper:707
+img/707_006_004.jpg	paper:707
+img/707_008_005.jpg	paper:707
+img/707_008_006.jpg	paper:707
+img/707_009_001.jpg	paper:707
+img/707_011_007.jpg	paper:707
+img/707_012_006.jpg	paper:707
+img/707_013_007.jpg	paper:707
+img/707_014_002.jpg	paper:707
+img/707_014_003.jpg	paper:707
+img/707_014_005.jpg	paper:707
+img/707_017_003.jpg	paper:707
+img/707_018_008.jpg	paper:707
+img/707_019_006.jpg	paper:707
+img/707_020_005.jpg	paper:707
+img/707_021_003.jpg	paper:707
+img/707_022_002.jpg	paper:707
+img/707_022_004.jpg	paper:707
+img/707_025_003.jpg	paper:707
+img/707_026_005.jpg	paper:707
+img/707_027_003.jpg	paper:707
+img/1314_004_003.jpg	paper:1314
+img/1314_010_002.jpg	paper:1314
+img/1314_012_006.jpg	paper:1314
+img/1314_012_007.jpg	paper:1314
+img/618_001_003.jpg	paper:618
+img/618_002_007.jpg	paper:618
+img/618_003_002.jpg	paper:618
+img/618_003_004.jpg	paper:618
+img/618_004_002.jpg	paper:618
+img/618_004_005.jpg	paper:618
+img/618_004_006.jpg	paper:618
+img/618_005_002.jpg	paper:618
+img/618_006_001.jpg	paper:618
+img/618_006_005.jpg	paper:618
+img/618_008_002.jpg	paper:618
+img/618_008_004.jpg	paper:618
+img/618_009_005.jpg	paper:618
+img/618_010_003.jpg	paper:618
+img/618_010_006.jpg	paper:618
+img/618_010_009.jpg	paper:618
+img/618_011_002.jpg	paper:618
+img/618_012_002.jpg	paper:618
+img/618_012_003.jpg	paper:618
+img/618_016_002.jpg	paper:618
+img/618_016_003.jpg	paper:618
+img/word_croped_Скан_20200929_36_15_3.jpg	scan:word_croped_Скан_20200929_36
+img/word_croped_Скан_20200929_36_6_1.jpg	scan:word_croped_Скан_20200929_36
+img/1387_004_004.jpg	paper:1387
+img/1387_004_006.jpg	paper:1387
+img/1387_007_005.jpg	paper:1387
+img/1387_008_001.jpg	paper:1387
+img/170_001_001.jpg	paper:170
+img/170_002_003.jpg	paper:170
+img/170_002_004.jpg	paper:170
+img/170_002_005.jpg	paper:170
+img/170_003_004.jpg	paper:170
+img/170_003_007.jpg	paper:170
+img/170_004_001.jpg	paper:170
+img/170_005_002.jpg	paper:170
+img/170_006_004.jpg	paper:170
+img/170_008_002.jpg	paper:170
+img/170_008_003.jpg	paper:170
+img/170_010_002.jpg	paper:170
+img/170_012_005.jpg	paper:170
+img/170_012_006.jpg	paper:170
+img/170_013_001.jpg	paper:170
+img/170_015_001.jpg	paper:170
+img/170_016_003.jpg	paper:170
+img/170_016_005.jpg	paper:170
+img/170_016_007.jpg	paper:170
+img/170_018_001.jpg	paper:170
+img/170_018_005.jpg	paper:170
+img/170_018_006.jpg	paper:170
+img/170_019_002.jpg	paper:170
+img/170_020_005.jpg	paper:170
+img/170_022_003.jpg	paper:170
+img/170_022_008.jpg	paper:170
+img/170_024_003.jpg	paper:170
+img/170_025_006.jpg	paper:170
+img/765_003_001.jpg	paper:765
+img/765_003_007.jpg	paper:765
+img/765_005_005.jpg	paper:765
+img/765_006_005.jpg	paper:765
+img/765_007_005.jpg	paper:765
+img/765_013_005.jpg	paper:765
+img/1406_001_002.jpg	paper:1406
+img/1406_002_003.jpg	paper:1406
+img/1406_003_006.jpg	paper:1406
+img/1406_004_001.jpg	paper:1406
+img/1406_006_001.jpg	paper:1406
+img/1406_006_005.jpg	paper:1406
+img/1406_006_007.jpg	paper:1406
+img/1406_008_008.jpg	paper:1406
+img/1406_009_005.jpg	paper:1406
+img/1406_011_002.jpg	paper:1406
+img/1406_018_004.jpg	paper:1406
+img/1764_002_004.jpg	paper:1764
+img/1764_006_001.jpg	paper:1764
+img/965_002_002.jpg	paper:965
+img/965_006_004.jpg	paper:965
+img/965_007_005.jpg	paper:965
+img/965_008_001.jpg	paper:965
+img/965_008_002.jpg	paper:965
+img/965_009_003.jpg	paper:965
+img/965_011_001.jpg	paper:965
+img/965_012_004.jpg	paper:965
+img/965_013_003.jpg	paper:965
+img/965_013_004.jpg	paper:965
+img/965_015_003.jpg	paper:965
+img/965_015_004.jpg	paper:965
+img/965_016_002.jpg	paper:965
+img/965_016_004.jpg	paper:965
+img/965_018_001.jpg	paper:965
+img/965_018_005.jpg	paper:965
+img/965_020_001.jpg	paper:965
+img/965_020_002.jpg	paper:965
+img/965_020_003.jpg	paper:965
+img/965_020_005.jpg	paper:965
+img/965_021_001.jpg	paper:965
+img/965_021_002.jpg	paper:965
+img/965_022_004.jpg	paper:965
+img/965_023_002.jpg	paper:965
+img/965_026_001.jpg	paper:965
+img/1585_002_002.jpg	paper:1585
+img/1585_003_002.jpg	paper:1585
+img/1585_004_001.jpg	paper:1585
+img/1585_004_004.jpg	paper:1585
+img/1585_005_001.jpg	paper:1585
+img/1585_006_002.jpg	paper:1585
+img/1585_008_001.jpg	paper:1585
+img/1585_009_003.jpg	paper:1585
+img/1585_013_001.jpg	paper:1585
+img/1585_013_006.jpg	paper:1585
+img/1585_013_007.jpg	paper:1585
+img/1585_014_003.jpg	paper:1585
+img/1585_015_002.jpg	paper:1585
+img/1585_018_006.jpg	paper:1585
+img/1585_019_001.jpg	paper:1585
+img/1585_019_006.jpg	paper:1585
+img/1585_020_003.jpg	paper:1585
+img/1585_026_005.jpg	paper:1585
+img/1585_027_002.jpg	paper:1585
+img/word_croped_Скан_20200930_20 (2)_18_6.jpg	scan:word_croped_Скан_20200930_20
+img/word_croped_Скан_20200930_20_6_2.jpg	scan:word_croped_Скан_20200930_20
+img/word_croped_Скан_20200930_20_7_3.jpg	scan:word_croped_Скан_20200930_20
+img/word_croped_Скан_20200930_20_8_2.jpg	scan:word_croped_Скан_20200930_20
+img/word_croped_Скан_20200930_20_8_3.jpg	scan:word_croped_Скан_20200930_20
+img/1357_003_008.jpg	paper:1357
+img/1357_005_004.jpg	paper:1357
+img/1357_010_003.jpg	paper:1357
+img/1357_011_002.jpg	paper:1357
+img/1357_012_001.jpg	paper:1357
+img/1357_012_005.jpg	paper:1357
+img/1357_013_001.jpg	paper:1357
+img/851_003_008.jpg	paper:851
+img/770_001_002.jpg	paper:770
+img/770_001_004.jpg	paper:770
+img/770_001_005.jpg	paper:770
+img/770_003_004.jpg	paper:770
+img/770_003_005.jpg	paper:770
+img/770_004_003.jpg	paper:770
+img/770_004_005.jpg	paper:770
+img/770_005_003.jpg	paper:770
+img/770_006_001.jpg	paper:770
+img/770_006_005.jpg	paper:770
+img/770_007_004.jpg	paper:770
+img/770_008_006.jpg	paper:770
+img/770_009_007.jpg	paper:770
+img/770_010_002.jpg	paper:770
+img/770_010_003.jpg	paper:770
+img/770_010_009.jpg	paper:770
+img/770_013_002.jpg	paper:770
+img/770_014_002.jpg	paper:770
+img/770_015_004.jpg	paper:770
+img/770_017_002.jpg	paper:770
+img/770_017_004.jpg	paper:770
+img/770_017_006.jpg	paper:770
+img/770_019_004.jpg	paper:770
+img/1522_001_004.jpg	paper:1522
+img/1522_004_002.jpg	paper:1522
+img/1522_006_006.jpg	paper:1522
+img/1522_007_004.jpg	paper:1522
+img/1522_009_005.jpg	paper:1522
+img/1522_010_001.jpg	paper:1522
+img/1522_010_002.jpg	paper:1522
+img/1522_011_002.jpg	paper:1522
+img/1522_012_001.jpg	paper:1522
+img/1522_013_001.jpg	paper:1522
+img/word_croped_Скан_20200929_10 (12)_3_0.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (12)_4_6.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (12)_5_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (12)_6_7.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (12)_9_2.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (13)_0_6.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (13)_11_1.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (13)_18_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (13)_4_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (13)_7_0.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (13)_9_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (14)_0_1.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (14)_10_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (14)_14_1.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (14)_15_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (14)_18_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (14)_1_0.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (14)_3_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (14)_5_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (16)_17_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (16)_23_2.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (16)_23_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (16)_4_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (16)_5_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (16)_9_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (17)_-1_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (17)_22_5.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (17)_2_0.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (17)_2_5.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (17)_4_2.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_-1_2.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_10_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_12_5.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_14_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_17_1.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_18_2.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_20_5.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_24_5.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_25_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_2_2.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_3_7.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (18)_9_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (19)_17_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (19)_18_1.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (2)_10_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (2)_11_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (2)_12_5.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (2)_13_6.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (2)_14_1.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (2)_16_0.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (2)_19_1.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (2)_21_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (2)_6_2.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (20)_15_2.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (21)_12_1.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (21)_15_0.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (3)_12_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (3)_14_7.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (3)_16_0.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (3)_16_2.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (3)_20_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (3)_21_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (4)_17_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (5)_10_1.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (5)_9_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (6)_13_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (6)_15_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (6)_18_1.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (7)_11_4.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (7)_15_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (9)_4_5.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (9)_8_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10 (9)_9_3.jpg	scan:word_croped_Скан_20200929_10
+img/word_croped_Скан_20200929_10_12_3.jpg	scan:word_croped_Скан_20200929_10
+img/830_002_002.jpg	paper:830
+img/830_002_003.jpg	paper:830
+img/830_003_004.jpg	paper:830
+img/830_006_007.jpg	paper:830
+img/830_007_004.jpg	paper:830
+img/830_007_005.jpg	paper:830
+img/830_007_006.jpg	paper:830
+img/830_008_007.jpg	paper:830
+img/830_009_001.jpg	paper:830
+img/830_010_002.jpg	paper:830
+img/830_011_002.jpg	paper:830
+img/830_015_006.jpg	paper:830
+img/830_017_004.jpg	paper:830
+img/830_017_007.jpg	paper:830
+img/830_019_003.jpg	paper:830
+img/830_019_009.jpg	paper:830
+img/830_020_006.jpg	paper:830
+img/830_021_003.jpg	paper:830
+img/830_022_004.jpg	paper:830
+img/138_002_002.jpg	paper:138
+img/138_004_006.jpg	paper:138
+img/738_001_001.jpg	paper:738
+img/738_002_002.jpg	paper:738
+img/738_005_002.jpg	paper:738
+img/738_005_004.jpg	paper:738
+img/738_005_005.jpg	paper:738
+img/738_007_003.jpg	paper:738
+img/738_007_005.jpg	paper:738
+img/738_009_003.jpg	paper:738
+img/738_011_002.jpg	paper:738
+img/738_013_001.jpg	paper:738
+img/738_013_004.jpg	paper:738
+img/738_014_002.jpg	paper:738
+img/738_017_004.jpg	paper:738
+img/738_019_002.jpg	paper:738
+img/738_019_004.jpg	paper:738
+img/738_022_003.jpg	paper:738
+img/738_025_002.jpg	paper:738
+img/441_004_002.jpg	paper:441
+img/441_005_004.jpg	paper:441
+img/441_006_004.jpg	paper:441
+img/441_006_005.jpg	paper:441
+img/292_004_005.jpg	paper:292
+img/292_004_008.jpg	paper:292
+img/292_005_003.jpg	paper:292
+img/292_007_001.jpg	paper:292
+img/292_007_004.jpg	paper:292
+img/292_008_003.jpg	paper:292
+img/292_008_007.jpg	paper:292
+img/292_009_004.jpg	paper:292
+img/292_010_005.jpg	paper:292
+img/292_010_006.jpg	paper:292
+img/292_010_007.jpg	paper:292
+img/292_012_001.jpg	paper:292
+img/292_012_005.jpg	paper:292
+img/292_013_001.jpg	paper:292
+img/292_013_002.jpg	paper:292
+img/292_013_004.jpg	paper:292
+img/292_014_003.jpg	paper:292
+img/193_001_004.jpg	paper:193
+img/193_002_001.jpg	paper:193
+img/193_003_003.jpg	paper:193
+img/193_006_002.jpg	paper:193
+img/193_007_002.jpg	paper:193
+img/193_008_004.jpg	paper:193
+img/193_009_002.jpg	paper:193
+img/193_009_006.jpg	paper:193
+img/193_011_003.jpg	paper:193
+img/193_015_001.jpg	paper:193
+img/193_016_001.jpg	paper:193
+img/193_016_007.jpg	paper:193
+img/193_017_001.jpg	paper:193
+img/193_017_003.jpg	paper:193
+img/193_017_006.jpg	paper:193
+img/193_018_002.jpg	paper:193
+img/193_019_002.jpg	paper:193
+img/193_021_006.jpg	paper:193
+img/193_022_003.jpg	paper:193
+img/193_022_004.jpg	paper:193
+img/193_022_007.jpg	paper:193
+img/193_024_002.jpg	paper:193
+img/193_024_005.jpg	paper:193
+img/193_025_007.jpg	paper:193
+img/193_026_003.jpg	paper:193
+img/193_027_001.jpg	paper:193
+img/193_027_004.jpg	paper:193
+img/193_031_002.jpg	paper:193
+img/193_032_001.jpg	paper:193
+img/1810_002_002.jpg	paper:1810
+img/1810_002_003.jpg	paper:1810
+img/1810_007_003.jpg	paper:1810
+img/1810_008_003.jpg	paper:1810
+img/1810_008_005.jpg	paper:1810
+img/1810_009_002.jpg	paper:1810
+img/1242_002_002.jpg	paper:1242
+img/1242_003_003.jpg	paper:1242
+img/1242_003_004.jpg	paper:1242
+img/1242_004_001.jpg	paper:1242
+img/1242_006_001.jpg	paper:1242
+img/1242_006_003.jpg	paper:1242
+img/1242_009_001.jpg	paper:1242
+img/1242_009_002.jpg	paper:1242
+img/1242_022_001.jpg	paper:1242
+img/1242_023_001.jpg	paper:1242
+img/1160_001_006.jpg	paper:1160
+img/1160_002_004.jpg	paper:1160
+img/1160_003_003.jpg	paper:1160
+img/1160_004_003.jpg	paper:1160
+img/1160_004_006.jpg	paper:1160
+img/1160_010_001.jpg	paper:1160
+img/1160_012_005.jpg	paper:1160
+img/1160_014_003.jpg	paper:1160
+img/1160_016_002.jpg	paper:1160
+img/1160_016_007.jpg	paper:1160
+img/1160_018_007.jpg	paper:1160
+img/1160_021_003.jpg	paper:1160
+img/1160_022_003.jpg	paper:1160
+img/742_001_004.jpg	paper:742
+img/742_002_001.jpg	paper:742
+img/742_004_003.jpg	paper:742
+img/742_005_002.jpg	paper:742
+img/742_006_002.jpg	paper:742
+img/742_007_002.jpg	paper:742
+img/742_007_004.jpg	paper:742
+img/742_008_005.jpg	paper:742
+img/742_009_002.jpg	paper:742
+img/742_009_003.jpg	paper:742
+img/742_010_004.jpg	paper:742
+img/742_010_005.jpg	paper:742
+img/742_011_003.jpg	paper:742
+img/742_013_006.jpg	paper:742
+img/742_014_003.jpg	paper:742
+img/1026_001_001.jpg	paper:1026
+img/1026_002_005.jpg	paper:1026
+img/1026_003_003.jpg	paper:1026
+img/1026_004_001.jpg	paper:1026
+img/1026_007_006.jpg	paper:1026
+img/1026_010_004.jpg	paper:1026
+img/1026_010_007.jpg	paper:1026
+img/1026_013_001.jpg	paper:1026
+img/1026_015_001.jpg	paper:1026
+img/1026_016_004.jpg	paper:1026
+img/1026_019_001.jpg	paper:1026
+img/1026_020_003.jpg	paper:1026
+img/1254_002_008.jpg	paper:1254
+img/1254_003_005.jpg	paper:1254
+img/1254_004_001.jpg	paper:1254
+img/1254_004_005.jpg	paper:1254
+img/819_003_005.jpg	paper:819
+img/819_004_003.jpg	paper:819
+img/819_005_004.jpg	paper:819
+img/819_006_004.jpg	paper:819
+img/819_006_006.jpg	paper:819
+img/819_007_003.jpg	paper:819
+img/819_007_004.jpg	paper:819
+img/819_007_006.jpg	paper:819
+img/819_009_003.jpg	paper:819
+img/819_010_001.jpg	paper:819
+img/819_010_004.jpg	paper:819
+img/819_013_005.jpg	paper:819
+img/819_014_001.jpg	paper:819
+img/819_014_005.jpg	paper:819
+img/819_014_007.jpg	paper:819
+img/819_015_001.jpg	paper:819
+img/562_002_003.jpg	paper:562
+img/562_004_003.jpg	paper:562
+img/562_006_004.jpg	paper:562
+img/562_007_001.jpg	paper:562
+img/562_007_004.jpg	paper:562
+img/562_009_003.jpg	paper:562
+img/562_009_005.jpg	paper:562
+img/562_009_011.jpg	paper:562
+img/562_010_003.jpg	paper:562
+img/562_011_004.jpg	paper:562
+img/562_011_005.jpg	paper:562
+img/562_012_002.jpg	paper:562
+img/562_014_006.jpg	paper:562
+img/562_015_002.jpg	paper:562
+img/562_015_004.jpg	paper:562
+img/562_016_008.jpg	paper:562
+img/562_018_004.jpg	paper:562
+img/562_018_006.jpg	paper:562
+img/562_018_010.jpg	paper:562
+img/562_020_002.jpg	paper:562
+img/562_023_003.jpg	paper:562
+img/562_023_005.jpg	paper:562
+img/562_025_003.jpg	paper:562
+img/562_027_002.jpg	paper:562
+img/562_028_002.jpg	paper:562
+img/562_029_003.jpg	paper:562
+img/562_029_008.jpg	paper:562
+img/1165_001_002.jpg	paper:1165
+img/1165_002_002.jpg	paper:1165
+img/1165_002_003.jpg	paper:1165
+img/1165_003_001.jpg	paper:1165
+img/1165_003_002.jpg	paper:1165
+img/1165_003_008.jpg	paper:1165
+img/1165_004_004.jpg	paper:1165
+img/1165_005_003.jpg	paper:1165
+img/1165_008_005.jpg	paper:1165
+img/1165_009_003.jpg	paper:1165
+img/1165_009_006.jpg	paper:1165
+img/1165_012_003.jpg	paper:1165
+img/1165_012_006.jpg	paper:1165
+img/1165_013_002.jpg	paper:1165
+img/1165_015_001.jpg	paper:1165
+img/1165_018_002.jpg	paper:1165
+img/1165_020_006.jpg	paper:1165
+img/1165_021_004.jpg	paper:1165
+img/word_croped_Скан_20200925_18 (2)_-1_4.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (2)_12_0.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (2)_16_0.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (2)_17_1.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (5)_11_2.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (5)_15_4.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (5)_15_5.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (5)_16_4.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (5)_22_6.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (5)_2_1.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (5)_2_4.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (5)_5_1.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (5)_7_1.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (5)_8_1.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_-1_2.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_18_3.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_19_3.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_22_2.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_25_0.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_25_1.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_26_4.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_29_5.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_2_6.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_30_0.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_30_1.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_3_5.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_6_5.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_7_5.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (6)_8_2.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (7)_12_2.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (7)_1_1.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (7)_8_4.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (7)_9_4.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (8)_-1_0.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (8)_-1_2.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (8)_15_5.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (8)_19_5.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (8)_20_3.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (8)_21_2.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18 (8)_2_1.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18_19_3.jpg	scan:word_croped_Скан_20200925_18
+img/word_croped_Скан_20200925_18_6_2.jpg	scan:word_croped_Скан_20200925_18
+img/1653_002_001.jpg	paper:1653
+img/1653_003_003.jpg	paper:1653
+img/1653_004_001.jpg	paper:1653
+img/1653_005_003.jpg	paper:1653
+img/1653_007_007.jpg	paper:1653
+img/1653_008_001.jpg	paper:1653
+img/1653_008_004.jpg	paper:1653
+img/1653_008_006.jpg	paper:1653
+img/1653_009_002.jpg	paper:1653
+img/1653_009_004.jpg	paper:1653
+img/1653_010_002.jpg	paper:1653
+img/1653_010_006.jpg	paper:1653
+img/1653_011_006.jpg	paper:1653
+img/1653_013_001.jpg	paper:1653
+img/1653_014_003.jpg	paper:1653
+img/1653_014_004.jpg	paper:1653
+img/1653_014_006.jpg	paper:1653
+img/1653_015_002.jpg	paper:1653
+img/1653_017_002.jpg	paper:1653
+img/1653_019_004.jpg	paper:1653
+img/1220_002_003.jpg	paper:1220
+img/1220_004_001.jpg	paper:1220
+img/1220_005_003.jpg	paper:1220
+img/1220_007_001.jpg	paper:1220
+img/1220_014_005.jpg	paper:1220
+img/1220_019_002.jpg	paper:1220
+img/1220_021_001.jpg	paper:1220
+img/1220_021_003.jpg	paper:1220
+img/1220_033_005.jpg	paper:1220
+img/1220_034_004.jpg	paper:1220
+img/1002_003_002.jpg	paper:1002
+img/1002_006_002.jpg	paper:1002
+img/1002_006_005.jpg	paper:1002
+img/1002_006_006.jpg	paper:1002
+img/1002_008_007.jpg	paper:1002
+img/1002_009_003.jpg	paper:1002
+img/1002_010_005.jpg	paper:1002
+img/1194_002_003.jpg	paper:1194
+img/1194_005_004.jpg	paper:1194
+img/1194_007_001.jpg	paper:1194
+img/1194_007_002.jpg	paper:1194
+img/1194_008_003.jpg	paper:1194
+img/1194_009_003.jpg	paper:1194
+img/1194_009_004.jpg	paper:1194
+img/1194_011_005.jpg	paper:1194
+img/1194_019_005.jpg	paper:1194
+img/1194_020_003.jpg	paper:1194
+img/1194_022_007.jpg	paper:1194
+img/1611_001_002.jpg	paper:1611
+img/1611_001_007.jpg	paper:1611
+img/1611_001_008.jpg	paper:1611
+img/1611_002_002.jpg	paper:1611
+img/1611_004_006.jpg	paper:1611
+img/1611_005_002.jpg	paper:1611
+img/1611_008_004.jpg	paper:1611
+img/1611_008_006.jpg	paper:1611
+img/1611_008_007.jpg	paper:1611
+img/1611_009_004.jpg	paper:1611
+img/1611_011_002.jpg	paper:1611
+img/1611_011_003.jpg	paper:1611
+img/1611_013_001.jpg	paper:1611
+img/1611_013_002.jpg	paper:1611
+img/1611_013_005.jpg	paper:1611
+img/1611_018_003.jpg	paper:1611
+img/1611_021_001.jpg	paper:1611
+img/1611_021_006.jpg	paper:1611
+img/1611_022_004.jpg	paper:1611
+img/1611_023_005.jpg	paper:1611
+img/1611_024_001.jpg	paper:1611
+img/1611_024_003.jpg	paper:1611
+img/1611_025_003.jpg	paper:1611
+img/1611_026_001.jpg	paper:1611
+img/1340_003_002.jpg	paper:1340
+img/1340_004_003.jpg	paper:1340
+img/1340_004_006.jpg	paper:1340
+img/1340_005_003.jpg	paper:1340
+img/1340_006_008.jpg	paper:1340
+img/1340_007_003.jpg	paper:1340
+img/159_001_001.jpg	paper:159
+img/159_001_002.jpg	paper:159
+img/159_002_003.jpg	paper:159
+img/159_011_004.jpg	paper:159
+img/159_013_002.jpg	paper:159
+img/159_014_004.jpg	paper:159
+img/159_014_005.jpg	paper:159
+img/159_016_002.jpg	paper:159
+img/159_016_004.jpg	paper:159
+img/159_020_002.jpg	paper:159
+img/159_023_004.jpg	paper:159
+img/159_023_005.jpg	paper:159
+img/159_024_001.jpg	paper:159
+img/159_024_002.jpg	paper:159
+img/word_croped_Скан_20201013_14 (2)_-1_2.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (2)_11_0.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (2)_12_2.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (2)_14_5.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (2)_14_6.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (2)_15_1.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (2)_17_5.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (2)_1_2.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (2)_2_3.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (2)_2_4.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (2)_4_2.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_0_3.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_11_0.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_12_6.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_14_1.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_14_2.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_15_0.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_17_2.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_2_1.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_2_5.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_4_0.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_5_1.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_5_3.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14 (3)_9_2.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14_5_2.jpg	scan:word_croped_Скан_20201013_14
+img/word_croped_Скан_20201013_14_6_2.jpg	scan:word_croped_Скан_20201013_14
+img/361_002_008.jpg	paper:361
+img/361_002_009.jpg	paper:361
+img/361_004_009.jpg	paper:361
+img/361_005_002.jpg	paper:361
+img/361_006_002.jpg	paper:361
+img/361_006_007.jpg	paper:361
+img/361_006_008.jpg	paper:361
+img/361_007_002.jpg	paper:361
+img/361_008_001.jpg	paper:361
+img/361_009_006.jpg	paper:361
+img/361_010_005.jpg	paper:361
+img/361_010_006.jpg	paper:361
+img/361_012_008.jpg	paper:361
+img/361_013_002.jpg	paper:361
+img/361_014_008.jpg	paper:361
+img/361_015_004.jpg	paper:361
+img/361_016_006.jpg	paper:361
+img/361_016_007.jpg	paper:361
+img/361_018_005.jpg	paper:361
+img/361_020_001.jpg	paper:361
+img/361_020_008.jpg	paper:361
+img/361_021_001.jpg	paper:361
+img/361_021_005.jpg	paper:361
+img/361_023_002.jpg	paper:361
+img/361_023_009.jpg	paper:361
+img/361_024_002.jpg	paper:361
+img/361_024_006.jpg	paper:361
+img/361_025_001.jpg	paper:361
+img/361_028_002.jpg	paper:361
+img/361_028_003.jpg	paper:361
+img/361_029_005.jpg	paper:361
+img/361_031_002.jpg	paper:361
+img/361_032_006.jpg	paper:361
+img/1911_003_001.jpg	paper:1911
+img/1911_004_003.jpg	paper:1911
+img/1911_007_002.jpg	paper:1911
+img/1911_007_003.jpg	paper:1911
+img/1911_015_003.jpg	paper:1911
+img/1911_016_001.jpg	paper:1911
+img/1911_017_002.jpg	paper:1911
+img/1911_017_004.jpg	paper:1911
+img/215_002_004.jpg	paper:215
+img/215_005_001.jpg	paper:215
+img/215_005_004.jpg	paper:215
+img/215_006_003.jpg	paper:215
+img/215_007_001.jpg	paper:215
+img/215_007_003.jpg	paper:215
+img/215_008_002.jpg	paper:215
+img/215_009_001.jpg	paper:215
+img/215_009_002.jpg	paper:215
+img/215_009_006.jpg	paper:215
+img/215_011_001.jpg	paper:215
+img/215_011_002.jpg	paper:215
+img/215_013_007.jpg	paper:215
+img/215_014_007.jpg	paper:215
+img/215_018_001.jpg	paper:215
+img/215_019_004.jpg	paper:215
+img/215_020_007.jpg	paper:215
+img/215_021_001.jpg	paper:215
+img/215_022_002.jpg	paper:215
+img/215_022_006.jpg	paper:215
+img/215_023_003.jpg	paper:215
+img/215_024_004.jpg	paper:215
+img/1903_001_003.jpg	paper:1903
+img/1903_001_004.jpg	paper:1903
+img/1903_002_005.jpg	paper:1903
+img/1903_005_005.jpg	paper:1903
+img/1903_007_004.jpg	paper:1903
+img/1903_011_001.jpg	paper:1903
+img/1903_011_004.jpg	paper:1903
+img/1903_016_007.jpg	paper:1903
+img/1903_017_001.jpg	paper:1903
+img/1903_018_001.jpg	paper:1903
+img/1903_018_003.jpg	paper:1903
+img/536_006_002.jpg	paper:536
+img/536_015_001.jpg	paper:536
+img/124_007_006.jpg	paper:124
+img/124_009_003.jpg	paper:124
+img/124_009_004.jpg	paper:124
+img/124_009_006.jpg	paper:124
+img/124_010_003.jpg	paper:124
+img/1554_003_002.jpg	paper:1554
+img/1554_003_005.jpg	paper:1554
+img/1554_004_002.jpg	paper:1554
+img/1554_006_002.jpg	paper:1554
+img/1554_007_001.jpg	paper:1554
+img/1554_008_008.jpg	paper:1554
+img/1554_009_001.jpg	paper:1554
+img/1554_009_006.jpg	paper:1554
+img/1554_010_001.jpg	paper:1554
+img/1554_010_002.jpg	paper:1554
+img/1554_011_001.jpg	paper:1554
+img/1554_011_002.jpg	paper:1554
+img/1554_011_004.jpg	paper:1554
+img/1554_012_003.jpg	paper:1554
+img/1554_012_004.jpg	paper:1554
+img/1554_013_003.jpg	paper:1554
+img/1554_014_004.jpg	paper:1554
+img/1554_014_005.jpg	paper:1554
+img/1554_016_003.jpg	paper:1554
+img/1554_018_004.jpg	paper:1554
+img/1554_019_001.jpg	paper:1554
+img/1554_019_002.jpg	paper:1554
+img/1554_020_003.jpg	paper:1554
+img/697_003_006.jpg	paper:697
+img/697_011_001.jpg	paper:697
+img/1161_002_001.jpg	paper:1161
+img/1161_003_004.jpg	paper:1161
+img/1161_004_005.jpg	paper:1161
+img/1161_006_004.jpg	paper:1161
+img/1161_008_001.jpg	paper:1161
+img/1161_008_005.jpg	paper:1161
+img/1161_008_006.jpg	paper:1161
+img/1161_009_003.jpg	paper:1161
+img/1161_009_005.jpg	paper:1161
+img/1161_010_002.jpg	paper:1161
+img/1161_011_006.jpg	paper:1161
+img/1161_011_007.jpg	paper:1161
+img/1161_014_003.jpg	paper:1161
+img/1161_014_008.jpg	paper:1161
+img/1161_015_006.jpg	paper:1161
+img/1161_016_002.jpg	paper:1161
+img/1161_016_005.jpg	paper:1161
+img/1161_017_001.jpg	paper:1161
+img/1161_018_007.jpg	paper:1161
+img/1161_020_002.jpg	paper:1161
+img/1161_021_002.jpg	paper:1161
+img/1161_024_004.jpg	paper:1161
+img/1161_025_004.jpg	paper:1161
+img/1161_026_003.jpg	paper:1161
+img/1161_027_001.jpg	paper:1161
+img/1315_001_003.jpg	paper:1315
+img/1315_001_006.jpg	paper:1315
+img/1315_002_001.jpg	paper:1315
+img/1315_007_004.jpg	paper:1315
+img/1315_010_001.jpg	paper:1315
+img/1315_011_006.jpg	paper:1315
+img/1315_011_007.jpg	paper:1315
+img/1315_012_001.jpg	paper:1315
+img/1315_012_007.jpg	paper:1315
+img/1315_013_006.jpg	paper:1315
+img/1315_014_005.jpg	paper:1315
+img/1315_019_002.jpg	paper:1315
+img/1858_003_003.jpg	paper:1858
+img/1858_005_001.jpg	paper:1858
+img/1858_007_001.jpg	paper:1858
+img/1858_008_004.jpg	paper:1858
+img/1858_011_007.jpg	paper:1858
+img/320_001_005.jpg	paper:320
+img/320_003_002.jpg	paper:320
+img/320_005_002.jpg	paper:320
+img/320_006_003.jpg	paper:320
+img/320_007_001.jpg	paper:320
+img/320_010_003.jpg	paper:320
+img/320_010_005.jpg	paper:320
+img/320_011_001.jpg	paper:320
+img/320_011_002.jpg	paper:320
+img/320_012_007.jpg	paper:320
+img/320_013_006.jpg	paper:320
+img/320_014_005.jpg	paper:320
+img/320_014_007.jpg	paper:320
+img/320_015_003.jpg	paper:320
+img/352_001_005.jpg	paper:352
+img/352_002_001.jpg	paper:352
+img/352_002_002.jpg	paper:352
+img/352_006_001.jpg	paper:352
+img/352_007_003.jpg	paper:352
+img/352_012_002.jpg	paper:352
+img/352_013_004.jpg	paper:352
+img/352_018_003.jpg	paper:352
+img/247_011_002.jpg	paper:247
+img/247_011_003.jpg	paper:247
+img/247_017_004.jpg	paper:247
+img/1263_001_003.jpg	paper:1263
+img/1263_001_004.jpg	paper:1263
+img/1263_002_001.jpg	paper:1263
+img/1263_003_001.jpg	paper:1263
+img/1263_004_003.jpg	paper:1263
+img/1263_005_001.jpg	paper:1263
+img/1263_005_004.jpg	paper:1263
+img/1263_005_005.jpg	paper:1263
+img/1263_006_006.jpg	paper:1263
+img/1263_007_001.jpg	paper:1263
+img/1263_009_001.jpg	paper:1263
+img/1263_013_002.jpg	paper:1263
+img/1263_013_005.jpg	paper:1263
+img/1263_014_001.jpg	paper:1263
+img/1263_014_004.jpg	paper:1263
+img/1263_015_001.jpg	paper:1263
+img/1263_015_005.jpg	paper:1263
+img/1263_015_007.jpg	paper:1263
+img/1263_016_002.jpg	paper:1263
+img/1263_018_001.jpg	paper:1263
+img/1263_018_002.jpg	paper:1263
+img/1263_019_004.jpg	paper:1263
+img/1301_002_005.jpg	paper:1301
+img/1301_003_003.jpg	paper:1301
+img/1301_004_002.jpg	paper:1301
+img/1301_006_005.jpg	paper:1301
+img/1301_007_001.jpg	paper:1301
+img/1301_019_003.jpg	paper:1301
+img/1301_019_004.jpg	paper:1301
+img/1463_001_005.jpg	paper:1463
+img/1463_002_001.jpg	paper:1463
+img/1463_003_005.jpg	paper:1463
+img/1463_005_004.jpg	paper:1463
+img/1463_006_001.jpg	paper:1463
+img/1463_007_003.jpg	paper:1463
+img/1463_007_005.jpg	paper:1463
+img/1463_008_003.jpg	paper:1463
+img/1463_009_001.jpg	paper:1463
+img/1463_010_006.jpg	paper:1463
+img/1463_015_002.jpg	paper:1463
+img/1463_016_001.jpg	paper:1463
+img/1463_017_004.jpg	paper:1463
+img/1463_018_001.jpg	paper:1463
+img/1463_018_003.jpg	paper:1463
+img/1625_014_003.jpg	paper:1625
+img/1625_017_002.jpg	paper:1625
+img/1625_023_005.jpg	paper:1625
+img/1625_024_004.jpg	paper:1625
+img/1766_001_001.jpg	paper:1766
+img/1766_001_004.jpg	paper:1766
+img/1766_002_001.jpg	paper:1766
+img/1766_003_001.jpg	paper:1766
+img/1766_003_002.jpg	paper:1766
+img/1766_004_004.jpg	paper:1766
+img/1766_005_005.jpg	paper:1766
+img/1766_006_003.jpg	paper:1766
+img/1766_008_003.jpg	paper:1766
+img/1766_011_004.jpg	paper:1766
+img/1766_011_005.jpg	paper:1766
+img/1766_012_003.jpg	paper:1766
+img/1766_012_007.jpg	paper:1766
+img/1766_014_002.jpg	paper:1766
+img/1766_015_002.jpg	paper:1766
+img/1766_015_003.jpg	paper:1766
+img/1766_018_003.jpg	paper:1766
+img/1045_001_004.jpg	paper:1045
+img/1045_001_005.jpg	paper:1045
+img/1045_001_006.jpg	paper:1045
+img/1045_002_004.jpg	paper:1045
+img/1045_003_007.jpg	paper:1045
+img/1045_004_001.jpg	paper:1045
+img/1045_006_003.jpg	paper:1045
+img/1045_009_005.jpg	paper:1045
+img/1045_010_001.jpg	paper:1045
+img/1045_014_004.jpg	paper:1045
+img/1045_016_003.jpg	paper:1045
+img/1045_016_004.jpg	paper:1045
+img/1045_017_003.jpg	paper:1045
+img/1045_019_004.jpg	paper:1045
+img/1045_019_005.jpg	paper:1045
+img/1045_020_003.jpg	paper:1045
+img/1045_021_001.jpg	paper:1045
+img/1045_021_007.jpg	paper:1045
+img/1045_023_004.jpg	paper:1045
+img/1521_001_005.jpg	paper:1521
+img/1521_002_001.jpg	paper:1521
+img/1521_003_001.jpg	paper:1521
+img/1521_004_005.jpg	paper:1521
+img/1521_005_001.jpg	paper:1521
+img/1521_005_003.jpg	paper:1521
+img/1521_005_005.jpg	paper:1521
+img/1521_006_002.jpg	paper:1521
+img/1521_007_002.jpg	paper:1521
+img/1521_009_003.jpg	paper:1521
+img/1521_009_004.jpg	paper:1521
+img/1521_010_003.jpg	paper:1521
+img/1521_011_004.jpg	paper:1521
+img/1521_012_001.jpg	paper:1521
+img/1521_013_001.jpg	paper:1521
+img/1521_014_002.jpg	paper:1521
+img/1521_017_004.jpg	paper:1521
+img/227_002_006.jpg	paper:227
+img/227_003_008.jpg	paper:227
+img/227_006_001.jpg	paper:227
+img/227_011_003.jpg	paper:227
+img/227_013_002.jpg	paper:227
+img/227_016_001.jpg	paper:227
+img/227_016_003.jpg	paper:227
+img/227_017_002.jpg	paper:227
+img/227_018_002.jpg	paper:227
+img/227_019_002.jpg	paper:227
+img/972_001_002.jpg	paper:972
+img/972_003_002.jpg	paper:972
+img/972_003_005.jpg	paper:972
+img/972_015_002.jpg	paper:972
+img/972_018_004.jpg	paper:972
+img/972_020_004.jpg	paper:972
+img/972_021_002.jpg	paper:972
+img/972_023_001.jpg	paper:972
+img/78_001_002.jpg	paper:78
+img/78_002_001.jpg	paper:78
+img/78_002_003.jpg	paper:78
+img/78_002_004.jpg	paper:78
+img/78_003_002.jpg	paper:78
+img/78_004_003.jpg	paper:78
+img/78_004_004.jpg	paper:78
+img/78_004_006.jpg	paper:78
+img/78_005_001.jpg	paper:78
+img/78_005_003.jpg	paper:78
+img/78_007_002.jpg	paper:78
+img/78_007_006.jpg	paper:78
+img/78_007_007.jpg	paper:78
+img/78_008_001.jpg	paper:78
+img/78_009_002.jpg	paper:78
+img/78_009_003.jpg	paper:78
+img/78_010_005.jpg	paper:78
+img/78_010_007.jpg	paper:78
+img/78_011_006.jpg	paper:78
+img/78_011_007.jpg	paper:78
+img/word_croped_Скан_20201008_21_10_1.jpg	scan:word_croped_Скан_20201008_21
+img/word_croped_Скан_20201008_21_10_2.jpg	scan:word_croped_Скан_20201008_21
+img/word_croped_Скан_20201008_21_3_1.jpg	scan:word_croped_Скан_20201008_21
+img/word_croped_Скан_20201008_21_7_0.jpg	scan:word_croped_Скан_20201008_21
+img/word_croped_Скан_20201008_21_9_1.jpg	scan:word_croped_Скан_20201008_21
+img/1692_001_001.jpg	paper:1692
+img/1692_001_006.jpg	paper:1692
+img/1692_004_001.jpg	paper:1692
+img/1692_004_002.jpg	paper:1692
+img/1692_005_001.jpg	paper:1692
+img/1692_005_006.jpg	paper:1692
+img/1692_005_008.jpg	paper:1692
+img/1692_005_009.jpg	paper:1692
+img/1692_009_004.jpg	paper:1692
+img/1692_010_002.jpg	paper:1692
+img/1692_011_002.jpg	paper:1692
+img/1692_011_003.jpg	paper:1692
+img/1692_011_006.jpg	paper:1692
+img/1692_012_001.jpg	paper:1692
+img/1692_016_002.jpg	paper:1692
+img/1692_018_001.jpg	paper:1692
+img/1692_021_001.jpg	paper:1692
+img/1692_023_004.jpg	paper:1692
+img/1692_024_001.jpg	paper:1692
+img/1692_025_006.jpg	paper:1692
+img/1692_026_001.jpg	paper:1692
+img/1692_026_005.jpg	paper:1692
+img/45_002_001.jpg	paper:45
+img/45_002_003.jpg	paper:45
+img/45_003_001.jpg	paper:45
+img/45_003_004.jpg	paper:45
+img/1264_003_001.jpg	paper:1264
+img/1264_004_001.jpg	paper:1264
+img/1264_004_003.jpg	paper:1264
+img/1264_005_002.jpg	paper:1264
+img/1264_005_003.jpg	paper:1264
+img/1264_007_001.jpg	paper:1264
+img/1264_007_002.jpg	paper:1264
+img/1264_008_001.jpg	paper:1264
+img/1264_010_002.jpg	paper:1264
+img/1264_011_002.jpg	paper:1264
+img/1264_011_003.jpg	paper:1264
+img/1264_012_005.jpg	paper:1264
+img/1264_012_006.jpg	paper:1264
+img/1264_014_005.jpg	paper:1264
+img/1264_015_002.jpg	paper:1264
+img/1264_016_004.jpg	paper:1264
+img/1264_016_005.jpg	paper:1264
+img/1264_017_002.jpg	paper:1264
+img/1264_017_003.jpg	paper:1264
+img/1264_019_002.jpg	paper:1264
+img/1264_019_004.jpg	paper:1264
+img/404_001_003.jpg	paper:404
+img/404_002_004.jpg	paper:404
+img/404_007_005.jpg	paper:404
+img/404_007_007.jpg	paper:404
+img/404_008_006.jpg	paper:404
+img/404_009_004.jpg	paper:404
+img/404_009_006.jpg	paper:404
+img/404_009_008.jpg	paper:404
+img/404_010_006.jpg	paper:404
+img/404_011_003.jpg	paper:404
+img/404_013_006.jpg	paper:404
+img/word_croped_Скан_20201008_8_0_5.jpg	scan:word_croped_Скан_20201008_8
+img/word_croped_Скан_20201008_8_10_3.jpg	scan:word_croped_Скан_20201008_8
+img/word_croped_Скан_20201008_8_22_5.jpg	scan:word_croped_Скан_20201008_8
+img/word_croped_Скан_20201008_8_5_1.jpg	scan:word_croped_Скан_20201008_8
+img/922_002_007.jpg	paper:922
+img/922_004_001.jpg	paper:922
+img/922_004_002.jpg	paper:922
+img/922_004_003.jpg	paper:922
+img/922_005_006.jpg	paper:922
+img/922_006_004.jpg	paper:922
+img/922_008_005.jpg	paper:922
+img/922_011_007.jpg	paper:922
+img/916_001_007.jpg	paper:916
+img/916_002_001.jpg	paper:916
+img/916_002_006.jpg	paper:916
+img/916_004_001.jpg	paper:916
+img/600_003_001.jpg	paper:600
+img/600_011_001.jpg	paper:600
+img/408_002_003.jpg	paper:408
+img/408_003_002.jpg	paper:408
+img/408_008_001.jpg	paper:408
+img/408_008_002.jpg	paper:408
+img/408_010_001.jpg	paper:408
+img/408_013_006.jpg	paper:408
+img/408_014_001.jpg	paper:408
+img/408_016_001.jpg	paper:408
+img/408_023_003.jpg	paper:408
+img/408_025_002.jpg	paper:408
+img/word_croped_Скан_20200923_31_4_1.jpg	scan:word_croped_Скан_20200923_31
+img/word_croped_Скан_20200923_31_9_5.jpg	scan:word_croped_Скан_20200923_31
+img/1860_004_001.jpg	paper:1860
+img/1860_004_002.jpg	paper:1860
+img/1860_004_004.jpg	paper:1860
+img/1860_004_006.jpg	paper:1860
+img/1860_005_003.jpg	paper:1860
+img/1860_006_007.jpg	paper:1860
+img/1860_008_004.jpg	paper:1860
+img/1860_009_007.jpg	paper:1860
+img/1860_013_005.jpg	paper:1860
+img/1860_013_007.jpg	paper:1860
+img/1860_017_004.jpg	paper:1860
+img/1860_018_004.jpg	paper:1860
+img/1860_021_001.jpg	paper:1860
+img/1860_021_002.jpg	paper:1860
+img/1860_022_002.jpg	paper:1860
+img/1860_022_006.jpg	paper:1860
+img/1121_002_001.jpg	paper:1121
+img/1121_004_003.jpg	paper:1121
+img/1121_006_004.jpg	paper:1121
+img/169_005_005.jpg	paper:169
+img/169_006_005.jpg	paper:169
+img/169_012_004.jpg	paper:169
+img/491_001_001.jpg	paper:491
+img/491_002_001.jpg	paper:491
+img/491_002_004.jpg	paper:491
+img/491_002_005.jpg	paper:491
+img/491_003_005.jpg	paper:491
+img/491_003_006.jpg	paper:491
+img/491_005_002.jpg	paper:491
+img/491_006_002.jpg	paper:491
+img/491_006_003.jpg	paper:491
+img/491_006_004.jpg	paper:491
+img/491_008_006.jpg	paper:491
+img/491_009_003.jpg	paper:491
+img/word_croped_Скан_20200930_24_15_2.jpg	scan:word_croped_Скан_20200930_24
+img/word_croped_Скан_20200930_24_15_4.jpg	scan:word_croped_Скан_20200930_24
+img/word_croped_Скан_20200930_24_17_4.jpg	scan:word_croped_Скан_20200930_24
+img/word_croped_Скан_20200930_24_18_1.jpg	scan:word_croped_Скан_20200930_24
+img/word_croped_Скан_20200930_24_19_4.jpg	scan:word_croped_Скан_20200930_24
+img/word_croped_Скан_20200930_24_4_0.jpg	scan:word_croped_Скан_20200930_24
+img/word_croped_Скан_20200930_24_7_2.jpg	scan:word_croped_Скан_20200930_24
+img/1864_002_005.jpg	paper:1864
+img/1864_004_003.jpg	paper:1864
+img/1864_010_003.jpg	paper:1864
+img/1864_011_003.jpg	paper:1864
+img/1864_012_007.jpg	paper:1864
+img/1864_015_003.jpg	paper:1864
+img/903_004_002.jpg	paper:903
+img/903_004_004.jpg	paper:903
+img/903_005_002.jpg	paper:903
+img/903_005_005.jpg	paper:903
+img/903_006_002.jpg	paper:903
+img/903_007_006.jpg	paper:903
+img/903_010_002.jpg	paper:903
+img/903_010_003.jpg	paper:903
+img/903_011_001.jpg	paper:903
+img/903_011_003.jpg	paper:903
+img/903_011_005.jpg	paper:903
+img/903_014_004.jpg	paper:903
+img/903_015_001.jpg	paper:903
+img/903_015_002.jpg	paper:903
+img/903_016_004.jpg	paper:903
+img/903_018_002.jpg	paper:903
+img/903_019_002.jpg	paper:903
+img/903_019_003.jpg	paper:903
+img/903_021_002.jpg	paper:903
+img/903_021_003.jpg	paper:903
+img/849_008_002.jpg	paper:849
+img/849_010_003.jpg	paper:849
+img/849_011_001.jpg	paper:849
+img/849_012_002.jpg	paper:849
+img/849_014_001.jpg	paper:849
+img/849_015_001.jpg	paper:849
+img/849_015_003.jpg	paper:849
+img/849_015_004.jpg	paper:849
+img/849_017_001.jpg	paper:849
+img/849_017_004.jpg	paper:849
+img/849_020_003.jpg	paper:849
+img/word_croped_Скан_20200930 (3)_-1_4.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930 (3)_11_0.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930 (3)_12_0.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930 (3)_1_3.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930 (3)_3_1.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930 (3)_5_0.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930 (3)_7_0.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930 (3)_7_2.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930 (3)_7_5.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930 (3)_9_3.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930 (4)_9_1.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930_14_0.jpg	scan:word_croped_Скан_20200930
+img/word_croped_Скан_20200930_15_3.jpg	scan:word_croped_Скан_20200930
+img/287_001_001.jpg	paper:287
+img/287_001_006.jpg	paper:287
+img/287_002_002.jpg	paper:287
+img/287_002_003.jpg	paper:287
+img/287_002_004.jpg	paper:287
+img/287_002_005.jpg	paper:287
+img/287_002_007.jpg	paper:287
+img/287_003_002.jpg	paper:287
+img/287_003_005.jpg	paper:287
+img/287_005_007.jpg	paper:287
+img/287_012_003.jpg	paper:287
+img/287_012_007.jpg	paper:287
+img/287_014_002.jpg	paper:287
+img/287_014_009.jpg	paper:287
+img/287_017_002.jpg	paper:287
+img/287_017_004.jpg	paper:287
+img/287_018_001.jpg	paper:287
+img/287_018_004.jpg	paper:287
+img/287_019_002.jpg	paper:287
+img/287_021_001.jpg	paper:287
+img/287_021_006.jpg	paper:287
+img/287_022_001.jpg	paper:287
+img/287_022_002.jpg	paper:287
+img/287_022_007.jpg	paper:287
+img/287_023_003.jpg	paper:287
+img/287_023_005.jpg	paper:287
+img/287_024_001.jpg	paper:287
+img/287_024_003.jpg	paper:287
+img/287_025_005.jpg	paper:287
+img/287_026_001.jpg	paper:287
+img/287_027_005.jpg	paper:287
+img/966_001_001.jpg	paper:966
+img/966_001_004.jpg	paper:966
+img/966_008_001.jpg	paper:966
+img/966_017_006.jpg	paper:966
+img/966_021_001.jpg	paper:966
+img/969_004_001.jpg	paper:969
+img/969_004_002.jpg	paper:969
+img/969_004_003.jpg	paper:969
+img/969_004_007.jpg	paper:969
+img/969_005_002.jpg	paper:969
+img/969_006_002.jpg	paper:969
+img/969_007_001.jpg	paper:969
+img/969_007_003.jpg	paper:969
+img/969_007_005.jpg	paper:969
+img/969_008_003.jpg	paper:969
+img/969_009_001.jpg	paper:969
+img/969_010_004.jpg	paper:969
+img/969_012_004.jpg	paper:969
+img/969_012_007.jpg	paper:969
+img/969_013_001.jpg	paper:969
+img/969_014_002.jpg	paper:969
+img/969_014_006.jpg	paper:969
+img/969_015_002.jpg	paper:969
+img/969_017_003.jpg	paper:969
+img/969_020_005.jpg	paper:969
+img/969_021_001.jpg	paper:969
+img/969_022_001.jpg	paper:969
+img/969_022_002.jpg	paper:969
+img/969_023_003.jpg	paper:969
+img/969_025_002.jpg	paper:969
+img/969_026_002.jpg	paper:969
+img/969_027_004.jpg	paper:969
+img/1889_003_003.jpg	paper:1889
+img/1889_004_002.jpg	paper:1889
+img/1889_007_007.jpg	paper:1889
+img/1889_009_007.jpg	paper:1889
+img/1889_018_002.jpg	paper:1889
+img/1889_021_004.jpg	paper:1889
+img/1889_022_001.jpg	paper:1889
+img/1889_027_002.jpg	paper:1889
+img/1326_002_001.jpg	paper:1326
+img/1326_002_003.jpg	paper:1326
+img/1326_004_002.jpg	paper:1326
+img/1326_004_004.jpg	paper:1326
+img/1326_006_002.jpg	paper:1326
+img/1326_006_004.jpg	paper:1326
+img/1326_008_001.jpg	paper:1326
+img/1326_011_003.jpg	paper:1326
+img/1326_011_004.jpg	paper:1326
+img/1326_011_005.jpg	paper:1326
+img/1326_011_006.jpg	paper:1326
+img/1326_012_005.jpg	paper:1326
+img/1326_015_006.jpg	paper:1326
+img/1326_017_004.jpg	paper:1326
+img/1326_018_004.jpg	paper:1326
+img/1326_020_003.jpg	paper:1326
+img/1326_020_006.jpg	paper:1326
+img/1326_021_002.jpg	paper:1326
+img/948_003_001.jpg	paper:948
+img/948_003_002.jpg	paper:948
+img/948_003_003.jpg	paper:948
+img/948_006_001.jpg	paper:948
+img/948_007_008.jpg	paper:948
+img/948_008_001.jpg	paper:948
+img/948_009_002.jpg	paper:948
+img/948_010_003.jpg	paper:948
+img/948_011_004.jpg	paper:948
+img/948_012_002.jpg	paper:948
+img/948_014_001.jpg	paper:948
+img/948_016_005.jpg	paper:948
+img/948_017_003.jpg	paper:948
+img/1876_004_001.jpg	paper:1876
+img/1876_004_002.jpg	paper:1876
+img/1876_005_003.jpg	paper:1876
+img/1876_006_003.jpg	paper:1876
+img/1876_007_001.jpg	paper:1876
+img/1876_009_002.jpg	paper:1876
+img/1876_010_004.jpg	paper:1876
+img/1876_011_001.jpg	paper:1876
+img/1876_012_003.jpg	paper:1876
+img/1876_019_005.jpg	paper:1876
+img/1876_020_002.jpg	paper:1876
+img/1876_022_005.jpg	paper:1876
+img/1876_023_004.jpg	paper:1876
+img/458_002_002.jpg	paper:458
+img/458_002_007.jpg	paper:458
+img/458_003_004.jpg	paper:458
+img/458_008_001.jpg	paper:458
+img/458_010_003.jpg	paper:458
+img/458_012_004.jpg	paper:458
+img/458_012_010.jpg	paper:458
+img/458_013_003.jpg	paper:458
+img/458_013_005.jpg	paper:458
+img/458_013_006.jpg	paper:458
+img/458_014_005.jpg	paper:458
+img/458_016_006.jpg	paper:458
+img/458_019_006.jpg	paper:458
+img/889_001_003.jpg	paper:889
+img/889_002_001.jpg	paper:889
+img/889_004_002.jpg	paper:889
+img/889_006_004.jpg	paper:889
+img/889_012_001.jpg	paper:889
+img/889_016_001.jpg	paper:889
+img/889_016_002.jpg	paper:889
+img/889_018_002.jpg	paper:889
+img/889_018_006.jpg	paper:889
+img/889_019_002.jpg	paper:889
+img/889_019_003.jpg	paper:889
+img/889_020_001.jpg	paper:889
+img/889_020_005.jpg	paper:889
+img/889_023_003.jpg	paper:889
+img/889_024_001.jpg	paper:889
+img/889_026_001.jpg	paper:889
+img/word_croped_Скан_20200925_7 (10)_16_0.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (11)_2_5.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (11)_2_6.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (11)_7_2.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (11)_9_1.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_-1_2.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_-1_4.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_10_4.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_12_1.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_13_3.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_15_1.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_16_5.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_17_4.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_19_6.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_21_0.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_2_0.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_7_2.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_9_3.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (12)_9_5.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (2)_21_1.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (2)_23_1.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (2)_24_2.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (3)_1_2.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (5)_17_0.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (5)_20_2.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (5)_20_5.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (6)_13_1.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (7)_17_1.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (7)_18_4.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (8)_12_0.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (8)_21_3.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (8)_2_3.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (9)_14_1.jpg	scan:word_croped_Скан_20200925_7
+img/word_croped_Скан_20200925_7 (9)_16_5.jpg	scan:word_croped_Скан_20200925_7
+img/954_001_003.jpg	paper:954
+img/954_001_006.jpg	paper:954
+img/954_002_005.jpg	paper:954
+img/954_002_007.jpg	paper:954
+img/954_004_001.jpg	paper:954
+img/954_004_010.jpg	paper:954
+img/954_005_004.jpg	paper:954
+img/954_008_003.jpg	paper:954
+img/954_008_006.jpg	paper:954
+img/954_008_007.jpg	paper:954
+img/954_010_006.jpg	paper:954
+img/954_011_001.jpg	paper:954
+img/954_013_001.jpg	paper:954
+img/954_015_001.jpg	paper:954
+img/954_016_006.jpg	paper:954
+img/954_018_002.jpg	paper:954
+img/954_018_003.jpg	paper:954
+img/954_021_002.jpg	paper:954
+img/954_024_001.jpg	paper:954
+img/954_024_003.jpg	paper:954
+img/954_025_003.jpg	paper:954
+img/word_croped_Скан_20200925_12 (10)_0_1.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (10)_11_6.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (10)_12_0.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (10)_18_2.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (10)_18_3.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (10)_19_2.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (2)_0_1.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (2)_8_4.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (2)_9_0.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (3)_5_1.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (6)_12_0.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (7)_0_0.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (7)_17_1.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (7)_1_4.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (7)_8_2.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (7)_8_4.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (8)_11_2.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (8)_18_4.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (8)_19_1.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (8)_1_7.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (8)_23_5.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (8)_3_2.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (8)_4_1.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (8)_8_2.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (9)_10_0.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (9)_10_3.jpg	scan:word_croped_Скан_20200925_12
+img/word_croped_Скан_20200925_12 (9)_12_1.jpg	scan:word_croped_Скан_20200925_12
+img/1801_002_003.jpg	paper:1801
+img/1801_003_006.jpg	paper:1801
+img/1801_005_001.jpg	paper:1801
+img/1801_005_004.jpg	paper:1801
+img/1801_009_003.jpg	paper:1801
+img/1801_010_001.jpg	paper:1801
+img/1816_001_003.jpg	paper:1816
+img/1816_002_001.jpg	paper:1816
+img/1816_003_001.jpg	paper:1816
+img/1816_003_004.jpg	paper:1816
+img/1816_003_005.jpg	paper:1816
+img/1816_005_001.jpg	paper:1816
+img/1816_005_003.jpg	paper:1816
+img/1816_005_004.jpg	paper:1816
+img/1816_006_004.jpg	paper:1816
+img/1816_006_005.jpg	paper:1816
+img/1816_007_001.jpg	paper:1816
+img/1816_007_004.jpg	paper:1816
+img/1816_007_005.jpg	paper:1816
+img/1816_008_003.jpg	paper:1816
+img/1816_010_004.jpg	paper:1816
+img/1816_010_005.jpg	paper:1816
+img/1816_014_001.jpg	paper:1816
+img/1816_014_002.jpg	paper:1816
+img/1816_016_001.jpg	paper:1816
+img/1816_017_002.jpg	paper:1816
+img/1816_017_007.jpg	paper:1816
+img/1816_019_001.jpg	paper:1816
+img/1816_019_002.jpg	paper:1816
+img/1816_019_004.jpg	paper:1816
+img/1816_020_003.jpg	paper:1816
+img/1358_002_005.jpg	paper:1358
+img/1358_006_002.jpg	paper:1358
+img/1358_006_003.jpg	paper:1358
+img/1358_006_004.jpg	paper:1358
+img/1358_010_002.jpg	paper:1358
+img/1358_010_003.jpg	paper:1358
+img/1358_011_006.jpg	paper:1358
+img/649_001_002.jpg	paper:649
+img/649_002_002.jpg	paper:649
+img/649_005_008.jpg	paper:649
+img/649_006_001.jpg	paper:649
+img/649_007_002.jpg	paper:649
+img/649_008_002.jpg	paper:649
+img/649_009_005.jpg	paper:649
+img/649_010_005.jpg	paper:649
+img/649_012_002.jpg	paper:649
+img/649_015_001.jpg	paper:649
+img/649_015_004.jpg	paper:649
+img/649_017_001.jpg	paper:649
+img/649_017_005.jpg	paper:649
+img/649_017_007.jpg	paper:649
+img/649_019_002.jpg	paper:649
+img/649_019_005.jpg	paper:649
+img/22_001_002.jpg	paper:22
+img/22_001_004.jpg	paper:22
+img/22_001_005.jpg	paper:22
+img/22_002_001.jpg	paper:22
+img/22_002_004.jpg	paper:22
+img/22_003_003.jpg	paper:22
+img/22_003_005.jpg	paper:22
+img/22_003_006.jpg	paper:22
+img/22_004_001.jpg	paper:22
+img/22_004_003.jpg	paper:22
+img/22_008_001.jpg	paper:22
+img/22_008_003.jpg	paper:22
+img/22_008_007.jpg	paper:22
+img/22_009_006.jpg	paper:22
+img/22_012_003.jpg	paper:22
+img/22_013_001.jpg	paper:22
+img/22_013_003.jpg	paper:22
+img/22_014_004.jpg	paper:22
+img/22_014_006.jpg	paper:22
+img/22_015_007.jpg	paper:22
+img/22_015_008.jpg	paper:22
+img/22_015_009.jpg	paper:22
+img/22_016_001.jpg	paper:22
+img/22_016_005.jpg	paper:22
+img/22_019_002.jpg	paper:22
+img/22_019_003.jpg	paper:22
+img/22_020_005.jpg	paper:22
+img/22_020_009.jpg	paper:22
+img/1487_003_001.jpg	paper:1487
+img/1487_004_004.jpg	paper:1487
+img/1487_005_004.jpg	paper:1487
+img/1487_005_005.jpg	paper:1487
+img/1487_006_005.jpg	paper:1487
+img/1487_008_001.jpg	paper:1487
+img/1487_010_001.jpg	paper:1487
+img/1487_011_002.jpg	paper:1487
+img/1487_012_004.jpg	paper:1487
+img/1487_014_005.jpg	paper:1487
+img/1487_016_003.jpg	paper:1487
+img/1487_017_005.jpg	paper:1487
+img/1487_018_006.jpg	paper:1487
+img/1487_021_004.jpg	paper:1487
+img/1487_022_003.jpg	paper:1487
+img/1487_023_001.jpg	paper:1487
+img/1487_026_004.jpg	paper:1487
+img/1487_026_007.jpg	paper:1487
+img/1487_026_008.jpg	paper:1487
+img/1487_027_001.jpg	paper:1487
+img/word_croped_Скан_20200924_18 (3)_10_0.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (3)_11_1.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (3)_15_2.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (3)_17_2.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (3)_1_0.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (3)_8_3.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (3)_9_3.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (4)_17_1.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (4)_17_4.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (4)_1_6.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (4)_5_1.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (4)_5_3.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (5)_10_0.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (5)_14_4.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (5)_17_5.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (5)_18_2.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (5)_3_2.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (5)_9_3.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (5)_9_4.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (5)_9_7.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (6)_16_5.jpg	scan:word_croped_Скан_20200924_18
+img/word_croped_Скан_20200924_18 (6)_5_4.jpg	scan:word_croped_Скан_20200924_18
+img/856_006_001.jpg	paper:856
+img/856_007_002.jpg	paper:856
+img/856_011_001.jpg	paper:856
+img/856_015_004.jpg	paper:856
+img/856_017_002.jpg	paper:856
+img/856_019_003.jpg	paper:856
+img/856_020_001.jpg	paper:856
+img/856_021_001.jpg	paper:856
+img/856_021_005.jpg	paper:856
+img/856_022_003.jpg	paper:856

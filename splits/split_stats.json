@@ -1,0 +1,39 @@
+{
+  "fingerprint": "5ca4f8f64179",
+  "train": {
+    "images": 23997,
+    "documents": 1695,
+    "numeric_paper_ids": 1518,
+    "labels_changed_by_normalization": 14
+  },
+  "val": {
+    "images": 3000,
+    "documents": 181,
+    "numeric_paper_ids": 159,
+    "labels_changed_by_normalization": 2,
+    "labels_seen_in_train_pct": 68.83
+  },
+  "test": {
+    "images": 3003,
+    "documents": 206,
+    "numeric_paper_ids": 182,
+    "labels_changed_by_normalization": 1,
+    "labels_seen_in_train_pct": 66.33
+  },
+  "subset_vs_full": {
+    "subset": {
+      "images": 30000,
+      "documents": 2082,
+      "mean_label_chars": 6.57,
+      "kazakh_specific_letter_share_pct": 14.16,
+      "labels_with_punctuation_pct": 9.06
+    },
+    "full_dataset": {
+      "images": 30000,
+      "documents": 2082,
+      "mean_label_chars": 6.57,
+      "kazakh_specific_letter_share_pct": 14.16,
+      "labels_with_punctuation_pct": 9.06
+    }
+  }
+}
