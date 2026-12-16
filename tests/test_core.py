@@ -43,6 +43,12 @@ def test_scan_pages_of_one_work_are_grouped():
     assert extract_doc_id(page_17, PAPER, SCAN, GROUP) == "scan:word_croped_Скан_20200929_5"
     assert extract_doc_id(page_17, PAPER, SCAN, GROUP) == extract_doc_id(page_18, PAPER, SCAN, GROUP)
     assert extract_doc_id(page_17, PAPER, SCAN, GROUP) != extract_doc_id(other_batch, PAPER, SCAN, GROUP)
+    # Some crops carry a negative index ("_-1_2"); they belong to the same page and work.
+    negative = "img/word_croped_Скан_20200923_14 (4)_-1_2.jpg"
+    assert extract_doc_id(negative, PAPER, SCAN) == extract_doc_id(
+        "img/word_croped_Скан_20200923_14 (4)_3_1.jpg", PAPER, SCAN) == "scan:word_croped_Скан_20200923_14 (4)"
+    assert extract_doc_id(negative, PAPER, SCAN, GROUP) == extract_doc_id(
+        "img/word_croped_Скан_20200923_14_2_1.jpg", PAPER, SCAN, GROUP) == "scan:word_croped_Скан_20200923_14"
     # Numeric paper ids are not affected by the grouping.
     assert extract_doc_id("img/1023_013_003.jpg", PAPER, SCAN, GROUP) == "paper:1023"
 

@@ -11,7 +11,7 @@ data:
   # is the examination paper id. Otherwise the id is the file name without scan_suffix_pattern.
   # CHECK THESE against your file names with scripts/inspect_data.py.
   paper_id_pattern: '^(\d+)'
-  scan_suffix_pattern: '(_\d+){2}$'
+  scan_suffix_pattern: '(_-?\d+){2}$'
   # Removed from scan ids as well, so that pages of one scanned work share one id
   # ("..._5 (17)" and "..._5 (18)" -> "..._5"). Coarser groups are safe for the split.
   # Set to null if inspect_data.py shows that the number in brackets is a different writer
