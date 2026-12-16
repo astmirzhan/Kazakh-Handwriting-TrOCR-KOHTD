@@ -131,6 +131,20 @@ class WordImageDataset(Dataset):
         return pixels, torch.tensor(ids)
 
 
+def decoder_loss(model, pixels: torch.Tensor, labels: torch.Tensor) -> torch.Tensor:
+    """Mean token cross-entropy of the decoder: the logits at position t are scored against labels[t].
+
+    The decoder input is the labels shifted right by the model (decoder start token first), so
+    position t has seen labels[:t]. The loss is computed here and not taken from `model(...).loss`:
+    since transformers 4.46 VisionEncoderDecoderModel scores its logits with ForCausalLMLoss, which
+    shifts the labels a second time, so the model would learn to predict the token after the next.
+    """
+    decoder_input_ids = model.prepare_decoder_input_ids_from_labels(labels)
+    logits = model(pixel_values=pixels, decoder_input_ids=decoder_input_ids).logits
+    return nn.functional.cross_entropy(logits.float().reshape(-1, logits.size(-1)), labels.reshape(-1),
+                                       ignore_index=-100)
+
+
 def make_collate(pad_id: int):
     def collate(batch):
         pixels = torch.stack([item[0] for item in batch])
@@ -223,7 +237,7 @@ def train(config: dict, splits: dict[str, pd.DataFrame], variant: str, seed: int
         train_loss = 0.0
         for pixels, labels in train_loader:
             with autocast(cfg["precision"], device):
-                loss = model(pixel_values=pixels.to(device), labels=labels.to(device)).loss
+                loss = decoder_loss(model, pixels.to(device), labels.to(device))
             optimizer.zero_grad(set_to_none=True)
             scaler.scale(loss).backward()
             scaler.unscale_(optimizer)
@@ -238,7 +252,7 @@ def train(config: dict, splits: dict[str, pd.DataFrame], variant: str, seed: int
         with torch.no_grad():
             for pixels, labels in val_loader:
                 with autocast(cfg["precision"], device):
-                    val_loss += model(pixel_values=pixels.to(device), labels=labels.to(device)).loss.item()
+                    val_loss += decoder_loss(model, pixels.to(device), labels.to(device)).item()
         val_cer = cer(splits["val"], predict(model, processor, splits["val"], cfg, 1, max_len))
 
         history.append({"epoch": epoch, "train_loss": train_loss / len(train_loader),

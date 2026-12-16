@@ -159,3 +159,37 @@ def test_hardware_check_with_two_gpu_types():
     assert check["trocr_seeds_with_variants_on_different_gpus"] == []
     runs.loc[2, "gpu"] = "NVIDIA RTX A6000"  # variant C of seed 42 moved to the other GPU
     assert hardware_check(runs)["trocr_seeds_with_variants_on_different_gpus"] == [42]
+
+
+def test_decoder_loss_scores_each_position_against_its_own_label():
+    import torch
+    from transformers import TrOCRConfig, ViTConfig, VisionEncoderDecoderConfig, VisionEncoderDecoderModel
+
+    from kohtd.trocr import decoder_loss
+
+    torch.manual_seed(0)
+    encoder = ViTConfig(image_size=32, patch_size=16, hidden_size=32, num_hidden_layers=1,
+                        num_attention_heads=2, intermediate_size=64)
+    decoder = TrOCRConfig(vocab_size=50, d_model=32, decoder_layers=1, decoder_attention_heads=2,
+                          decoder_ffn_dim=64, max_position_embeddings=32, pad_token_id=1,
+                          bos_token_id=0, eos_token_id=2, decoder_start_token_id=2)
+    config = VisionEncoderDecoderConfig.from_encoder_decoder_configs(encoder, decoder)
+    config.decoder_start_token_id, config.pad_token_id = 2, 1
+    model = VisionEncoderDecoderModel(config=config).eval()
+    pixels = torch.randn(2, 3, 32, 32)
+    labels = torch.tensor([[0, 7, 8, 9, 2], [0, 11, 2, -100, -100]])
+
+    with torch.no_grad():
+        ours = decoder_loss(model, pixels, labels)
+        decoder_input = torch.tensor([[2, 0, 7, 8, 9], [2, 0, 11, 2, 1]])  # labels shifted right by hand
+        logits = model(pixel_values=pixels, decoder_input_ids=decoder_input).logits
+        log_probs = torch.log_softmax(logits.float(), dim=-1)
+        terms = [-log_probs[b, t, labels[b, t]] for b in range(2) for t in range(5) if labels[b, t] != -100]
+        manual = torch.stack(terms).mean()
+        builtin = model(pixel_values=pixels, labels=labels).loss
+
+    assert torch.allclose(ours, manual, atol=1e-6)
+    # transformers >= 4.46 shifts the labels a second time inside its loss (ForCausalLMLoss).
+    if getattr(model.loss_function, "__name__", "") == "ForCausalLMLoss":
+        assert not torch.isclose(ours, builtin, atol=1e-3)
+    print(f"own loss {ours:.4f}, manual {manual:.4f}, model(...).loss {builtin:.4f}")
