@@ -37,7 +37,7 @@ trocr:
   warmup_frac: 0.05
   batch_size: 16
   max_epochs: 15
-  patience: 2            # stop after this many epochs without a lower validation CER
+  patience: 4            # stop after this many epochs without a lower validation CER
   grad_clip: 1.0
   # fp16 for every run of the paper: the Kaggle T4 has no bf16, and one precision on every GPU
   # keeps the numbers comparable. bf16 is fine for runs that are all on A100/H100/L40S/RTX 4090.
