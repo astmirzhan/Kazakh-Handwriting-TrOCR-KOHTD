@@ -1,0 +1,4 @@
+,odds_ratio,ci_low,ci_high,p,se_ratio
+seen,0.3493,0.2877,0.4241,0.0,1.0626
+label_length,1.0961,1.064,1.1292,0.0,0.9727
+has_punctuation,2.8129,2.0819,3.8005,0.0,1.0962

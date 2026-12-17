@@ -1,0 +1,48 @@
+{
+  "model": "crnn",
+  "seed": 42,
+  "cer": 8.82,
+  "wer": 37.826,
+  "word_acc": 64.502,
+  "lower_cer": 8.104,
+  "lower_wer": 34.653,
+  "lower_word_acc": 67.799,
+  "lower_nopunct_cer": 6.943,
+  "lower_nopunct_wer": 28.242,
+  "lower_nopunct_word_acc": 72.627,
+  "cer_ci95": [
+    7.96,
+    9.76
+  ],
+  "wer_ci95": [
+    34.83,
+    40.91
+  ],
+  "lower_cer_ci95": [
+    7.25,
+    8.99
+  ],
+  "lower_wer_ci95": [
+    31.59,
+    37.68
+  ],
+  "lower_nopunct_cer_ci95": [
+    6.15,
+    7.82
+  ],
+  "lower_nopunct_wer_ci95": [
+    25.59,
+    31.03
+  ],
+  "cer_seen": 6.284,
+  "cer_unseen": 12.612,
+  "test_images": 3003,
+  "test_documents": 206,
+  "parameters_m": 7.73,
+  "charset_size": 146,
+  "best_epoch": 32,
+  "epochs_run": 40,
+  "train_minutes": 21.7,
+  "gpu": "NVIDIA A40",
+  "split_fingerprint": "5ca4f8f64179"
+}

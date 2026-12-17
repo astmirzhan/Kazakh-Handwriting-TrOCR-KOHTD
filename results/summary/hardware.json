@@ -1,0 +1,32 @@
+{
+  "gpu_types": [
+    "NVIDIA A40"
+  ],
+  "same_gpu_for_all_runs": true,
+  "runs_per_gpu": {
+    "NVIDIA A40": [
+      "crnn/seed42",
+      "crnn/seed43",
+      "crnn/seed44",
+      "trocr_A/seed42",
+      "trocr_A/seed43",
+      "trocr_A/seed44",
+      "trocr_B/seed42",
+      "trocr_B/seed43",
+      "trocr_B/seed44",
+      "trocr_C/seed42",
+      "trocr_C/seed43",
+      "trocr_C/seed44"
+    ]
+  },
+  "precisions": [
+    "fp16"
+  ],
+  "same_precision_for_all_trocr_runs": true,
+  "split_fingerprints": [
+    "5ca4f8f64179"
+  ],
+  "same_split_for_all_runs": true,
+  "trocr_seeds_with_variants_on_different_gpus": [],
+  "gpu_hours_total": 16.4
+}

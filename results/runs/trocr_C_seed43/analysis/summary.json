@@ -1,0 +1,72 @@
+{
+  "min_count": 20,
+  "letters_total": 39,
+  "letter_occurrences_total": 18834,
+  "letters_kept": {
+    "kazakh": 8,
+    "shared": 29
+  },
+  "letter_occurrences_kept": 18821,
+  "letters_excluded": {
+    "ч": 10,
+    "ъ": 3
+  },
+  "letter_occurrences_excluded": 13,
+  "kazakh_micro": 3.159,
+  "kazakh_micro_ci95": [
+    2.274,
+    4.093
+  ],
+  "kazakh_macro": 3.45,
+  "kazakh_macro_ci95": [
+    2.313,
+    4.748
+  ],
+  "shared_micro": 4.294,
+  "shared_micro_ci95": [
+    3.727,
+    4.916
+  ],
+  "shared_macro": 6.749,
+  "shared_macro_ci95": [
+    5.253,
+    8.332
+  ],
+  "letter_regression_n": 18834,
+  "letter_regression_documents": 206,
+  "letter_regression_dropped": [],
+  "letter_error_clustering": {
+    "documents": 206,
+    "mean_cluster_size": 91.43,
+    "icc": 0.0337,
+    "design_effect": 4.048
+  },
+  "kazakh_odds_ratio": [
+    0.5897,
+    0.442,
+    0.7867
+  ],
+  "word_regression_documents": 206,
+  "punctuation_odds_ratio": [
+    4.1012,
+    3.0142,
+    5.5803
+  ],
+  "seen_odds_ratio": [
+    0.3266,
+    0.2702,
+    0.3948
+  ],
+  "seen_unseen_matched": {
+    "matched_cells": 26,
+    "matched_images_seen": 1992,
+    "matched_images_unseen": 989,
+    "cer_unseen_matched": 11.28,
+    "cer_seen_matched": 5.077,
+    "difference": 6.203,
+    "difference_ci95": [
+      4.814,
+      7.392
+    ]
+  }
+}

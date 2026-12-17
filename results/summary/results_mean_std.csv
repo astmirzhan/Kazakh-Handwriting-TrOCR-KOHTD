@@ -1,0 +1,7 @@
+,cer,cer,wer,wer,word_acc,word_acc,lower_cer,lower_cer,lower_wer,lower_wer,lower_nopunct_cer,lower_nopunct_cer,lower_nopunct_wer,lower_nopunct_wer,cer_seen,cer_seen,cer_unseen,cer_unseen,best_epoch,best_epoch,epochs_run,epochs_run,minutes_per_epoch,minutes_per_epoch,train_minutes,train_minutes,parameters_m,parameters_m,seeds
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,n
+model,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+crnn,8.9,0.08,38.11,0.57,64.31,0.45,8.2,0.1,35.0,0.6,6.97,0.08,28.44,0.61,6.38,0.13,12.68,0.07,34.0,2.0,40.0,0.0,0.54,0.01,21.67,0.25,7.73,0.0,3
+trocr_A,7.12,0.08,30.12,0.33,72.35,0.28,6.44,0.1,26.74,0.46,5.07,0.11,19.4,0.44,4.27,0.15,11.39,0.42,15.0,0.0,15.0,0.0,6.96,0.02,104.33,0.38,333.9,0.0,3
+trocr_B,7.05,0.09,30.19,0.25,72.15,0.19,6.34,0.07,26.91,0.08,5.01,0.01,19.69,0.31,4.47,0.22,10.92,0.12,14.67,0.58,15.0,0.0,6.73,0.01,100.97,0.15,334.0,0.0,3
+trocr_C,7.04,0.16,29.96,0.13,72.46,0.33,6.36,0.15,26.86,0.14,5.04,0.1,19.55,0.24,4.37,0.03,11.03,0.39,14.67,0.58,15.0,0.0,6.73,0.01,101.0,0.1,334.0,0.0,3

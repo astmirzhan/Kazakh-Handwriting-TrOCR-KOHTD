@@ -1,0 +1,7 @@
+,,minutes_per_epoch,minutes_per_epoch,train_minutes,train_minutes,eval_minutes,eval_minutes,epochs_run,epochs_run,runs
+,,mean,std,mean,std,mean,std,mean,std,n
+gpu,model,,,,,,,,,
+NVIDIA A40,crnn,0.54,0.01,21.67,0.25,,,40.0,0.0,3
+NVIDIA A40,trocr_A,6.96,0.02,104.33,0.38,11.73,0.97,15.0,0.0,3
+NVIDIA A40,trocr_B,6.73,0.01,100.97,0.15,9.23,0.06,15.0,0.0,3
+NVIDIA A40,trocr_C,6.73,0.01,101.0,0.1,9.37,0.75,15.0,0.0,3

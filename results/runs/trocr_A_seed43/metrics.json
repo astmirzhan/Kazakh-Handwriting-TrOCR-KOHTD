@@ -1,0 +1,61 @@
+{
+  "model": "trocr_A",
+  "seed": 43,
+  "cer": 7.08,
+  "wer": 29.752,
+  "word_acc": 72.661,
+  "lower_cer": 6.381,
+  "lower_wer": 26.202,
+  "lower_word_acc": 76.324,
+  "lower_nopunct_cer": 5.005,
+  "lower_nopunct_wer": 18.98,
+  "lower_nopunct_word_acc": 81.752,
+  "cer_ci95": [
+    6.31,
+    7.88
+  ],
+  "wer_ci95": [
+    27.31,
+    32.1
+  ],
+  "lower_cer_ci95": [
+    5.66,
+    7.13
+  ],
+  "lower_wer_ci95": [
+    23.87,
+    28.54
+  ],
+  "lower_nopunct_cer_ci95": [
+    4.36,
+    5.69
+  ],
+  "lower_nopunct_wer_ci95": [
+    17.03,
+    21.13
+  ],
+  "cer_seen": 4.43,
+  "cer_unseen": 11.045,
+  "test_images": 3003,
+  "test_documents": 206,
+  "variant": "A",
+  "tokens_added": 0,
+  "tokens_per_label_mean": 8.26,
+  "max_label_len": 32,
+  "train_labels_truncated": 19,
+  "parameters_m": 333.9,
+  "best_epoch": 15,
+  "epochs_run": 15,
+  "beam": 2,
+  "val_cer_by_beam": {
+    "1": 7.314,
+    "2": 7.147,
+    "4": 7.162,
+    "8": 7.162
+  },
+  "train_minutes": 104.6,
+  "eval_minutes": 11.5,
+  "gpu": "NVIDIA A40",
+  "precision": "fp16",
+  "split_fingerprint": "5ca4f8f64179"
+}

@@ -1,0 +1,26 @@
+{
+  "crnn minus trocr_C": {
+    "cer_diff": 1.864,
+    "cer_diff_ci95": [
+      1.49,
+      2.25
+    ],
+    "share_of_resamples_x_better": 0.0
+  },
+  "trocr_A minus trocr_C": {
+    "cer_diff": 0.087,
+    "cer_diff_ci95": [
+      -0.1,
+      0.305
+    ],
+    "share_of_resamples_x_better": 0.195
+  },
+  "trocr_B minus trocr_C": {
+    "cer_diff": 0.014,
+    "cer_diff_ci95": [
+      -0.235,
+      0.25
+    ],
+    "share_of_resamples_x_better": 0.43
+  }
+}
