@@ -7,6 +7,9 @@ It fine-tunes `microsoft/trocr-base-handwritten` on the Kazakh Offline Handwritt
 with three tokenizer variants, trains a CRNN baseline on the same data, and runs the letter-level error
 analysis reported in the paper.
 
+**Paper status:** the revised version has been submitted to ELCVIA (Electronic Letters on Computer Vision
+and Image Analysis) and is under review. A citation will be added after publication.
+
 | Variant | Tokenizer |
 |---|---|
 | A | original byte-level BPE tokenizer |
@@ -20,7 +23,7 @@ analysis reported in the paper.
 - **Unicode normalization** of training and test labels: Latin `ə Ə i I` inside Cyrillic words are mapped
   to Cyrillic `ә Ә і І`.
 - **Early stopping.** TrOCR trains for up to 15 epochs and keeps the checkpoint with the lowest greedy
-  validation CER; training stops after 2 epochs without improvement.
+  validation CER; training stops after 4 epochs without improvement.
 - **Three seeds** per configuration, results as mean ± standard deviation.
 - **Beam width** chosen on the validation set (1, 2, 4 or 8), then used on the test set.
 - **CRNN baseline** (CNN + BiLSTM + CTC) trained from scratch on the same split with the same seeds.
@@ -34,6 +37,41 @@ analysis reported in the paper.
 - **Further analyses:** errors per punctuation mark; seen vs unseen CER matched on label length and
   punctuation; how many of the characters added as tokens occur in the test set; CER and WER pooled
   over seeds with bootstrap CIs; parameter counts, time per epoch and total GPU hours.
+
+## Results
+
+Writer-independent test set (3,003 images, 206 documents), mean ± standard deviation over 3 seeds
+(42, 43, 44), beam width chosen on the validation set:
+
+| Model | Test CER (%) | Test WER (%) |
+|---|---|---|
+| TrOCR A (original tokenizer) | 7.12 ± 0.08 | 30.12 ± 0.33 |
+| TrOCR B (added tokens, random init) | 7.05 ± 0.09 | 30.19 ± 0.25 |
+| TrOCR C (added tokens, mean init) | 7.04 ± 0.16 | 29.96 ± 0.13 |
+| CRNN baseline | 8.90 ± 0.08 | 38.11 ± 0.57 |
+
+The CRNN is 1.86 CER points behind TrOCR C (95% paired bootstrap CI [1.49, 2.25]). The differences
+between A, B and C are within noise: the added tokens make decoding shorter (8.26 -> 6.53 tokens per
+label, evaluation time 11.7 -> 9.2 min), not more accurate. TrOCR has about 334M parameters, the CRNN
+7.73M; training of all runs took 16.4 GPU-hours on one NVIDIA A40 (17.9 including evaluation).
+
+## Experiment outputs
+
+The outputs of the runs reported in the paper are in [`results/`](results/):
+
+| Path | Content |
+|---|---|
+| `results/summary/` | mean and standard deviation over seeds, pooled bootstrap CIs, paired model comparison, per-run table, hardware and GPU hours, timing, added tokens, Kazakh-specific vs shared letters |
+| `results/runs/<model>_seed<seed>/metrics.json` | test metrics with CIs, best epoch, beam width, validation CER per beam, time, GPU, split fingerprint |
+| `results/runs/<model>_seed<seed>/history.csv` | training loss, validation loss and validation CER per epoch |
+| `results/runs/<model>_seed<seed>/analysis/` | per-letter errors, letter and word regressions, punctuation errors, seen vs unseen CER by label length |
+
+Test predictions are not included, because they contain KOHTD transcriptions, and KOHTD labels are
+distributed by the dataset authors on request.
+
+## Model weights
+
+The checkpoint of variant B, seed 43 will be released upon publication.
 
 ## Data
 
@@ -54,7 +92,7 @@ The loader accepts any of these layouts (set the folder in `configs/default.yaml
 Python 3.10 or newer and a CUDA GPU. On a RunPod PyTorch pod (or any machine with PyTorch installed):
 
 ```bash
-git clone <this repository> kohtd-trocr
+git clone https://github.com/astmirzhan/kohtd-trocr.git kohtd-trocr
 cd kohtd-trocr
 bash scripts/setup_runpod.sh        # pip install -e .
 ```
@@ -100,8 +138,8 @@ Put KOHTD under `/workspace/KOHTD` (a RunPod network volume keeps it between pod
 
    Or step by step: `scripts/train_trocr.py`, `scripts/train_crnn.py`, `scripts/analyze.py`.
 
-All runs of the paper use `precision: fp16`, so that results from a T4 and from an A6000 are comparable.
-Every run saves its GPU, precision and split fingerprint in `metrics.json`; `analyze.py` reports the GPU
+All runs in the paper were done on one NVIDIA A40; TrOCR runs use `precision: fp16`. The Kaggle notebook
+described below can run the same experiments on 2x T4. Every run saves its GPU, precision and split fingerprint in `metrics.json`; `analyze.py` reports the GPU
 of each run, compares training time only within one GPU type, and warns if precision or split differ.
 
 ### Splitting the runs between Kaggle and RunPod
