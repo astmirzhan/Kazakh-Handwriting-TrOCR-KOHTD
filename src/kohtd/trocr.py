@@ -329,17 +329,19 @@ def _save_resume(path: Path, state: dict, model, optimizer, scheduler, scaler, g
 
 
 def _load_resume(path: Path, model, optimizer, scheduler, scaler, generator, device) -> dict:
+    # map_location moves every tensor to the device, the RNG states included; those can only be
+    # restored from CPU byte tensors, so they are moved back below.
     payload = torch.load(path, map_location=device, weights_only=False)
     model.load_state_dict(payload["model"])
     optimizer.load_state_dict(payload["optimizer"])
     scheduler.load_state_dict(payload["scheduler"])
     scaler.load_state_dict(payload["scaler"])
     if generator is not None and payload["generator"] is not None:
-        generator.set_state(payload["generator"])
+        generator.set_state(payload["generator"].cpu())
     rng = payload["rng"]
     random.setstate(rng["python"])
     np.random.set_state(rng["numpy"])
-    torch.set_rng_state(rng["torch"])
+    torch.set_rng_state(rng["torch"].cpu())
     if rng["cuda"] is not None and torch.cuda.is_available() and len(rng["cuda"]) == torch.cuda.device_count():
-        torch.cuda.set_rng_state_all(rng["cuda"])
+        torch.cuda.set_rng_state_all([state.cpu() for state in rng["cuda"]])
     return payload["state"]

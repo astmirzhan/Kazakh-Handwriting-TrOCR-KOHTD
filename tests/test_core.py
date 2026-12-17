@@ -193,3 +193,41 @@ def test_decoder_loss_scores_each_position_against_its_own_label():
     if getattr(model.loss_function, "__name__", "") == "ForCausalLMLoss":
         assert not torch.isclose(ours, builtin, atol=1e-3)
     print(f"own loss {ours:.4f}, manual {manual:.4f}, model(...).loss {builtin:.4f}")
+
+
+def test_resume_state_survives_save_and_load(tmp_path):
+    """A run continued from resume.pt gets back the weights and every random state it saved,
+    also when the checkpoint is loaded onto the GPU (map_location moves the RNG states there)."""
+    import random
+
+    import torch
+
+    from kohtd.trocr import _load_resume, _save_resume
+
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+    def parts():
+        model = torch.nn.Linear(4, 2).to(device)
+        optimizer = torch.optim.AdamW(model.parameters(), lr=1e-3)
+        scheduler = torch.optim.lr_scheduler.LambdaLR(optimizer, lambda step: 1.0)
+        scaler = torch.amp.GradScaler(device.type, enabled=device.type == "cuda")
+        return model, optimizer, scheduler, scaler
+
+    model, optimizer, scheduler, scaler = parts()
+    generator = torch.Generator().manual_seed(7)
+    generator_state = generator.get_state()
+    torch.manual_seed(1); random.seed(1); np.random.seed(1)
+    expected = (torch.rand(3), random.random(), np.random.rand())
+    torch.manual_seed(1); random.seed(1); np.random.seed(1)
+    _save_resume(tmp_path / "resume.pt", {"epoch": 3}, model, optimizer, scheduler, scaler, generator)
+
+    torch.manual_seed(99); random.seed(99); np.random.seed(99)
+    new_model, optimizer, scheduler, scaler = parts()
+    other = torch.Generator().manual_seed(123)
+    state = _load_resume(tmp_path / "resume.pt", new_model, optimizer, scheduler, scaler, other, device)
+
+    assert state == {"epoch": 3}
+    assert torch.equal(other.get_state(), generator_state)
+    assert all(torch.equal(a, b) for a, b in zip(model.state_dict().values(), new_model.state_dict().values()))
+    got = (torch.rand(3), random.random(), np.random.rand())
+    assert torch.equal(got[0], expected[0]) and got[1] == expected[1] and got[2] == expected[2]
