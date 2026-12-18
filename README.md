@@ -1,20 +1,58 @@
-# TrOCR for Kazakh handwriting on KOHTD
+# Adapting TrOCR to Kazakh Handwriting: Error Patterns and Generalization on KOHTD
 
-Code for the paper *Adapting TrOCR to Kazakh Handwriting: Error Patterns and Generalization on KOHTD*
-(Mirzhan Myssyrgaliyev, Abylaikhan Muratbaiuly).
+Mirzhan Myssyrgaliyev, Abylaikhan Muratbaiuly
 
-It fine-tunes `microsoft/trocr-base-handwritten` on the Kazakh Offline Handwritten Text Dataset (KOHTD)
-with three tokenizer variants, trains a CRNN baseline on the same data, and runs the letter-level error
-analysis reported in the paper.
+<p>
+  <img src="https://img.shields.io/badge/Python-PyTorch_·_Transformers-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python, PyTorch, Transformers" />
+  <img src="https://img.shields.io/badge/Model-TrOCR_base_+_CRNN_baseline-6E40C9?style=for-the-badge" alt="TrOCR base and CRNN baseline" />
+  <img src="https://img.shields.io/badge/Dataset-KOHTD-2B7BD6?style=for-the-badge" alt="Dataset: KOHTD" />
+  <img src="https://img.shields.io/badge/Seeds-3-2B7BD6?style=for-the-badge" alt="3 seeds" />
+  <img src="https://img.shields.io/badge/Status-under_review_at_ELCVIA-E8662F?style=for-the-badge" alt="Under review at ELCVIA" />
+</p>
 
-**Paper status:** the revised version has been submitted to ELCVIA (Electronic Letters on Computer Vision
-and Image Analysis) and is under review. A citation will be added after publication.
+Code for the paper. It fine-tunes `microsoft/trocr-base-handwritten` on the Kazakh Offline Handwritten
+Text Dataset (KOHTD) with three tokenizer variants, trains a CRNN baseline on the same data, and runs the
+letter-level error analysis reported in the paper.
+
+**Research question.** How well does TrOCR, pre-trained mainly on Latin-script data, adapt to Kazakh
+handwriting on KOHTD under a writer-independent split, and which letters cause recognition errors? As a
+side question, we test whether adding the Kazakh Cyrillic characters of the training labels to the
+byte-level tokenizer helps.
+
+**Setup in one paragraph.** Images are split writer-independently (one examination paper = one writer,
+no paper in more than one of train, validation and test). `microsoft/trocr-base-handwritten` is
+fine-tuned with three tokenizer variants (A, B, C below), and a CRNN baseline (CNN + BiLSTM + CTC) is
+trained from scratch on the same split. Every configuration runs with three seeds (42, 43, 44), and the
+beam width is chosen on the validation set before decoding the test set.
 
 | Variant | Tokenizer |
 |---|---|
 | A | original byte-level BPE tokenizer |
 | B | every non-ASCII character of the training labels added as one token, random initialization |
 | C | same added tokens, each initialized as the mean of the embeddings of its former byte pieces |
+
+## Key results
+
+Writer-independent test set (3,003 images, 206 documents), mean ± standard deviation over 3 seeds
+(42, 43, 44), beam width chosen on the validation set:
+
+| Model | Test CER (%) | Test WER (%) |
+|---|---|---|
+| TrOCR A (original tokenizer) | 7.12 ± 0.08 | 30.12 ± 0.33 |
+| TrOCR B (added tokens, random init) | 7.05 ± 0.09 | 30.19 ± 0.25 |
+| TrOCR C (added tokens, mean init) | 7.04 ± 0.16 | 29.96 ± 0.13 |
+| CRNN baseline | 8.90 ± 0.08 | 38.11 ± 0.57 |
+
+- **CRNN behind TrOCR.** The CRNN is 1.86 CER points behind TrOCR C (95% paired bootstrap CI
+  [1.49, 2.25]).
+- **Tokenizer variants do not differ.** The differences between A, B and C are within noise.
+- **Added tokens make decoding shorter, not more accurate**: 8.26 -> 6.53 tokens per label, evaluation
+  time 11.7 -> 9.2 min.
+- **Cost.** TrOCR has about 334M parameters, the CRNN 7.73M; training of all runs took 16.4 GPU-hours on
+  one NVIDIA A40 (17.9 including evaluation).
+
+**Paper status:** the revised version was submitted to ELCVIA (Electronic Letters on Computer Vision and
+Image Analysis) in December 2026 and is under review. A citation will be added after publication.
 
 ## What the experiments do
 
@@ -37,23 +75,6 @@ and Image Analysis) and is under review. A citation will be added after publicat
 - **Further analyses:** errors per punctuation mark; seen vs unseen CER matched on label length and
   punctuation; how many of the characters added as tokens occur in the test set; CER and WER pooled
   over seeds with bootstrap CIs; parameter counts, time per epoch and total GPU hours.
-
-## Results
-
-Writer-independent test set (3,003 images, 206 documents), mean ± standard deviation over 3 seeds
-(42, 43, 44), beam width chosen on the validation set:
-
-| Model | Test CER (%) | Test WER (%) |
-|---|---|---|
-| TrOCR A (original tokenizer) | 7.12 ± 0.08 | 30.12 ± 0.33 |
-| TrOCR B (added tokens, random init) | 7.05 ± 0.09 | 30.19 ± 0.25 |
-| TrOCR C (added tokens, mean init) | 7.04 ± 0.16 | 29.96 ± 0.13 |
-| CRNN baseline | 8.90 ± 0.08 | 38.11 ± 0.57 |
-
-The CRNN is 1.86 CER points behind TrOCR C (95% paired bootstrap CI [1.49, 2.25]). The differences
-between A, B and C are within noise: the added tokens make decoding shorter (8.26 -> 6.53 tokens per
-label, evaluation time 11.7 -> 9.2 min), not more accurate. TrOCR has about 334M parameters, the CRNN
-7.73M; training of all runs took 16.4 GPU-hours on one NVIDIA A40 (17.9 including evaluation).
 
 ## Experiment outputs
 
