@@ -113,8 +113,8 @@ The loader accepts any of these layouts (set the folder in `configs/default.yaml
 Python 3.10 or newer and a CUDA GPU. On a RunPod PyTorch pod (or any machine with PyTorch installed):
 
 ```bash
-git clone https://github.com/astmirzhan/kohtd-trocr.git kohtd-trocr
-cd kohtd-trocr
+git clone https://github.com/astmirzhan/Kazakh-Handwriting-TrOCR-KOHTD.git
+cd Kazakh-Handwriting-TrOCR-KOHTD
 bash scripts/setup_runpod.sh        # pip install -e .
 ```
 
